@@ -511,9 +511,9 @@ en  # When there are multiple instances
 
 | 자리 | 이미지 라벨 | 문제 |
 |---|---|---|
-| `roboids/*/grid_turn` | `allumer [gauche] sur la carte` | `turn` 을 `allumer`(불을 켜다)로 옮겼다. HamsterS·Hamster·Pio 세 로봇 모두 |
+| ~~`roboids/*/grid_turn`~~ | ~~`allumer [gauche] sur la carte`~~ | **2026-11 재촬영으로 고쳐졌다** → `tourner à [gauche] sur le plateau`. §13 참고 |
 | `CheeseStick/NeoPixel/shift` | `maj` | `shift` 를 키보드 Shift 키(`Majuscule`)로 옮겼다. 실제 동작은 이동이다 |
-| `roboids/*/grid_move` ↔ `grid_turn` | `sur le plateau` ↔ `sur la carte` | 같은 말판을 두 단어로 부른다 |
+| ~~`roboids/*/grid_move` ↔ `grid_turn`~~ | ~~`sur le plateau` ↔ `sur la carte`~~ | **2026-11 재촬영으로 고쳐졌다** — 이제 둘 다 `le plateau` |
 | `AI/FaceExpression` 성별 | 값 블록은 `genre`, 판정·신뢰도 블록은 `sexe` | 같은 개념을 두 단어로 부른다 |
 
 `TRANSLATION.md` 의 "이미지 라벨이 산문의 용어보다 권위 있다"는 **번역 선택**에 대한
@@ -1594,3 +1594,120 @@ zh-hant 제목 패턴은 `偵測一次〜` 로 **어순부터 다르므로** 제
 문서 전체가 `顏色` 로 통일돼 있어(제목 `顏色偵測` · 매개변수 `顏色名稱` ·
 `SelfDriving` 의 형제 제목 `偵測一次顏色/車道線`) `顏色` 를 썼다.
 **앱은 이 자리만 `色彩` 로 갈린다** — zh-hant 의 새 갈림으로 기록한다.
+
+### 2026-11 — `fr` 의 `roboids/*/grid_turn`
+
+`turn` 을 `allumer`(불을 켜다)로, 말판을 `la carte` 로 옮긴 오번역이
+`Hamster` · `HamsterS` · `Pio` 세 로봇에서 재촬영으로 고쳐졌다.
+
+```
+이전: allumer [gauche] sur la carte
+이후: tourner à [gauche] sur le plateau
+```
+
+**문서는 고칠 것이 없었다.** 세 문서 모두 §12 의 기록대로 오번역을 피해
+`## Tourner une fois sur le plateau` 로 써 두었기 때문에, 이제 이미지와 문서가 일치한다.
+`BeagleS` 의 `grid_turn` 도 처음부터 `tourner à [gauche] sur le plateau de ligne` 다.
+
+---
+
+## 14. `roboids/BeagleS` — Beagle 을 베끼면 안 되는 자리
+
+`BeagleS.md` 는 38개 섹션 중 **25개를 `Beagle.md` 와 공유**하고 13개가 새로 생겼다.
+그래서 "Beagle 에서 복사" 가 기본이지만, **앱이 두 제품에서 다른 낱말을 쓰는 자리가 있다.**
+아래는 21개 언어 이미지를 전부 열어 확인한 결과다.
+
+### 14.1 새로 생긴 13개 섹션 — 블록 라벨
+
+`gripper` · `gripper_type` · `gripper_status` · `audio_velocity` · `audio_sheet` ·
+`audio_voice` · `audio_lang` · `audio_volume` · `floor` · `proximity` · `als` ·
+`button` · `set_lidar_speed`
+
+| 언어 | 그리퍼 | 조도 센서(als) | 라이다 속도 |
+|---|---|---|---|
+| `en` | gripper / gripper device / gripper status | `[left] als sensor` | `set lidar speed to` |
+| `es` | pinza | sensor de luz ambiental | velocidad del lidar |
+| `fr` | pince | capteur de lumière ambiante | vitesse du lidar |
+| `de` | Greifer | Umgebungslichtsensor | Lidar-Geschwindigkeit |
+| `it` | pinza | sensore di luce ambientale | velocità del lidar |
+| `pt` | garra | sensor de luz ambiente | velocidade do lidar |
+| `ja` | グリッパー | `[左] 照度センサー` | LiDARの速度 |
+| `zh-hans` | 夹爪 / 夹爪设备 / 夹爪状态 | `[左] 环境光传感器` | 激光雷达速度 |
+| `zh-hant` | 夾爪 / 夾爪裝置 / 夾爪狀態 | `[左側] 環境光感測器` | **光達**速度 |
+| `nl` | grijper / grijperapparaat / grijperstatus | `[links] omgevingslichtsensor` | lidarsnelheid |
+| `sv` | gripdon / gripdon / gripdonets status | `[vänster] omgivningsljussensor` | lidarhastigheten |
+| `da` | griber / griberenhed / griberstatus | `[venstre] lyssensor` | lidarhastighed |
+| `no` | griper / griperenhet / griperstatus | `[venstre] lyssensor` | lidarhastighet |
+| `fi` | tarttuja / tarttujalaite / tarttujan tila | `[vasen] ympäristön valoanturi` | lidarin nopeus |
+| `pl` | chwytak / urządzenie chwytaka / stan chwytaka | `czujnik światła [lewa]` | prędkość lidaru |
+| `ru` | захват / устройство захвата / состояние захвата | `датчик освещённости [слева]` | скорость лидара |
+| `tr` | tutucu / tutucu cihazı / tutucu durumu | `[sol] ortam ışığı sensörü` | lidar hızı |
+| `vi` | kẹp gắp / thiết bị kẹp gắp / trạng thái kẹp gắp | `cảm biến ánh sáng [trái]` | tốc độ lidar |
+| `id` | gripper / perangkat gripper / status gripper | `sensor cahaya sekitar [kiri]` | kecepatan lidar |
+| `th` | กริปเปอร์ / อุปกรณ์กริปเปอร์ / สถานะกริปเปอร์ | `เซ็นเซอร์วัดแสง [ซ้าย]` | ความเร็ว **LiDAR** |
+
+`gripper_type` 은 `'none'` · `'unified'` · `'vacuum'` · `'servo'` · `'dc'` · `'parallel'`
+여섯 가지를 문자열로 돌려주는 **반환값 표**를 따로 가진다 (`### 매개변수` 위에 온다).
+
+### 14.2 `소리` → `오디오` 로 갈린 언어 / 갈리지 않은 언어
+
+`sound_*` 다섯 블록이 BeagleS 에서 `audio_*` 로 이름이 바뀌었는데,
+**라벨까지 바뀐 언어와 그렇지 않은 언어가 갈린다.**
+
+| | 언어 | BeagleS 라벨 |
+|---|---|---|
+| **별도 낱말로 갈림** | `en` `es` `fr` `de` `it` `pt` `ja` `zh-hans` `zh-hant` `nl` `pl` `ru` `vi` `id` | audio / オーディオ / 音频 / 音訊 / âm thanh … |
+| **안 갈림 (소리 그대로)** | `sv` `da` `no` `fi` `tr` `th` | ljud / lyd / ääni / ses / เสียง |
+
+안 갈리는 6개 언어는 `audio_off` · `audio_playing` · `audio_clip` 제목을
+**Beagle 것 그대로 두는 게 맞다.** 억지로 "오디오" 를 만들어 쓰지 않는다.
+
+`fi` 만 예외가 하나 더 있다 — `audio_playing` 라벨이 Beagle 의 `soiko ääni?` 에서
+`toistetaanko ääntä?` 로 바뀌었고, `audio_buzz` 도 `summeri` 에서
+`merkkiääni` 로 바뀌었다. 제목을 따라 바꿨다.
+
+### 14.3 Beagle ↔ BeagleS 에서 앱이 실제로 다른 낱말을 쓰는 자리
+
+**이미지를 열지 않으면 절대 못 잡는다.** Beagle.md 를 복사한 뒤 반드시 확인한다.
+
+| 언어 | 자리 | Beagle | BeagleS |
+|---|---|---|---|
+| `zh-hans` | `lidar_power` 드롭다운 | `启动` | **`开始`** |
+| `zh-hant` | `lidar_power` 드롭다운 | `啟動` | **`開始`** |
+| `sv` | `audio_note` 음계 | `C` (영미식) | **`Do`** (계이름) |
+| `th` | 라이다 전체 | `ไลดาร์` | **`LiDAR`** (라틴 문자) |
+| `zh-hant` | 라이다 전체 | 이미지도 `光達` — **Beagle.md 의 `激光雷達` 가 낡았다** | `光達` |
+| `zh-hant` | `proximity` | HamsterS `接近感測器` · `左` | **`近接感測器`** · **`左側`** |
+| `sv` | `proximity` | HamsterS `avståndssensor` | **`närhetssensor`** |
+| `fi` | `proximity` | HamsterS `läheisyysanturi` | **`etäisyysanturi`** |
+| `sv` | 그리퍼 | HamsterS `gripklon` | **`gripdon`** |
+
+`lidar_power` 드롭다운은 나머지 19개 언어에서 Beagle 과 같다
+(`start` · `iniciar` · `démarrer` · `starten` · `avvia` · `開始` · `starta` ·
+`käynnistä` · `uruchom` · `запустить` · `başlat` · `bắt đầu` · `mulai` · `เริ่ม`).
+
+`audio_note` 음계는 계이름을 쓴다 —
+`ja` `ド` · `zh-hans` `哆` · `ru` `До` · `vi` `Đô` · `th` `โด` · **`zh-hant` `Do`(라틴)**.
+
+### 14.4 범위 밖이라 고치지 않은 것 — `Beagle.md` 의 낡은 자리 2건
+
+이번 작업은 `roboids/BeagleS.md` 만 만들었다. 조사 중 **`Beagle.md` 쪽 오류**를
+두 건 발견했고, 별도 작업으로 남긴다.
+
+| 파일 | 현재 | 이미지 |
+|---|---|---|
+| `zh-hant/roboids/Beagle.md` | `激光雷達` (4개 섹션 제목·본문·매개변수) | `光達` |
+| `zh-hant/roboids/Beagle.md` | `| note |` 행이 `哆(C), 來(D)…` | `Do(C), Re(D)…` |
+
+### 14.5 이미지에 한 쪽만 보여 확인이 필요한 드롭다운
+
+블록 이미지는 기본 선택지만 보여준다. 아래는 **ko 를 근거로 유추해 적은 값**이라
+앱에서 열어 확인이 필요하다.
+
+| 섹션 | 보이는 값 | 유추해 적은 값 |
+|---|---|---|
+| `gripper` | 집기(pick) | 놓기(place) — 각 언어의 "놓다/열다" |
+| `button` | 눌려있는가(pressed) | 클릭했는가(click) |
+| `lidar_power` | 켜기(on=True) | 끄기(off=False) |
+| `audio_lang` | 기본값(default) | 한국어(ko) · 영어(en) |
+| `audio_sheet` / `audio_voice` | (빈 드롭다운) | `'mute'` 뿐 — ko 와 동일 |
