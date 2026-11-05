@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Sett linjefølgingshastigheten {#set_trace_speed}
 
-Angir hastigheten når roboten følger en linje. Hastigheten går fra 1 til 10.
+Angir hastigheten når roboten følger en linje. Hastigheten går fra 1 til 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Angir hastigheten når roboten følger en linje. Hastigheten går fra 1 til 10.
 
 | Navn | Slag | Beskrivelse | Område / Type | Standard |
 | --- | --- | --- | --- | --- |
-| data | Inndata (blokk) | Linjefølgingshastighet | Heltall 1 til 10 | - |
+| data | Inndata (blokk) | Linjefølgingshastighet | Heltall 1 til 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Sett linjefølgingsforsterkningen {#set_trace_gain}
 
-Angir hvor mye retningen endrer seg når roboten følger en linje. Endringen går fra 1 til 10.
+Angir hvor mye retningen endrer seg når roboten følger en linje. Endringen går fra 1 til 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Angir hvor mye retningen endrer seg når roboten følger en linje. Endringen gå
 
 | Navn | Slag | Beskrivelse | Område / Type | Standard |
 | --- | --- | --- | --- | --- |
-| data | Inndata (blokk) | Retningsendring | Heltall 1 til 10 | - |
+| data | Inndata (blokk) | Retningsendring | Heltall 1 til 7 | - |
 
 ### Python
 ```python

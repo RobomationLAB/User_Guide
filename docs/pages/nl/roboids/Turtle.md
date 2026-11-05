@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Lijnvolgsnelheid instellen {#set_trace_speed}
 
-Stelt de lijnvolgsnelheid in. Het bereik van de snelheid is 1 ~ 10.
+Stelt de lijnvolgsnelheid in. Het bereik van de snelheid is 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Stelt de lijnvolgsnelheid in. Het bereik van de snelheid is 1 ~ 10.
 
 | Naam | Soort | Beschrijving | Bereik / Type | Standaardwaarde |
 | --- | --- | --- | --- | --- |
-| data | Invoer (blok) | Lijnvolgsnelheid | geheel getal 1 ~ 10 | - |
+| data | Invoer (blok) | Lijnvolgsnelheid | geheel getal 1 ~ 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Lijnvolgcorrectie instellen {#set_trace_gain}
 
-Stelt de richtingscorrectie bij het lijnvolgen in. Het bereik van de correctie is 1 ~ 10.
+Stelt de richtingscorrectie bij het lijnvolgen in. Het bereik van de correctie is 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Stelt de richtingscorrectie bij het lijnvolgen in. Het bereik van de correctie i
 
 | Naam | Soort | Beschrijving | Bereik / Type | Standaardwaarde |
 | --- | --- | --- | --- | --- |
-| data | Invoer (blok) | Richtingscorrectie | geheel getal 1 ~ 10 | - |
+| data | Invoer (blok) | Richtingscorrectie | geheel getal 1 ~ 7 | - |
 
 ### Python
 ```python

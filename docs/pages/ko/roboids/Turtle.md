@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## 선 따라가기 속도 설정 {#set_trace_speed}
 
-선 따라가기 속도를 설정합니다. 속도의 범위는 1 ~ 10 입니다.
+선 따라가기 속도를 설정합니다. 속도의 범위는 1 ~ 7 입니다.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ turtle.trace_intersection('left', wait=True)
 
 | 이름 | 구분 | 설명 | 범위 / 종류 | 기본값 |
 | --- | --- | --- | --- | --- |
-| data | 입력값 (블록) | 선 따라가기 속도 | 1 ~ 10 정수 | - |
+| data | 입력값 (블록) | 선 따라가기 속도 | 1 ~ 7 정수 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## 선 따라가기 방향 변화량 설정 {#set_trace_gain}
 
-선 따라가기 방향 변화량을 설정합니다. 변화량의 범위는 1 ~ 10 입니다.
+선 따라가기 방향 변화량을 설정합니다. 변화량의 범위는 1 ~ 7 입니다.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ turtle.set_trace_speed(5)
 
 | 이름 | 구분 | 설명 | 범위 / 종류 | 기본값 |
 | --- | --- | --- | --- | --- |
-| data | 입력값 (블록) | 방향 변화량 | 1 ~ 10 정수 | - |
+| data | 입력값 (블록) | 방향 변화량 | 1 ~ 7 정수 | - |
 
 ### Python
 ```python

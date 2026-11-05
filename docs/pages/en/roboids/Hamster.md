@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Set line trace speed {#set_trace_speed}
 
-Sets the line trace speed. The speed ranges from 1 to 10.
+Sets the line trace speed. The speed ranges from 1 to 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Sets the line trace speed. The speed ranges from 1 to 10.
 
 | Name | Kind | Description | Range / Type | Default |
 | --- | --- | --- | --- | --- |
-| data | Input (block) | Line trace speed | Integer 1 to 10 | - |
+| data | Input (block) | Line trace speed | Integer 1 to 7 | - |
 
 ### Python
 ```python

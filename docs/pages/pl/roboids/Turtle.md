@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Ustaw prędkość śledzenia linii {#set_trace_speed}
 
-Ustawia prędkość jazdy wzdłuż linii. Zakres prędkości to od 1 do 10.
+Ustawia prędkość jazdy wzdłuż linii. Zakres prędkości to od 1 do 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Ustawia prędkość jazdy wzdłuż linii. Zakres prędkości to od 1 do 10.
 
 | Nazwa | Rodzaj | Opis | Zakres / Typ | Domyślnie |
 | --- | --- | --- | --- | --- |
-| data | Wejście (blok) | Prędkość śledzenia linii | Liczba całkowita od 1 do 10 | - |
+| data | Wejście (blok) | Prędkość śledzenia linii | Liczba całkowita od 1 do 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Ustaw wzmocnienie śledzenia linii {#set_trace_gain}
 
-Ustawia, jak mocno robot koryguje kierunek podczas jazdy wzdłuż linii. Zakres wzmocnienia to od 1 do 10.
+Ustawia, jak mocno robot koryguje kierunek podczas jazdy wzdłuż linii. Zakres wzmocnienia to od 1 do 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Ustawia, jak mocno robot koryguje kierunek podczas jazdy wzdłuż linii. Zakres 
 
 | Nazwa | Rodzaj | Opis | Zakres / Typ | Domyślnie |
 | --- | --- | --- | --- | --- |
-| data | Wejście (blok) | Wzmocnienie korekty kierunku | Liczba całkowita od 1 do 10 | - |
+| data | Wejście (blok) | Wzmocnienie korekty kierunku | Liczba całkowita od 1 do 7 | - |
 
 ### Python
 ```python

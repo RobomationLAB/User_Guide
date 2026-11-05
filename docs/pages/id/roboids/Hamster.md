@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Mengatur kecepatan penelusuran garis {#set_trace_speed}
 
-Mengatur kecepatan penelusuran garis. Rentang kecepatannya dari 1 sampai 10.
+Mengatur kecepatan penelusuran garis. Rentang kecepatannya dari 1 sampai 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Mengatur kecepatan penelusuran garis. Rentang kecepatannya dari 1 sampai 10.
 
 | Nama | Jenis | Keterangan | Rentang / Tipe | Bawaan |
 | --- | --- | --- | --- | --- |
-| data | Nilai masukan (blok) | Kecepatan penelusuran garis | bilangan bulat 1 sampai 10 | - |
+| data | Nilai masukan (blok) | Kecepatan penelusuran garis | bilangan bulat 1 sampai 7 | - |
 
 ### Python
 ```python

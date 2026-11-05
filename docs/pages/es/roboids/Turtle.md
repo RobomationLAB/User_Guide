@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Fijar la velocidad de seguimiento de línea {#set_trace_speed}
 
-Fija la velocidad de seguimiento de línea. El rango de la velocidad es 1 ~ 10.
+Fija la velocidad de seguimiento de línea. El rango de la velocidad es 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Fija la velocidad de seguimiento de línea. El rango de la velocidad es 1 ~ 10.
 
 | Nombre | Tipo | Descripción | Rango / Tipo | Valor predeterminado |
 | --- | --- | --- | --- | --- |
-| data | Entrada (bloque) | Velocidad de seguimiento de línea | entero 1 ~ 10 | - |
+| data | Entrada (bloque) | Velocidad de seguimiento de línea | entero 1 ~ 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Fijar la ganancia de seguimiento de línea {#set_trace_gain}
 
-Fija la corrección de dirección en el seguimiento de línea. El rango de la corrección es 1 ~ 10.
+Fija la corrección de dirección en el seguimiento de línea. El rango de la corrección es 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Fija la corrección de dirección en el seguimiento de línea. El rango de la co
 
 | Nombre | Tipo | Descripción | Rango / Tipo | Valor predeterminado |
 | --- | --- | --- | --- | --- |
-| data | Entrada (bloque) | Corrección de dirección | entero 1 ~ 10 | - |
+| data | Entrada (bloque) | Corrección de dirección | entero 1 ~ 7 | - |
 
 ### Python
 ```python

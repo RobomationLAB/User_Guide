@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Çizgi izleme hızını ayarla {#set_trace_speed}
 
-Çizgi boyunca gitme hızını ayarlar. Hız aralığı 1 ile 10 arasındadır.
+Çizgi boyunca gitme hızını ayarlar. Hız aralığı 1 ile 7 arasındadır.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 | Ad | Tür | Açıklama | Aralık / Tip | Varsayılan |
 | --- | --- | --- | --- | --- |
-| data | Giriş (blok) | Çizgi izleme hızı | 1 ile 10 arasında tam sayı | - |
+| data | Giriş (blok) | Çizgi izleme hızı | 1 ile 7 arasında tam sayı | - |
 
 ### Python
 ```python

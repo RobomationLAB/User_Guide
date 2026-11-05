@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Set line trace speed {#set_trace_speed}
 
-Sets the line trace speed. The speed ranges from 1 to 10.
+Sets the line trace speed. The speed ranges from 1 to 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Sets the line trace speed. The speed ranges from 1 to 10.
 
 | Name | Kind | Description | Range / Type | Default |
 | --- | --- | --- | --- | --- |
-| data | Input (block) | Line trace speed | Integer 1 to 10 | - |
+| data | Input (block) | Line trace speed | Integer 1 to 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Set line trace gain {#set_trace_gain}
 
-Sets the amount by which the line trace direction changes. The gain ranges from 1 to 10.
+Sets the amount by which the line trace direction changes. The gain ranges from 1 to 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Sets the amount by which the line trace direction changes. The gain ranges from 
 
 | Name | Kind | Description | Range / Type | Default |
 | --- | --- | --- | --- | --- |
-| data | Input (block) | Amount of direction change | Integer 1 to 10 | - |
+| data | Input (block) | Amount of direction change | Integer 1 to 7 | - |
 
 ### Python
 ```python

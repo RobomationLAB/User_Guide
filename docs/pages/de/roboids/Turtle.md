@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Linienfolgegeschwindigkeit setzen {#set_trace_speed}
 
-Legt die Geschwindigkeit der Linienfolge fest. Der Bereich ist 1 ~ 10.
+Legt die Geschwindigkeit der Linienfolge fest. Der Bereich ist 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Legt die Geschwindigkeit der Linienfolge fest. Der Bereich ist 1 ~ 10.
 
 | Name | Art | Beschreibung | Bereich / Typ | Standardwert |
 | --- | --- | --- | --- | --- |
-| data | Eingabe (Block) | Geschwindigkeit der Linienfolge | ganze Zahl 1 ~ 10 | - |
+| data | Eingabe (Block) | Geschwindigkeit der Linienfolge | ganze Zahl 1 ~ 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Linienfolge-Verstärkung setzen {#set_trace_gain}
 
-Legt die Richtungsänderung bei der Linienfolge fest. Der Bereich ist 1 ~ 10.
+Legt die Richtungsänderung bei der Linienfolge fest. Der Bereich ist 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Legt die Richtungsänderung bei der Linienfolge fest. Der Bereich ist 1 ~ 10.
 
 | Name | Art | Beschreibung | Bereich / Typ | Standardwert |
 | --- | --- | --- | --- | --- |
-| data | Eingabe (Block) | Richtungsänderung | ganze Zahl 1 ~ 10 | - |
+| data | Eingabe (Block) | Richtungsänderung | ganze Zahl 1 ~ 7 | - |
 
 ### Python
 ```python

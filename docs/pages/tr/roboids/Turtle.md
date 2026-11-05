@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Çizgi izleme hızını ayarla {#set_trace_speed}
 
-Çizgi boyunca gitme hızını ayarlar. Hız aralığı 1 ile 10 arasındadır.
+Çizgi boyunca gitme hızını ayarlar. Hız aralığı 1 ile 7 arasındadır.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ turtle.trace_intersection('left', wait=True)
 
 | Ad | Tür | Açıklama | Aralık / Tip | Varsayılan |
 | --- | --- | --- | --- | --- |
-| data | Giriş (blok) | Çizgi izleme hızı | 1 ile 10 arasında tam sayı | - |
+| data | Giriş (blok) | Çizgi izleme hızı | 1 ile 7 arasında tam sayı | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Çizgi izleme kazancını ayarla {#set_trace_gain}
 
-Robotun çizgi boyunca giderken yönü ne kadar güçlü düzelttiğini ayarlar. Kazanç aralığı 1 ile 10 arasındadır.
+Robotun çizgi boyunca giderken yönü ne kadar güçlü düzelttiğini ayarlar. Kazanç aralığı 1 ile 7 arasındadır.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Robotun çizgi boyunca giderken yönü ne kadar güçlü düzelttiğini ayarlar.
 
 | Ad | Tür | Açıklama | Aralık / Tip | Varsayılan |
 | --- | --- | --- | --- | --- |
-| data | Giriş (blok) | Yön düzeltme kazancı | 1 ile 10 arasında tam sayı | - |
+| data | Giriş (blok) | Yön düzeltme kazancı | 1 ile 7 arasında tam sayı | - |
 
 ### Python
 ```python

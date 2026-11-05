@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Régler la vitesse de suivi de ligne {#set_trace_speed}
 
-Règle la vitesse de suivi de ligne. La plage de la vitesse est 1 ~ 10.
+Règle la vitesse de suivi de ligne. La plage de la vitesse est 1 ~ 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Règle la vitesse de suivi de ligne. La plage de la vitesse est 1 ~ 10.
 
 | Nom | Type | Description | Plage / Type | Valeur par défaut |
 | --- | --- | --- | --- | --- |
-| data | Entrée (bloc) | Vitesse de suivi de ligne | entier 1 ~ 10 | - |
+| data | Entrée (bloc) | Vitesse de suivi de ligne | entier 1 ~ 7 | - |
 
 ### Python
 ```python

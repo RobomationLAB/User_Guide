@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Linienverfolgungsgeschwindigkeit setzen {#set_trace_speed}
 
-Legt die Geschwindigkeit der Linienverfolgung fest. Der Bereich ist 1 ~ 10.
+Legt die Geschwindigkeit der Linienverfolgung fest. Der Bereich ist 1 ~ 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Legt die Geschwindigkeit der Linienverfolgung fest. Der Bereich ist 1 ~ 10.
 
 | Name | Art | Beschreibung | Bereich / Typ | Standardwert |
 | --- | --- | --- | --- | --- |
-| data | Eingabe (Block) | Geschwindigkeit der Linienverfolgung | ganze Zahl 1 ~ 10 | - |
+| data | Eingabe (Block) | Geschwindigkeit der Linienverfolgung | ganze Zahl 1 ~ 7 | - |
 
 ### Python
 ```python

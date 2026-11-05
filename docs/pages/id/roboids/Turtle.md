@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Mengatur kecepatan mengikuti garis {#set_trace_speed}
 
-Mengatur kecepatan mengikuti garis. Rentang kecepatannya dari 1 sampai 10.
+Mengatur kecepatan mengikuti garis. Rentang kecepatannya dari 1 sampai 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Mengatur kecepatan mengikuti garis. Rentang kecepatannya dari 1 sampai 10.
 
 | Nama | Jenis | Keterangan | Rentang / Tipe | Bawaan |
 | --- | --- | --- | --- | --- |
-| data | Nilai masukan (blok) | Kecepatan mengikuti garis | bilangan bulat 1 sampai 10 | - |
+| data | Nilai masukan (blok) | Kecepatan mengikuti garis | bilangan bulat 1 sampai 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Mengatur penguatan pelacakan garis {#set_trace_gain}
 
-Mengatur besar perubahan arah saat mengikuti garis. Rentang perubahannya dari 1 sampai 10.
+Mengatur besar perubahan arah saat mengikuti garis. Rentang perubahannya dari 1 sampai 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Mengatur besar perubahan arah saat mengikuti garis. Rentang perubahannya dari 1 
 
 | Nama | Jenis | Keterangan | Rentang / Tipe | Bawaan |
 | --- | --- | --- | --- | --- |
-| data | Nilai masukan (blok) | Besar perubahan arah | bilangan bulat 1 sampai 10 | - |
+| data | Nilai masukan (blok) | Besar perubahan arah | bilangan bulat 1 sampai 7 | - |
 
 ### Python
 ```python

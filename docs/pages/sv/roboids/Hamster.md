@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Ställa in linjeföljningshastigheten {#set_trace_speed}
 
-Ställer in hastigheten för linjeföljningen. Hastigheten går från 1 till 10.
+Ställer in hastigheten för linjeföljningen. Hastigheten går från 1 till 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Ställer in hastigheten för linjeföljningen. Hastigheten går från 1 till 10.
 
 | Namn | Sort | Beskrivning | Intervall / Typ | Standard |
 | --- | --- | --- | --- | --- |
-| data | Inmatning (block) | Linjeföljningshastighet | Heltal 1 till 10 | - |
+| data | Inmatning (block) | Linjeföljningshastighet | Heltal 1 till 7 | - |
 
 ### Python
 ```python

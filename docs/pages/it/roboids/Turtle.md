@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Impostare la velocità di inseguimento della linea {#set_trace_speed}
 
-Imposta la velocità di inseguimento della linea. L'intervallo della velocità è 1 ~ 10.
+Imposta la velocità di inseguimento della linea. L'intervallo della velocità è 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Imposta la velocità di inseguimento della linea. L'intervallo della velocità �
 
 | Nome | Tipo | Descrizione | Intervallo / Tipo | Valore predefinito |
 | --- | --- | --- | --- | --- |
-| data | Ingresso (blocco) | Velocità di inseguimento della linea | intero 1 ~ 10 | - |
+| data | Ingresso (blocco) | Velocità di inseguimento della linea | intero 1 ~ 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Impostare il guadagno di inseguimento della linea {#set_trace_gain}
 
-Imposta di quanto cambia la direzione durante l'inseguimento della linea. L'intervallo del guadagno è 1 ~ 10.
+Imposta di quanto cambia la direzione durante l'inseguimento della linea. L'intervallo del guadagno è 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Imposta di quanto cambia la direzione durante l'inseguimento della linea. L'inte
 
 | Nome | Tipo | Descrizione | Intervallo / Tipo | Valore predefinito |
 | --- | --- | --- | --- | --- |
-| data | Ingresso (blocco) | Variazione della direzione | intero 1 ~ 10 | - |
+| data | Ingresso (blocco) | Variazione della direzione | intero 1 ~ 7 | - |
 
 ### Python
 ```python

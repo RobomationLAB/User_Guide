@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Aseta viivanseurannan nopeus {#set_trace_speed}
 
-Määrittää nopeuden, jolla robotti seuraa viivaa. Nopeus on välillä 1 ja 10.
+Määrittää nopeuden, jolla robotti seuraa viivaa. Nopeus on välillä 1 ja 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Määrittää nopeuden, jolla robotti seuraa viivaa. Nopeus on välillä 1 ja 10
 
 | Nimi | Laji | Kuvaus | Alue / Tyyppi | Oletus |
 | --- | --- | --- | --- | --- |
-| data | Syöte (lohko) | Viivanseurannan nopeus | Kokonaisluku välillä 1 ja 10 | - |
+| data | Syöte (lohko) | Viivanseurannan nopeus | Kokonaisluku välillä 1 ja 7 | - |
 
 ### Python
 ```python

@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Đặt tốc độ bám vạch {#set_trace_speed}
 
-Đặt tốc độ bám vạch. Phạm vi của tốc độ là từ 1 đến 10.
+Đặt tốc độ bám vạch. Phạm vi của tốc độ là từ 1 đến 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ turtle.trace_intersection('left', wait=True)
 
 | Tên | Loại | Mô tả | Phạm vi / Kiểu | Mặc định |
 | --- | --- | --- | --- | --- |
-| data | Giá trị nhập (khối) | Tốc độ bám vạch | số nguyên từ 1 đến 10 | - |
+| data | Giá trị nhập (khối) | Tốc độ bám vạch | số nguyên từ 1 đến 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Đặt độ nhạy bám vạch {#set_trace_gain}
 
-Đặt mức thay đổi hướng khi bám vạch. Phạm vi của mức thay đổi là từ 1 đến 10.
+Đặt mức thay đổi hướng khi bám vạch. Phạm vi của mức thay đổi là từ 1 đến 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ turtle.set_trace_speed(5)
 
 | Tên | Loại | Mô tả | Phạm vi / Kiểu | Mặc định |
 | --- | --- | --- | --- | --- |
-| data | Giá trị nhập (khối) | Mức thay đổi hướng | số nguyên từ 1 đến 10 | - |
+| data | Giá trị nhập (khối) | Mức thay đổi hướng | số nguyên từ 1 đến 7 | - |
 
 ### Python
 ```python

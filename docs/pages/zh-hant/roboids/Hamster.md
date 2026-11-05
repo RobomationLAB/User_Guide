@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## 設定循跡速度 {#set_trace_speed}
 
-設定循跡的速度。速度的範圍是 1 ~ 10。
+設定循跡的速度。速度的範圍是 1 ~ 7。
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 | 名稱 | 類別 | 說明 | 範圍 / 種類 | 預設值 |
 | --- | --- | --- | --- | --- |
-| data | 輸入值（積木） | 循跡速度 | 1 ~ 10 的整數 | - |
+| data | 輸入值（積木） | 循跡速度 | 1 ~ 7 的整數 | - |
 
 ### Python
 ```python

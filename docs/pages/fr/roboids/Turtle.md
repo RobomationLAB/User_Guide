@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Régler la vitesse de suivi de ligne {#set_trace_speed}
 
-Règle la vitesse de suivi de ligne. La plage de la vitesse est 1 ~ 10.
+Règle la vitesse de suivi de ligne. La plage de la vitesse est 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Règle la vitesse de suivi de ligne. La plage de la vitesse est 1 ~ 10.
 
 | Nom | Type | Description | Plage / Type | Valeur par défaut |
 | --- | --- | --- | --- | --- |
-| data | Entrée (bloc) | Vitesse de suivi de ligne | entier 1 ~ 10 | - |
+| data | Entrée (bloc) | Vitesse de suivi de ligne | entier 1 ~ 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Régler le gain de suivi de ligne {#set_trace_gain}
 
-Règle de combien la direction change pendant le suivi de ligne. La plage du gain est 1 ~ 10.
+Règle de combien la direction change pendant le suivi de ligne. La plage du gain est 1 ~ 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Règle de combien la direction change pendant le suivi de ligne. La plage du gai
 
 | Nom | Type | Description | Plage / Type | Valeur par défaut |
 | --- | --- | --- | --- | --- |
-| data | Entrée (bloc) | Variation de la direction | entier 1 ~ 10 | - |
+| data | Entrée (bloc) | Variation de la direction | entier 1 ~ 7 | - |
 
 ### Python
 ```python

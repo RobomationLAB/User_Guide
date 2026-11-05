@@ -185,7 +185,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Definir a velocidade de seguimento da linha {#set_trace_speed}
 
-Define a velocidade de seguimento da linha. O intervalo da velocidade é 1 ~ 10.
+Define a velocidade de seguimento da linha. O intervalo da velocidade é 1 ~ 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -193,7 +193,7 @@ Define a velocidade de seguimento da linha. O intervalo da velocidade é 1 ~ 10.
 
 | Nome | Tipo | Descrição | Intervalo / Tipo | Valor predefinido |
 | --- | --- | --- | --- | --- |
-| data | Entrada (bloco) | Velocidade de seguimento da linha | inteiro 1 ~ 10 | - |
+| data | Entrada (bloco) | Velocidade de seguimento da linha | inteiro 1 ~ 7 | - |
 
 ### Python
 ```python

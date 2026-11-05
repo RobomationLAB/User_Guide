@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Ustaw prędkość śledzenia linii {#set_trace_speed}
 
-Ustawia prędkość jazdy wzdłuż linii. Zakres prędkości to od 1 do 10.
+Ustawia prędkość jazdy wzdłuż linii. Zakres prędkości to od 1 do 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Ustawia prędkość jazdy wzdłuż linii. Zakres prędkości to od 1 do 10.
 
 | Nazwa | Rodzaj | Opis | Zakres / Typ | Domyślnie |
 | --- | --- | --- | --- | --- |
-| data | Wejście (blok) | Prędkość śledzenia linii | Liczba całkowita od 1 do 10 | - |
+| data | Wejście (blok) | Prędkość śledzenia linii | Liczba całkowita od 1 do 7 | - |
 
 ### Python
 ```python

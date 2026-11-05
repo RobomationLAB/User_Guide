@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## ライントレース速度を設定 {#set_trace_speed}
 
-ライントレースの速度を設定します。速度の範囲は 1 ~ 10 です。
+ライントレースの速度を設定します。速度の範囲は 1 ~ 7 です。
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ turtle.trace_intersection('left', wait=True)
 
 | 名前 | 区分 | 説明 | 範囲・種類 | デフォルト値 |
 | --- | --- | --- | --- | --- |
-| data | 入力値（ブロック） | ライントレースの速度 | 1 ~ 10 の整数 | - |
+| data | 入力値（ブロック） | ライントレースの速度 | 1 ~ 7 の整数 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## ライントレースゲインを設定 {#set_trace_gain}
 
-ライントレースの方向の変化量を設定します。変化量の範囲は 1 ~ 10 です。
+ライントレースの方向の変化量を設定します。変化量の範囲は 1 ~ 7 です。
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ turtle.set_trace_speed(5)
 
 | 名前 | 区分 | 説明 | 範囲・種類 | デフォルト値 |
 | --- | --- | --- | --- | --- |
-| data | 入力値（ブロック） | 方向の変化量 | 1 ~ 10 の整数 | - |
+| data | 入力値（ブロック） | 方向の変化量 | 1 ~ 7 の整数 | - |
 
 ### Python
 ```python

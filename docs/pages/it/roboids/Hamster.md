@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Impostare la velocità di tracciamento della linea {#set_trace_speed}
 
-Imposta la velocità di tracciamento della linea. L'intervallo della velocità è 1 ~ 10.
+Imposta la velocità di tracciamento della linea. L'intervallo della velocità è 1 ~ 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Imposta la velocità di tracciamento della linea. L'intervallo della velocità �
 
 | Nome | Tipo | Descrizione | Intervallo / Tipo | Valore predefinito |
 | --- | --- | --- | --- | --- |
-| data | Ingresso (blocco) | Velocità di tracciamento della linea | intero 1 ~ 10 | - |
+| data | Ingresso (blocco) | Velocità di tracciamento della linea | intero 1 ~ 7 | - |
 
 ### Python
 ```python

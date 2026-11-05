@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## 设置巡线速度 {#set_trace_speed}
 
-设置巡线的速度。速度的范围是 1 ~ 10。
+设置巡线的速度。速度的范围是 1 ~ 7。
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ turtle.trace_intersection('left', wait=True)
 
 | 名称 | 类别 | 说明 | 范围 / 种类 | 默认值 |
 | --- | --- | --- | --- | --- |
-| data | 输入值（积木） | 巡线速度 | 1 ~ 10 的整数 | - |
+| data | 输入值（积木） | 巡线速度 | 1 ~ 7 的整数 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## 设置巡线增益 {#set_trace_gain}
 
-设置巡线的方向变化量。变化量的范围是 1 ~ 10。
+设置巡线的方向变化量。变化量的范围是 1 ~ 7。
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ turtle.set_trace_speed(5)
 
 | 名称 | 类别 | 说明 | 范围 / 种类 | 默认值 |
 | --- | --- | --- | --- | --- |
-| data | 输入值（积木） | 方向变化量 | 1 ~ 10 的整数 | - |
+| data | 输入值（积木） | 方向变化量 | 1 ~ 7 的整数 | - |
 
 ### Python
 ```python

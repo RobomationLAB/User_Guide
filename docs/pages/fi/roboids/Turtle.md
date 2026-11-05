@@ -277,7 +277,7 @@ turtle.trace_intersection('left', wait=True)
 
 ## Aseta viivanseurannan nopeus {#set_trace_speed}
 
-Määrittää nopeuden, jolla robotti seuraa viivaa. Nopeus on välillä 1 ja 10.
+Määrittää nopeuden, jolla robotti seuraa viivaa. Nopeus on välillä 1 ja 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_speed" />
 
@@ -285,7 +285,7 @@ Määrittää nopeuden, jolla robotti seuraa viivaa. Nopeus on välillä 1 ja 10
 
 | Nimi | Laji | Kuvaus | Alue / Tyyppi | Oletus |
 | --- | --- | --- | --- | --- |
-| data | Syöte (lohko) | Viivanseurannan nopeus | Kokonaisluku välillä 1 ja 10 | - |
+| data | Syöte (lohko) | Viivanseurannan nopeus | Kokonaisluku välillä 1 ja 7 | - |
 
 ### Python
 ```python
@@ -296,7 +296,7 @@ turtle.set_trace_speed(5)
 
 ## Aseta viivanseurannan vahvistus {#set_trace_gain}
 
-Määrittää, kuinka paljon suunta muuttuu, kun robotti seuraa viivaa. Muutos on välillä 1 ja 10.
+Määrittää, kuinka paljon suunta muuttuu, kun robotti seuraa viivaa. Muutos on välillä 1 ja 7.
 
 <BlockImage module="roboids/Turtle" id="set_trace_gain" />
 
@@ -304,7 +304,7 @@ Määrittää, kuinka paljon suunta muuttuu, kun robotti seuraa viivaa. Muutos o
 
 | Nimi | Laji | Kuvaus | Alue / Tyyppi | Oletus |
 | --- | --- | --- | --- | --- |
-| data | Syöte (lohko) | Suunnan muutos | Kokonaisluku välillä 1 ja 10 | - |
+| data | Syöte (lohko) | Suunnan muutos | Kokonaisluku välillä 1 ja 7 | - |
 
 ### Python
 ```python

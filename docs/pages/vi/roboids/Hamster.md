@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Đặt tốc độ dò đường {#set_trace_speed}
 
-Đặt tốc độ dò đường. Phạm vi của tốc độ là từ 1 đến 10.
+Đặt tốc độ dò đường. Phạm vi của tốc độ là từ 1 đến 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 | Tên | Loại | Mô tả | Phạm vi / Kiểu | Mặc định |
 | --- | --- | --- | --- | --- |
-| data | Giá trị nhập (khối) | Tốc độ dò đường | số nguyên từ 1 đến 10 | - |
+| data | Giá trị nhập (khối) | Tốc độ dò đường | số nguyên từ 1 đến 7 | - |
 
 ### Python
 ```python

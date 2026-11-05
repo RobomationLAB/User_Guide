@@ -186,7 +186,7 @@ hamster.trace_intersection('left', 'black', wait=True)
 
 ## Lijnvolgsnelheid instellen {#set_trace_speed}
 
-Stelt de lijnvolgsnelheid in. Het bereik van de snelheid is 1 ~ 10.
+Stelt de lijnvolgsnelheid in. Het bereik van de snelheid is 1 ~ 7.
 
 <BlockImage module="roboids/Hamster" id="set_trace_speed" />
 
@@ -194,7 +194,7 @@ Stelt de lijnvolgsnelheid in. Het bereik van de snelheid is 1 ~ 10.
 
 | Naam | Soort | Beschrijving | Bereik / Type | Standaardwaarde |
 | --- | --- | --- | --- | --- |
-| data | Invoer (blok) | Lijnvolgsnelheid | geheel getal 1 ~ 10 | - |
+| data | Invoer (blok) | Lijnvolgsnelheid | geheel getal 1 ~ 7 | - |
 
 ### Python
 ```python
