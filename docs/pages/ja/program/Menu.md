@@ -4,6 +4,8 @@ title: 上部メニュー
 
 # 上部メニュー
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **上部メニュー**には、ドングルとロボットを接続したり、ファイルを保存して開いたりなど、プログラムでよく使われる機能が集まっています。  
 以下では、各メニューの機能を順番に説明します。 
 
@@ -23,6 +25,7 @@ title: 上部メニュー
 <br>
 
 ## ドングルを探す {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 ロボットと通信する**ドングルを検索してプログラムに接続**できます。
@@ -56,6 +59,7 @@ title: 上部メニュー
 <br>
 
 ## ロボットを選択 {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 プログラムで**使うロボットを選択**し、その**ロボットの情報と専用のブロック / スクリプトコードを登録**できます。 
@@ -64,9 +68,24 @@ title: 上部メニュー
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-**ロボット**ボタンを押すと、ポップアップにプログラムで使えるロボットの一覧が表示されます。  
+**ロボット**ボタンを押すと、プログラムで使えるロボットの一覧が全画面で表示されます。  
 
-使いたいロボットを選んだあと**追加**ボタンをクリックすると、そのロボットの情報と専用のブロック / スクリプトコードがプログラムに登録されます。  
+使いたいロボットをクリックすると、そのロボット1台の情報と専用ブロック／スクリプトコードがすぐにプログラムに登録されます。  
+- **検索**: ロボット名を入力して、使いたいロボットを探せます。
+- **戻る**: ロボットを追加せずに前の画面に戻ります。
+
+### 複数のロボットをまとめて追加する {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+いろいろな種類のロボットや、同じロボットを複数台まとめて追加したいときは、右上の**複数のロボットを選択**ボタンを押します。  
+
+1. 追加するロボットをクリックしてチェックします。
+2. チェックしたロボット名の右にある **− / +** ボタンで追加する台数を決めます。数字を直接入力することもでき、ロボットの種類ごとに最大10台まで追加できます。
+3. **追加**ボタンを押すと、チェックしたロボットが決めた台数だけプログラムに登録されます。
+
+チェックを外したロボットは追加されません。  
+**キャンセル**ボタンを押すとチェックと台数がすべてリセットされ、ロボットをクリックして1台ずつ追加する最初の画面に戻ります。  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ title: 上部メニュー
 RobomationLAB では、ロボットの種類や台数に関係なく、好きなだけロボットを接続して使えます。  
 
 ただし、複数台のロボットを同時に接続して使いたい場合は、使いたいロボットの台数だけドングルがプログラムに接続されている必要があり、使いたいロボットの台数だけロボットをプログラムに追加する必要があります。  
+同じロボットを複数台使うときは、[**複数のロボットをまとめて追加する**](#robot-multiselect)でまとめて追加できます。  
 
 <br>
 
 ## 拡張機能を選択 {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 拡張モジュールは、**音声認識、映像認識、画像分析など AI ベースの拡張機能**を提供するモジュールです。  
@@ -97,7 +118,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-**拡張機能**ボタンを押すと、ポップアップにプログラムで使える拡張モジュールの一覧が表示された画面が現れます。  
+**拡張機能**ボタンを押すと、プログラムで使える拡張モジュールの一覧が全画面で表示されます。  
 - 音声テキスト変換
 - 顔検出
 - 詳細な顔検出
@@ -114,7 +135,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 **顔検出、手検出**などカメラを使う拡張モジュールをプログラムに追加すると、  
 [**プレビュー - カメラ**](Preview#camera)タブにカメラモジュールが作られ、プログラムにカメラを接続して使えます。  
 
-選んだ拡張モジュールがもう必要でない場合は、**右クリック → 削除**でロボットを一覧から外せます。
+選んだ拡張モジュールがもう必要でない場合は、**右クリック → 削除**で拡張モジュールを一覧から外せます。
 
 <br>
 
@@ -125,6 +146,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 コーディングに使う音を選んだり、オフラインにある音を自分でプログラムに追加したりできます。
 
 ### 音を選ぶ {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 **サウンド**ボタンを押すと、プログラムが提供するさまざまな音を選べる画面が現れます。  
@@ -134,6 +156,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 - 音の一覧（左のパネル）への音の追加
 
 ### 拡張機能 {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 左下の**拡張**ボタン（赤い枠）をクリックするかマウスを乗せると、3 つの拡張機能のオプションが現れます。  
@@ -143,6 +166,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 - ランダムな音の追加: 音の一覧全体からランダムに選ばれた音を追加
 
 ### コーディングで音を使う {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 音の一覧（左のパネル）に追加した音は、コーディングに使えます。
@@ -156,11 +180,13 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 <br>
 
 ## 例 {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 プログラムにロボットが追加されている場合、ロボットごとに簡単なサンプルを読み込んで体験できます。
 
 ### サンプルを選ぶ {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 例ボタンを押すと、上のような**サンプルを選択**の画面が現れます。   
@@ -219,6 +245,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 ## コードの実行 / 停止 {#run-stop}
 
 ### 実行 (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 現在有効なエディターに書かれたブロックコードまたはスクリプトコードを解釈して実行します。  
@@ -227,6 +254,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 コードの実行中は、書かれているコードを修正できません。
 
 ### 停止 (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 コードの実行を停止します。
@@ -235,6 +263,7 @@ RobomationLAB では、ロボットの種類や台数に関係なく、好きな
 <br>
 
 ## AI コーディング {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 上部メニューの **AI コーディング**ボタンを押すと、画面の右側に AI チャットボットのパネルが開きます。  
@@ -250,6 +279,7 @@ RobomationLAB に内蔵された **AI チャットボット**と会話しなが�
 <br>
 
 ## コードをコピー {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 現在有効なエディターに書かれたコードをクリップボードにコピーできます。  
@@ -266,6 +296,7 @@ Python エディターに書かれているコードがそのままコピーさ�
 <br>
 
 ## エディターの設定 {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 **ブロックコーディング**と **Python** のうち、使いたいエディターを選んでコーディングできます。  
@@ -288,6 +319,7 @@ Python エディターで書いたコードは、もう一度**ブロックコ�
 <br>
 
 ## 設定 {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Python エディターで書いたコードは、もう一度**ブロックコ�
 <br>
 
 ## サポート {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Python エディターで書いたコードは、もう一度**ブロックコ�
 - ショッピングモール: ロボメーションのショッピングモールのページへ移動します。
 - 概要: プログラムのバージョンや更新履歴、利用規約、プライバシーポリシーなどを確認できます。
 - お問い合わせ: プログラムを使っていて気になることやバグなどを問い合わせできます。
-
-<br>

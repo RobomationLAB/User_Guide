@@ -295,5 +295,3 @@ Robottiin tai laajennusmoduuliin kuuluvat koodit lisätään robotti-instanssin 
 
 Robottien ja laajennusmoduulien koodikategoriat, jotka olet lisännyt ohjelmaan mutta joita et enää käytä,  
 voit poistaa koodikokoelmasta valitsemalla **hiiren oikea painike → Poista**.
-
-<br>

@@ -4,6 +4,8 @@ title: Üst menü
 
 # Üst menü
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **Üst menüde** dongle ile robotu bağlamak, dosya kaydetmek ve açmak gibi programda sık kullanılan işlevler toplanmıştır.  
 Aşağıda her menünün işlevi sırayla anlatılır. 
 
@@ -23,6 +25,7 @@ Logoya tıkladığınızda sayfa yenilenir.
 <br>
 
 ## Donanım Kilidi {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Robotla iletişim kuracak **dongle'ı arayıp programa bağlayabilirsiniz**.
@@ -56,6 +59,7 @@ Bu durumda dongle'ın bağlı olduğu programı bulup bağlantısını kesin, so
 <br>
 
 ## Robot {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Programda **kullanılacak robotu seçebilir** ve o **robotun bilgilerini, kendine özgü bloklarını / betik kodlarını kaydedebilirsiniz**. 
@@ -64,9 +68,24 @@ Programda robotu denetlemek için önce kullanacağınız robotun bilgilerini ve
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-**Robot** düğmesine bastığınızda açılan pencerede programda kullanılabilen robotların listesi görünür.  
+**Robot** düğmesine bastığınızda programda kullanılabilen robotların listesi tam ekran görünür.  
 
-İstediğiniz robotu seçip **Ekle** düğmesine tıkladığınızda o robotun bilgileri ve kendine özgü blokları / betik kodları programa kaydedilir.  
+İstediğiniz robota tıkladığınızda o robotun bilgileri ile kendine özel blokları / betik kodu hemen programa kaydedilir; her seferinde 1 robot eklenir.  
+- **Ara**: robot adını yazarak istediğiniz robotu bulabilirsiniz.
+- **Geri**: robot eklemeden önceki ekrana döner.
+
+### Birden fazla robotu tek seferde ekleme {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Birden fazla robot türünü ya da aynı robottan birden fazla adedi tek seferde eklemek isterseniz sağ üstteki **Birden Fazla Robot Seç** düğmesine basın.  
+
+1. Eklemek istediğiniz robotlara tıklayarak işaretleyin.
+2. İşaretlediğiniz robotun adının sağındaki **− / +** düğmeleriyle kaç adet ekleneceğini belirleyin. Sayıyı doğrudan da yazabilirsiniz; her robot türünden en fazla 10 adet eklenebilir.
+3. **Ekle** düğmesine bastığınızda işaretlediğiniz robotlar belirlediğiniz adet kadar programa kaydedilir.
+
+İşaretini kaldırdığınız robotlar eklenmez.  
+**İptal** düğmesine basıldığında tüm işaretler ve adetler sıfırlanır ve robota tıklayarak birer birer eklediğiniz ilk ekrana dönersiniz.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Böylece sensör, motor, LED gibi gerçek robot donanımını dilediğiniz gibi 
 RobomationLAB'de robotun türü ve sayısı ne olursa olsun istediğiniz kadar robot bağlayıp kullanabilirsiniz.  
 
 Ancak birden çok robotu aynı anda bağlayıp kullanmak isterseniz, kullanmak istediğiniz robot sayısı kadar dongle'ın programa bağlı olması ve o sayıda robotun programa eklenmiş olması gerekir.  
+Aynı robottan birden fazla adedi [**Birden fazla robotu tek seferde ekleme**](#robot-multiselect) ile tek seferde ekleyebilirsiniz.  
 
 <br>
 
 ## Uzantı {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Uzantı modülleri **konuşma tanıma, görüntü tanıma, görsel çözümleme gibi yapay zekâ tabanlı ek işlevler** sağlayan modüllerdir.  
@@ -97,7 +118,7 @@ Programda **kullanılacak uzantı modülünü seçebilir** ve o **uzantı modül
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-**Uzantı** düğmesine bastığınızda açılan pencerede programda kullanılabilen uzantı modüllerinin listesi görünür.  
+**Uzantı** düğmesine bastığınızda programda kullanılabilen uzantı modüllerinin listesi tam ekran görünür.  
 - Konuşmayı Metne Dönüştürme
 - Yüz Algılama
 - Ayrıntılı Yüz Algılama
@@ -125,6 +146,7 @@ Seçtiğiniz uzantı modülüne artık gerek yoksa **sağ tıklama → Kaldır**
 Kodlamada kullanacağınız sesi seçebilir ya da bilgisayarınızdaki bir sesi programa ekleyebilirsiniz.
 
 ### Ses seçme {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 **Ses** düğmesine bastığınızda programın sunduğu çeşitli sesleri seçebileceğiniz ekran açılır.  
@@ -134,6 +156,7 @@ Kodlamada kullanacağınız sesi seçebilir ya da bilgisayarınızdaki bir sesi 
 - Ses listesine (soldaki panel) ses ekleme
 
 ### Ek işlevler {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Sol alttaki **ek işlev** düğmesine (kırmızı kutu) tıkladığınızda ya da fareyi üzerine getirdiğinizde üç ek işlev seçeneği görünür.  
@@ -143,6 +166,7 @@ Sol alttaki **ek işlev** düğmesine (kırmızı kutu) tıkladığınızda ya d
 - Rastgele ses ekleme: bütün ses listesinden rastgele seçilen bir sesi ekler
 
 ### Kodlamada ses kullanma {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Ses listesine (soldaki panel) eklenen sesleri kodlamada kullanabilirsiniz.
@@ -156,11 +180,13 @@ Kod çalıştığında seçtiğiniz ses bilgisayarınızın hoparlöründen çal
 <br>
 
 ## Örnek {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Programa bir robot eklenmişse, robotlara göre basit örnekleri açıp deneyebilirsiniz.
 
 ### Örnek seçme {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Örnek düğmesine bastığınızda yukarıdaki gibi bir **Örnek Seç** ekranı açılır.   
@@ -219,6 +245,7 @@ Açılabilen dosya uzantıları '.block' ve '.py' dosyalarıdır.
 ## Kodu çalıştırma / durdurma {#run-stop}
 
 ### Çalıştır (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 O an etkin olan düzenleyicide yazılmış blok kodunu ya da betik kodunu yorumlayıp çalıştırır.  
@@ -227,6 +254,7 @@ Yazdığınız koda göre programa bağlı robotu denetleyebilirsiniz.
 Kod çalışırken yazılmış kodu değiştiremezsiniz.
 
 ### Durdur (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Kodun çalışmasını durdurur.
@@ -235,6 +263,7 @@ Kodun çalışmasını durdurur.
 <br>
 
 ## Yapay Zekâ ile Kodlama {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Üst menüdeki **Yapay Zekâ ile Kodlama** düğmesine bastığınızda ekranın sağında yapay zekâ sohbet paneli açılır.  
@@ -250,6 +279,7 @@ RobomationLAB'in içindeki **yapay zekâ sohbet botuyla** konuşarak yapay zekâ
 <br>
 
 ## Kodu Kopyala {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 O an etkin olan düzenleyicide yazılmış kodu panoya kopyalayabilirsiniz.  
@@ -266,6 +296,7 @@ Kopyaladığınız kodu Ctrl+V ile istediğiniz yere yapıştırabilirsiniz.
 <br>
 
 ## Düzenleyici seçimi {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 **Blok** ve **Python** düzenleyicilerinden istediğinizi seçerek kod yazabilirsiniz.  
@@ -288,6 +319,7 @@ Python düzenleyicisinde yazdığınız kod, yeniden **blok kodlama düzenleyici
 <br>
 
 ## Ayarlar {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Toplam 21 dil arasından kullanmak istediğinizi seçebilirsiniz.
 <br>
 
 ## Destek {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Programın bölümleri ve kullanımı, her blok/betik kodunun işlevi ve sözdiz
 - Alışveriş Merkezi: Robomation'ın alışveriş sayfasına gider.
 - Hakkında: programın sürümünü ve güncelleme geçmişini, kullanım koşullarını, gizlilik ilkelerini görebilirsiniz.
 - Bize Ulaşın: programı kullanırken aklınıza takılanları ya da hataları iletebilirsiniz.
-
-<br>

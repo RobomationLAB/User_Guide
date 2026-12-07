@@ -295,5 +295,3 @@ Przy kodzie przeznaczonym dla robota lub modułu rozszerzenia wybranie **Wstaw k
 
 Kategorię kodu dodanego do programu wraz z robotem lub modułem rozszerzenia, z której już nie korzystasz,  
 usuniesz z palety kodu przez **kliknięcie prawym przyciskiem myszy → Usuń**.
-
-<br>

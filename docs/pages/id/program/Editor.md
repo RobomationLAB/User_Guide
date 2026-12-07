@@ -295,5 +295,3 @@ Untuk kode khusus robot/modul ekstensi, saat Anda memilih **Sisipkan Kode**, kod
 
 Kategori kode khusus robot / modul ekstensi yang sudah Anda tambahkan ke program tetapi tidak dipakai lagi  
 dapat Anda keluarkan dari palet kode lewat **klik kanan → Hapus**.
-
-<br>

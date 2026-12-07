@@ -295,5 +295,3 @@ For code dedicated to a robot / extension module, choosing **Insert Code** inser
 
 For code categories dedicated to robots / extension modules you added to the program that you no longer use,  
 you can remove them from the code palette with **right-click → Remove**.
-
-<br>

@@ -2,8 +2,10 @@
 node_modules/
 !package-lock.json
 
-docs/.vitepress/dist
-docs/.vitepress/cache
+docs/.vitepress/*
+!docs/.vitepress/config.js
+!docs/.vitepress/locale/
+!docs/.vitepress/theme/
 
 .claude/*
 !.claude/skills/

@@ -4,6 +4,8 @@ title: Menu superior
 
 # Menu superior
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 No **menu superior** estão reunidas as funções mais usadas do programa: ligar o adaptador e os robôs, guardar e abrir ficheiros e outras.  
 A seguir são descritas por ordem as funções de cada menu. 
 
@@ -23,6 +25,7 @@ Quando o **editor de Python** está ativo, o texto do logótipo aparece como **S
 <br>
 
 ## Procurar adaptador {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Aqui podes **procurar o adaptador que comunica com o robô e ligá-lo ao programa**.
@@ -56,6 +59,7 @@ Nesse caso, procura o programa a que o adaptador está ligado, desliga-o aí, vo
 <br>
 
 ## Selecionar robô {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Aqui podes **escolher o robô que vais usar** no programa e **registar a informação desse robô e os respetivos blocos/códigos de script**. 
@@ -64,9 +68,24 @@ Para poderes controlar um robô no programa, tens primeiro de acrescentar ao pro
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Se clicares no botão **Robô**, aparece uma janela com a lista dos robôs disponíveis no programa.  
+Se clicares no botão **Robô**, a lista de robôs disponíveis no programa é apresentada em ecrã inteiro.  
 
-Escolhe o robô que queres e clica no botão **Adicionar**: a informação desse robô e os respetivos blocos/códigos de script são registados no programa.  
+Ao clicares no robô que queres, as informações desse robô e os seus blocos / código de script próprios ficam logo registados no programa, uma unidade de cada vez.  
+- **Pesquisar**: escreve o nome de um robô para encontrares o que procuras.
+- **Voltar**: volta ao ecrã anterior sem adicionar nenhum robô.
+
+### Adicionar vários robôs de uma vez {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Se quiseres adicionar vários tipos de robô, ou várias unidades do mesmo robô, de uma só vez, clica no botão **Selecionar vários robôs** no canto superior direito.  
+
+1. Clica nos robôs que queres adicionar para os marcares.
+2. Com os botões **− / +** à direita do nome de um robô marcado, define quantas unidades adicionar. Também podes escrever o número diretamente, e podes adicionar até 10 unidades de cada tipo de robô.
+3. Ao clicares no botão **Adicionar**, os robôs marcados ficam registados no programa na quantidade que definiste.
+
+Os robôs que desmarcares não são adicionados.  
+O botão **Cancelar** limpa todas as marcas e quantidades e leva-te de volta ao primeiro ecrã, onde clicas num robô para o adicionares uma unidade de cada vez.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Assim podes mover e controlar livremente o hardware real do robô — sensores, 
 No RobomationLAB podes ligar e usar tantos robôs quantos quiseres, independentemente do tipo e da quantidade.  
 
 Mas, se quiseres ligar e usar vários robôs ao mesmo tempo, têm de estar ligados ao programa tantos adaptadores quantos robôs queres usar, e tens de acrescentar ao programa tantos robôs quantos queres usar.  
+Várias unidades do mesmo robô podem ser adicionadas de uma só vez com [**Adicionar vários robôs de uma vez**](#robot-multiselect).  
 
 <br>
 
 ## Selecionar módulo de extensão {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Os módulos de extensão são módulos que oferecem **funções ampliadas baseadas em IA: reconhecimento de voz, reconhecimento de imagem, análise de imagem e mais**.  
@@ -97,7 +118,7 @@ Aqui podes **escolher o módulo de extensão que vais usar** no programa e **reg
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Se clicares no botão **Extensão**, aparece um ecrã com a lista dos módulos de extensão disponíveis no programa.  
+Se clicares no botão **Extensão**, a lista dos módulos de extensão disponíveis no programa é apresentada em ecrã inteiro.  
 - Conversão de fala em texto
 - Detecção facial
 - Detecção facial detalhada
@@ -125,6 +146,7 @@ Se já não precisares de um módulo de extensão que escolheste, podes retirá-
 Aqui podes escolher sons para usar na programação ou acrescentar ao programa sons que tens no teu computador.
 
 ### Escolher um som {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Se clicares no botão **Som**, aparece um ecrã onde podes escolher entre os vários sons que o programa oferece.  
@@ -134,6 +156,7 @@ Podes usar as funções seguintes.
 - Acrescentar o som à lista de sons (painel da esquerda)
 
 ### Funções ampliadas {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Se clicares no botão de **extensão** em baixo à esquerda (caixa vermelha) ou passares o rato por cima, aparecem três opções de funções ampliadas.  
@@ -143,6 +166,7 @@ Podes usar as funções seguintes.
 - Acrescentar um som aleatório: acrescenta um som escolhido ao acaso de toda a lista de sons
 
 ### Usar sons na programação {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Os sons acrescentados à lista de sons (painel da esquerda) podem ser usados na programação.
@@ -156,11 +180,13 @@ Quando o código é executado, o som escolhido é reproduzido pelos altifalantes
 <br>
 
 ## Exemplo {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Se houver um robô acrescentado ao programa, podes abrir e experimentar exemplos simples para cada robô.
 
 ### Escolher um exemplo {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Se clicares no botão Exemplo, aparece o ecrã **Selecionar exemplo** que vês acima.   
@@ -219,6 +245,7 @@ Atenção: ao abrir um ficheiro «.py», se ele não corresponder ao formato de 
 ## Executar / parar o código {#run-stop}
 
 ### Executar (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Interpreta e executa o código de blocos ou o código de script escrito no editor que está ativo.  
@@ -227,6 +254,7 @@ Conforme o código que escreveste, podes controlar o robô ligado ao programa.
 Enquanto o código está a ser executado, não podes alterar o código escrito.
 
 ### Parar (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Para a execução do código.
@@ -235,6 +263,7 @@ Para a execução do código.
 <br>
 
 ## Programação com IA {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Se clicares no botão **Programação com IA** do menu superior, abre-se à direita do ecrã o painel do chatbot de IA.  
@@ -250,6 +279,7 @@ Podes usar as funções seguintes.
 <br>
 
 ## Copiar código {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Aqui podes copiar para a área de transferência o código escrito no editor que está ativo.  
@@ -266,6 +296,7 @@ O código copiado pode ser colado onde quiseres com Ctrl+V.
 <br>
 
 ## Definições do editor {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Podes escolher entre **Bloco** e **Python** o editor com que queres programar.  
@@ -288,6 +319,7 @@ O código que escreves no editor de Python é convertido em blocos quando voltas
 <br>
 
 ## Definições {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Podes escolher o idioma que queres usar de entre 21 idiomas.
 <br>
 
 ## Suporte {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Oferece descrições detalhadas dos componentes do programa e da forma de os usa
 - Loja online: vai para a página da loja online da Robomation.
 - Sobre: aqui podes ver a versão do programa e o histórico de atualizações, os termos de utilização, a política de privacidade e mais.
 - Contacte-nos: aqui podes colocar dúvidas que tenhas ao usar o programa, comunicar erros e mais.
-
-<br>

@@ -5,6 +5,7 @@ title: Esikatselu
 # Esikatselu
 
 **Esikatselu** on alue, joka auttaa sinua robottikoodauksessa: täällä näet **robottien yhteydet** sekä koodin, kameran, konsolin ja muuta.  
+Esikatselu koostuu välilehdistä **Yhteydet · 3D-simulaatio · Python-esikatselu · Kamera · Konsoli**.  
 Alla kerrotaan, mitä toimintoja voit käyttää kullakin välilehdellä.
 
 ## Yhteydet {#robot-status}
@@ -30,6 +31,38 @@ Voit tallentaa anturien arvojen muutokset ja tallentaa sekä tiedostotiedot ett�
 
 <br>
 
+## 3D-simulaatio {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+3D-simulaatio-välilehdellä näet ohjelmaan lisäämäsi robotit 3D-näkymässä ja voit ajaa kirjoittamasi koodin virtuaalisella robotilla.  
+
+Tämä toiminto on käytettävissä vain, **kun olet lisännyt ohjelmaan robotin, joka tukee 3D-simulaatiota**.  
+
+Jos et ole lisännyt tuettua robottia, välilehdellä näkyy alla oleva ilmoitus.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Siitä näet, mitkä robotit tukevat 3D-simulaatiota, ja voit lisätä robotin [**Robotti**](Menu#robot)-valikosta.  
+3D-simulaatiota tukevia tuotteita lisätään vähitellen.  
+
+3D-simulaatio toimii näin.  
+
+- Kun painat painiketta **Suorita**, 3D-näkymän robotti liikkuu koodisi mukaan.  
+Voit tarkistaa liikkeet 3D-näkymässä etukäteen, vaikka oikeaa robottia ei olisi yhdistetty, ja jos oikea robotti on yhdistetty, oikea robotti ja 3D-näkymän robotti liikkuvat yhdessä.
+- Jos olet lisännyt useita saman robotin yksilöitä, valitset **Robotti**-luettelosta, mikä näkyy näytöllä. (esimerkiksi RaccoonBot [0], RaccoonBot [1])
+- Kun painat robottiluettelon oikealla puolella olevaa **avaa uuteen ikkunaan** -kuvaketta, näet simulaattorin suurena erillisessä ikkunassa.  
+Simulaation tila ja katselukulma siirtyvät sellaisenaan uuteen ikkunaan, ja kun painat samaa kuvaketta uudelleen tai suljet ikkunan, näkymä palaa välilehdelle.  
+Koodin ajon aikana ikkunaa ei voi siirtää.
+- Kun levennät esikatselualuetta vetämällä sen vasemmasta reunasta, myös 3D-näkymä kasvaa.
+
+※ 3D-simulaatio tukee vain koreaa ja englantia.  
+Kun avaat sen toiminnolla **avaa uuteen ikkunaan**, se näkyy **koreaksi**, jos ohjelman [**kieli**](Menu#settings-language) on korea, ja kaikilla muilla kielillä **englanniksi**.
+
+※ 3D-simulaatio-välilehti on käytettävissä sekä **lohkoeditorissa** että **Python-editorissa**.
+
+<br>
+
 ## Python-esikatselu {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ Python-editorissa kirjoitat koodin itse, joten esikatselua ei ole.
 Kamera-välilehdellä näet reaaliajassa kuvan siitä kamerasta, joka on liitetty tietokoneeseen.  
 
 Tämä toiminto on käytössä vain, **jos olet lisännyt ohjelmaan laajennusmoduulin, joka käyttää kameraa**, ja silloin Kamera-välilehdelle luodaan kameramoduuli.  
-
 Kussakin kameramoduulissa voit käyttää näitä toimintoja.
+
 - Voit valita yhden niistä kameroista, jotka ovat juuri nyt käytettävissä tietokoneella, ja näyttää sen kuvan.
 - Painikkeella **Päällä / Pois** voit näyttää kamerakuvan tai pysäyttää sen.
 - Voit muuttaa **kameran tarkkuutta**.
@@ -74,5 +107,3 @@ Lohkolla **Näytä kuvaajassa** voit näyttää lukuarvot tunnisteittain **reaal
 Voit määrittää pienimmän arvon, suurimman arvon ja kuvaajan värin ja seurata näin, miten haluamasi arvot muuttuvat. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

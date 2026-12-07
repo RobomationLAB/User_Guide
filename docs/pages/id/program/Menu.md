@@ -4,6 +4,8 @@ title: Menu atas
 
 # Menu atas
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **Menu atas** mengumpulkan fungsi yang sering dipakai dalam program seperti menghubungkan dongle dengan robot serta menyimpan dan membuka berkas.  
 Di bawah ini dijelaskan fungsi tiap menu secara berurutan. 
 
@@ -23,6 +25,7 @@ Saat **penyunting Python** aktif, logo menampilkan tulisan **Script Composer**.
 <br>
 
 ## Dongle {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Anda dapat **mencari dongle yang berkomunikasi dengan robot lalu menghubungkannya ke program**.
@@ -56,6 +59,7 @@ Dalam hal itu, carilah program yang memegang dongle lalu putuskan koneksinya, ke
 <br>
 
 ## Robot {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Anda dapat **memilih robot yang akan dipakai di program** dan **mendaftarkan informasi serta blok/kode khusus robot itu**. 
@@ -64,9 +68,24 @@ Untuk mengendalikan robot di program, Anda harus lebih dulu menambahkan informas
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Saat Anda menekan tombol **Robot**, jendela sembul menampilkan daftar robot yang tersedia di program.  
+Saat Anda menekan tombol **Robot**, daftar robot yang tersedia di program ditampilkan satu layar penuh.  
 
-Pilih robot yang diinginkan lalu klik tombol **Tambah**, maka informasi serta blok/kode khusus robot itu didaftarkan ke program.  
+Saat Anda mengeklik robot yang diinginkan, informasi robot itu beserta blok / kode skrip khususnya langsung terdaftar di program, satu unit setiap kali.  
+- **Cari**: ketik nama robot untuk menemukan robot yang Anda cari.
+- **Kembali**: kembali ke layar sebelumnya tanpa menambahkan robot.
+
+### Menambahkan beberapa robot sekaligus {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Bila ingin menambahkan beberapa jenis robot, atau beberapa unit robot yang sama, sekaligus, tekan tombol **Pilih Beberapa Robot** di kanan atas.  
+
+1. Klik robot yang ingin ditambahkan sehingga tercentang.
+2. Dengan tombol **− / +** di kanan nama robot yang tercentang, tentukan berapa unit yang ditambahkan. Angkanya juga bisa diketik langsung, dan tiap jenis robot dapat ditambahkan hingga 10 unit.
+3. Saat Anda menekan tombol **Tambahkan**, robot yang tercentang terdaftar di program sebanyak jumlah yang Anda tentukan.
+
+Robot yang centangnya Anda lepas tidak ditambahkan.  
+Menekan tombol **Batal** akan mengosongkan semua centang dan jumlah, lalu kembali ke layar awal tempat Anda mengeklik robot untuk menambahkannya satu per satu.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Dengan begitu Anda dapat menggerakkan dan mengendalikan perangkat keras robot ya
 Di RobomationLAB Anda dapat menghubungkan dan memakai robot sebanyak yang Anda mau, tanpa batasan jenis dan jumlah robot.  
 
 Namun, bila Anda ingin menghubungkan dan memakai beberapa robot sekaligus, dongle sebanyak jumlah robot yang dipakai harus terhubung ke program, dan robot sebanyak itu juga harus ditambahkan ke program.  
+Beberapa unit robot yang sama dapat ditambahkan sekaligus lewat [**Menambahkan beberapa robot sekaligus**](#robot-multiselect).  
 
 <br>
 
 ## Ekstensi {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Modul ekstensi adalah modul yang menyediakan **fungsi tambahan berbasis AI seperti pengenalan ucapan, pengenalan citra, dan analisis gambar**.  
@@ -97,7 +118,7 @@ Anda dapat **memilih modul ekstensi yang akan dipakai di program** dan **mendaft
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Saat Anda menekan tombol **Ekstensi**, muncul layar dengan jendela sembul berisi daftar modul ekstensi yang tersedia di program.  
+Saat Anda menekan tombol **Ekstensi**, daftar modul ekstensi yang tersedia di program ditampilkan satu layar penuh.  
 - Ucapan ke Teks
 - Deteksi Wajah
 - Deteksi Wajah Terperinci
@@ -125,6 +146,7 @@ Bila modul ekstensi yang dipilih tidak diperlukan lagi, Anda dapat mengeluarkann
 Anda dapat memilih suara untuk dipakai saat memprogram atau menambahkan sendiri suara yang ada di komputer ke program.
 
 ### Memilih suara {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Saat Anda menekan tombol **Suara**, muncul layar untuk memilih berbagai suara yang disediakan program.  
@@ -134,6 +156,7 @@ Anda dapat memakai fungsi berikut:
 - Menambahkan suara ke daftar suara (panel sebelah kiri)
 
 ### Fungsi tambahan {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Saat Anda mengeklik atau mengarahkan tetikus ke tombol **tambahan** (kotak merah) di kiri bawah, muncul tiga pilihan fungsi tambahan.  
@@ -143,6 +166,7 @@ Anda dapat memakai fungsi berikut:
 - Menambahkan suara acak: menambahkan satu suara yang dipilih acak dari seluruh daftar suara
 
 ### Memakai suara saat memprogram {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Suara yang sudah ditambahkan ke daftar suara (panel sebelah kiri) dapat dipakai saat memprogram.
@@ -156,11 +180,13 @@ Saat kode dijalankan, suara yang Anda pilih diputar lewat pengeras suara kompute
 <br>
 
 ## Contoh {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Bila program sudah memiliki robot, Anda dapat membuka contoh-contoh sederhana tiap robot untuk dicoba.
 
 ### Memilih contoh {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Saat Anda menekan tombol Contoh, muncul layar **Pilih Contoh** seperti di atas.   
@@ -219,6 +245,7 @@ Saat membuka berkas '.py', bila kodenya tidak sesuai format kode Block Composer 
 ## Menjalankan / menghentikan kode {#run-stop}
 
 ### Jalankan (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Menafsirkan lalu menjalankan kode blok atau kode Python yang ditulis di penyunting yang sedang aktif.  
@@ -227,6 +254,7 @@ Sesuai kode yang Anda tulis, Anda dapat mengendalikan robot yang terhubung ke pr
 Selama kode berjalan, Anda tidak dapat mengubah kode yang sudah ditulis.
 
 ### Berhenti (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Menghentikan jalannya kode.
@@ -235,6 +263,7 @@ Menghentikan jalannya kode.
 <br>
 
 ## Pemrograman AI {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Saat Anda menekan tombol **Pemrograman AI** di menu atas, panel obrolan AI terbuka di sebelah kanan layar.  
@@ -250,6 +279,7 @@ Anda dapat memakai fungsi berikut:
 <br>
 
 ## Salin Kode {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Anda dapat menyalin ke papan klip kode yang ditulis di penyunting yang sedang aktif.  
@@ -266,6 +296,7 @@ Kode yang disalin dapat Anda tempelkan ke tempat yang diinginkan dengan Ctrl+V.
 <br>
 
 ## Pemilihan penyunting {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Anda dapat memilih penyunting yang diinginkan antara **Blok** dan **Python** untuk memprogram.  
@@ -288,6 +319,7 @@ Kode yang Anda tulis di penyunting Python akan diubah menjadi blok saat Anda kem
 <br>
 
 ## Pengaturan {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Anda dapat memilih bahasa yang ingin dipakai dari total 21 bahasa.
 <br>
 
 ## Dukungan {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Halaman itu menjelaskan secara terperinci bagian-bagian dan cara memakai program
 - Pusat Perbelanjaan: menuju laman belanja Robomation.
 - Tentang: Anda dapat melihat versi dan riwayat pembaruan program, syarat penggunaan, dan kebijakan privasi.
 - Hubungi Kami: Anda dapat menanyakan hal yang ingin diketahui atau melaporkan galat saat memakai program.
-
-<br>

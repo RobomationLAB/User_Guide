@@ -294,5 +294,3 @@ Pour les codes propres aux robots et aux modules d'extension, si tu choisis **In
 
 Les catégories de code propres aux robots / aux modules d'extension que tu as ajoutées au programme et que tu n'utilises plus  
 peuvent être retirées de la palette de code avec **clic droit de la souris → Supprimer**.
-
-<br>

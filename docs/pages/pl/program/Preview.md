@@ -5,6 +5,7 @@ title: Podgląd
 # Podgląd
 
 **Podgląd** to obszar, w którym sprawdzasz **Połączenia** oraz korzystasz z kodu, kamery, konsoli i innych rzeczy pomocnych przy programowaniu robota.  
+Podgląd składa się z kart **Połączenia · Symulacja 3D · Podgląd kodu Python · Kamera · Konsola**.  
 Poniżej opisujemy funkcje dostępne na poszczególnych kartach.
 
 ## Połączenia {#robot-status}
@@ -30,6 +31,38 @@ Możesz rejestrować zmiany wartości czujnika, a zapisane dane i obraz wykresu 
 
 <br>
 
+## Symulacja 3D {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+Na karcie Symulacja 3D możesz oglądać roboty dodane do programu w widoku 3D i uruchamiać napisany kod na wirtualnym robocie.  
+
+Ta funkcja jest dostępna tylko wtedy, **gdy dodasz do programu robota obsługującego symulację 3D**.  
+
+Jeśli nie dodasz obsługiwanego robota, karta pokazuje poniższy komunikat.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Widać na nim, które roboty obsługują symulację 3D, a robota dodasz w menu [**Robot**](Menu#robot).  
+Produkty obsługujące symulację 3D będą dodawane stopniowo.  
+
+Symulacja 3D działa następująco.  
+
+- Po kliknięciu przycisku **Uruchom** robot w widoku 3D porusza się zgodnie z twoim kodem.  
+Ruchy możesz sprawdzić w widoku 3D wcześniej, nawet bez podłączonego prawdziwego robota, a gdy prawdziwy robot jest podłączony, porusza się razem z robotem w widoku 3D.
+- Jeśli dodałeś kilka sztuk tego samego robota, na liście **Robot** wybierasz, który ma być widoczny na ekranie. (na przykład RaccoonBot [0], RaccoonBot [1])
+- Po kliknięciu ikony **otwórz w nowym oknie** po prawej stronie listy robotów zobaczysz symulator w powiększeniu w osobnym oknie.  
+Stan symulacji i kąt widzenia przenoszą się do nowego okna bez zmian, a po ponownym kliknięciu tej samej ikony lub zamknięciu okna widok wraca na kartę.  
+W trakcie wykonywania kodu okna nie można przenieść.
+- Gdy poszerzysz obszar podglądu, przeciągając jego lewą krawędź, widok 3D powiększa się razem z nim.
+
+※ Symulacja 3D obsługuje tylko język koreański i angielski.  
+Gdy otworzysz ją przez **otwórz w nowym oknie**, wyświetla się po **koreańsku**, jeśli [**język**](Menu#settings-language) programu to koreański, a przy wszystkich innych językach — po **angielsku**.
+
+※ Karta Symulacja 3D jest dostępna zarówno w **edytorze blokowym**, jak i w **edytorze Pythona**.
+
+<br>
+
 ## Podgląd kodu Python {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ W edytorze Pythona kod pisze sam użytkownik, więc podglądu tam nie ma.
 Na karcie Kamera widzisz na żywo obraz z kamery podłączonej do komputera.  
 
 Ta funkcja włącza się tylko wtedy, **gdy do programu dodasz moduł rozszerzenia korzystający z kamery**; wtedy na karcie Kamera pojawia się moduł kamery.  
-
 W każdym module kamery dostępne są następujące funkcje.
+
 - Możesz wybrać jedną z kamer dostępnych w komputerze i wyświetlić jej obraz.
 - Przyciskiem **Wł. / Wył.** możesz włączyć albo zatrzymać obraz z kamery.
 - Możesz zmienić **rozdzielczość kamery**.
@@ -74,5 +107,3 @@ Blok **Pokaż na wykresie** pozwala pokazać wartości liczbowe jako **wykres na
 Ustawiając wartość minimalną, maksymalną i kolor wykresu, zobaczysz zmiany interesującej cię wartości. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

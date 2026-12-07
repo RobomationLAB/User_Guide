@@ -5,6 +5,7 @@ title: Preview
 # Preview
 
 **Preview** is the area that supports robot coding — checking the **robot connection status**, the code, the camera, the console, and so on.  
+Preview is made up of the **Connections · 3D Simulation · Python Preview · Camera · Console** tabs.  
 Below we explain the features available in each tab.
 
 ## Connections {#robot-status}
@@ -30,6 +31,38 @@ You can record how the sensor values change, and save the recorded data file and
 
 <br>
 
+## 3D Simulation {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+In the 3D Simulation tab you can see the robots you added to the program on a 3D view and run the code you wrote on a virtual robot.  
+
+This feature is available only **when you have added a robot that supports 3D simulation to the program**.  
+
+If you have not added a supported robot, the tab shows the notice below.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+There you can see which robots support 3D simulation and add one from the [**Robot**](Menu#robot) menu.  
+More and more products that support 3D simulation will be added over time.  
+
+3D simulation works as follows.  
+
+- When you press the **Run** button, the robot in the 3D view moves according to your code.  
+You can check the movements in the 3D view in advance even when no real robot is connected, and when a real robot is connected the real robot and the robot in the 3D view move together.
+- When you have added several units of the same robot, you can choose which one to show from the **Robot** list. (for example RaccoonBot [0], RaccoonBot [1])
+- Press the **open in a new window** icon to the right of the robot list to see the simulator larger in a separate window.  
+The simulation state and the camera angle carry over when you move to the new window, and pressing the same icon again or closing the new window brings it back to the tab.  
+You cannot move the window while your code is running.
+- If you drag the left edge of the preview area to make it wider, the 3D view grows with it.
+
+※ 3D Simulation supports only Korean and English.  
+When you open it with **open in a new window**, it is shown in **Korean** if the program [**language**](Menu#settings-language) is Korean, and in **English** for all other languages.
+
+※ The 3D Simulation tab is provided in both the **block coding editor** and the **Python editor**.
+
+<br>
+
 ## Python Preview {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ It is not provided in the Python editor, because there the user writes the code 
 In the Camera tab you can see the view of a camera connected to your PC in real time.  
 
 This feature is enabled only **when you have added an extension module that uses the camera to the program**, and a camera module is then created in the Camera tab.  
-
 In each camera module you can use the following features.
+
 - You can choose one of the cameras currently available on your PC and show its view.
 - You can show or stop the camera view with the **On / Off** button.
 - You can change the **camera resolution**.
@@ -74,5 +107,3 @@ Using the **scope** block, you can express numeric values per tag as a **real-ti
 By setting the minimum, the maximum, and the graph color, you can visually check how the value you want changes. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

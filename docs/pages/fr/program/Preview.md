@@ -5,6 +5,7 @@ title: Aperçu
 # Aperçu
 
 L'**aperçu** est la zone qui accompagne la programmation des robots : tu y vois l'**état de la connexion des robots** et tu y as aussi le code, la caméra, la console et plus encore.  
+L'aperçu est composé des onglets **Connexions · Simulation 3D · Aperçu Python · Caméra · Console**.  
 Ci-dessous sont décrites les fonctions que tu peux utiliser dans chaque onglet.
 
 ## État de la connexion des robots {#robot-status}
@@ -30,6 +31,38 @@ Tu peux enregistrer la variation des valeurs du capteur et enregistrer dans des 
 
 <br>
 
+## Simulation 3D {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+Dans l'onglet Simulation 3D, tu peux voir en 3D les robots que tu as ajoutés au programme et exécuter le code que tu as écrit sur un robot virtuel.  
+
+Cette fonction n'est disponible **que si tu as ajouté au programme un robot qui prend en charge la simulation 3D**.  
+
+Si tu n'as pas ajouté de robot pris en charge, l'onglet affiche l'avis ci-dessous.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Tu y vois quels robots prennent en charge la simulation 3D et tu peux en ajouter un depuis le menu [**Robot**](Menu#robot).  
+Les produits qui prennent en charge la simulation 3D s'ajouteront peu à peu.  
+
+La simulation 3D fonctionne ainsi.  
+
+- Quand tu cliques sur le bouton **Exécuter**, le robot de la vue 3D bouge en suivant ton code.  
+Tu peux vérifier les mouvements dans la vue 3D même sans robot réel connecté, et si un robot réel est connecté, le robot réel et celui de la vue 3D bougent ensemble.
+- Si tu as ajouté plusieurs unités du même robot, tu peux choisir dans la liste **Robot** celle qui s'affiche à l'écran. (par exemple RaccoonBot [0], RaccoonBot [1])
+- Clique sur l'icône **ouvrir dans une nouvelle fenêtre** à droite de la liste des robots pour voir le simulateur en grand dans une fenêtre séparée.  
+L'état de la simulation et l'angle de vue sont conservés lors du passage à la nouvelle fenêtre, et si tu cliques de nouveau sur la même icône ou que tu fermes la fenêtre, l'affichage revient dans l'onglet.  
+Tu ne peux pas déplacer la fenêtre pendant l'exécution du code.
+- Si tu élargis la zone d'aperçu en tirant son bord gauche, la vue 3D s'agrandit aussi.
+
+※ La simulation 3D ne prend en charge que le coréen et l'anglais.  
+Si tu l'ouvres avec **ouvrir dans une nouvelle fenêtre**, elle s'affiche en **coréen** lorsque la [**langue**](Menu#settings-language) du programme est le coréen, et en **anglais** pour toutes les autres langues.
+
+※ L'onglet Simulation 3D est proposé aussi bien dans l'**éditeur de blocs** que dans l'**éditeur Python**.
+
+<br>
+
 ## Aperçu Python {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ Dans l'éditeur de Python c'est l'utilisateur lui-même qui écrit le code, il n
 Dans l'onglet de la caméra tu peux voir en temps réel l'image d'une caméra branchée au PC.  
 
 Cette fonction n'est activée **que si tu as ajouté au programme un module d'extension qui utilise la caméra** ; dans ce cas un module de caméra est créé dans l'onglet de la caméra.  
-
 Dans chaque module de caméra tu peux utiliser les fonctions suivantes.
+
 - Tu peux choisir une des caméras disponibles sur le PC et afficher son image.
 - Avec le bouton **Activé / Désactivé** tu peux afficher ou arrêter l'image de la caméra.
 - Tu peux changer la **résolution de la caméra**.
@@ -74,5 +107,3 @@ Avec le bloc **graphique** tu peux représenter des valeurs numériques, par ét
 En réglant la valeur minimale, la valeur maximale et la couleur du graphique, tu vois visuellement la variation de la valeur qui t'intéresse. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

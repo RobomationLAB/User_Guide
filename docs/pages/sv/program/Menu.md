@@ -4,6 +4,8 @@ title: Övre menyn
 
 # Övre menyn
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 I **övre menyn** finns de funktioner du använder oftast i programmet, som att ansluta dongel och robot eller att spara och öppna filer.  
 Nedan beskrivs varje meny i tur och ordning. 
 
@@ -23,6 +25,7 @@ När **Python-redigeraren** är aktiv står det **Script Composer** i logotypen.
 <br>
 
 ## Dongel {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Här kan du **söka efter dongeln som kommunicerar med roboten och ansluta den till programmet**.
@@ -56,6 +59,7 @@ Leta i så fall rätt på programmet som dongeln är ansluten till, koppla från
 <br>
 
 ## Robot {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Här kan du **välja vilken robot du vill använda** i programmet och **registrera robotens information och dess egna block/skriptkoder**. 
@@ -64,9 +68,24 @@ För att kunna styra roboten från programmet måste du först lägga till robot
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-När du trycker på knappen **Robot** visas en lista i ett popup-fönster över de robotar som går att använda i programmet.  
+När du trycker på knappen **Robot** visas listan över de robotar som går att använda i programmet i helskärm.  
 
-Välj den robot du vill ha och klicka på **Lägg till**, så registreras robotens information och dess egna block/skriptkoder i programmet.  
+Klickar du på den robot du vill ha registreras den robotens information och dess egna block / skriptkod direkt i programmet, en robot i taget.  
+- **Sök**: skriv in en robots namn för att hitta den robot du vill ha.
+- **Tillbaka**: gå tillbaka till föregående skärm utan att lägga till någon robot.
+
+### Lägga till flera robotar på en gång {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Vill du lägga till flera sorters robotar, eller flera exemplar av samma robot, på en gång trycker du på knappen **Välj flera robotar** uppe till höger.  
+
+1. Klicka på de robotar du vill lägga till så att de är ikryssade.
+2. Med knapparna **− / +** till höger om en ikryssad robots namn bestämmer du hur många som ska läggas till. Du kan också skriva in antalet direkt, och du kan lägga till upp till 10 exemplar av varje sorts robot.
+3. Trycker du på knappen **Lägg till** registreras de ikryssade robotarna i programmet i det antal du har bestämt.
+
+Robotar som du kryssar ur läggs inte till.  
+Knappen **Avbryt** nollställer alla kryss och antal och tar dig tillbaka till den första skärmen, där du klickar på en robot för att lägga till en i taget.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ På så sätt kan du fritt röra och styra verklig robotmaskinvara som sensorer,
 I RobomationLAB kan du ansluta och använda hur många robotar du vill, oavsett typ och antal.  
 
 Om du vill använda flera robotar samtidigt måste dock lika många donglar vara anslutna till programmet som antalet robotar du vill använda, och du måste lägga till lika många robotar i programmet.  
+Flera exemplar av samma robot lägger du till på en gång med [**Lägga till flera robotar på en gång**](#robot-multiselect).  
 
 <br>
 
 ## Tillägg {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Tilläggen är moduler som ger **AI-baserade extrafunktioner som taligenkänning, bildigenkänning och bildanalys**.  
@@ -97,7 +118,7 @@ Här kan du **välja vilka tillägg du vill använda** i programmet och **regist
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-När du trycker på knappen **Tillägg** öppnas en skärm med en lista i ett popup-fönster över de tillägg som går att använda i programmet.  
+När du trycker på knappen **Tillägg** visas listan över de tillägg som går att använda i programmet i helskärm.  
 - Tal till text
 - Ansiktsdetektering
 - Detaljerad ansiktsdetektering
@@ -114,7 +135,7 @@ När du klickar på den modul du vill ha registreras tilläggets information och
 När du lägger till ett tillägg som använder kameran, som **Ansiktsdetektering** eller **Handdetektering**,  
 skapas en kameramodul på fliken [**Förhandsvisning – Kamera**](Preview#camera), och du kan ansluta en kamera till programmet.  
 
-Om du inte behöver ett tillägg längre kan du ta bort roboten ur listan med **högerklick → Ta bort**.
+Om du inte behöver ett tillägg längre kan du ta bort det ur listan med **högerklick → Ta bort**.
 
 <br>
 
@@ -125,6 +146,7 @@ Om du inte behöver ett tillägg längre kan du ta bort roboten ur listan med **
 Här kan du välja ljud att använda i programmeringen eller lägga till egna ljud från datorn i programmet.
 
 ### Välja ljud {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 När du trycker på knappen **Ljud** öppnas en skärm där du kan välja bland de olika ljud som programmet erbjuder.  
@@ -134,6 +156,7 @@ Där kan du göra följande.
 - Lägga till ljud i ljudlistan (vänstra panelen)
 
 ### Extrafunktioner {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Om du klickar på eller håller muspekaren över knappen längst ned till vänster (röd ruta) visas tre extrafunktioner.  
@@ -143,6 +166,7 @@ Där kan du göra följande.
 - Lägga till ett slumpmässigt ljud: lägger till ett slumpvis valt ljud ur hela ljudlistan
 
 ### Använda ljud i programmeringen {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Ljud som du har lagt till i ljudlistan (vänstra panelen) kan användas i programmeringen.
@@ -156,11 +180,13 @@ När koden körs spelas det valda ljudet upp genom datorns högtalare.
 <br>
 
 ## Exempel {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Om det finns en robot tillagd i programmet kan du öppna och prova enkla exempel för varje robot.
 
 ### Välja exempel {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 När du trycker på Exempel-knappen visas skärmen **Välj exempel** som på bilden ovan.   
@@ -219,6 +245,7 @@ Tänk på att en .py-fil kanske inte går att öppna om den inte följer Block C
 ## Kör / stoppa koden {#run-stop}
 
 ### Kör (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Tolkar och kör den blockkod eller skriptkod som finns i den redigerare som är aktiv.  
@@ -227,6 +254,7 @@ Beroende på koden kan du styra de robotar som är anslutna till programmet.
 Medan koden körs går det inte att ändra i den.
 
 ### Stoppa (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Stoppar körningen av koden.
@@ -235,6 +263,7 @@ Stoppar körningen av koden.
 <br>
 
 ## AI-kodning {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 När du trycker på knappen **AI-kodning** i övre menyn öppnas en panel med en AI-chattbot till höger på skärmen.  
@@ -250,6 +279,7 @@ Där kan du göra följande.
 <br>
 
 ## Kopiera kod {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Här kan du kopiera koden i den redigerare som är aktiv till urklipp.  
@@ -266,6 +296,7 @@ Den kopierade koden klistrar du in där du vill med Ctrl+V.
 <br>
 
 ## Redigerarinställningar {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Du kan välja mellan redigerarna **Block** och **Python** och programmera i den du vill.  
@@ -288,6 +319,7 @@ Koden du skriver i Python-redigeraren omvandlas till block när du växlar tillb
 <br>
 
 ## Inställningar {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Du kan välja bland 21 språk.
 <br>
 
 ## Support {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Där finns utförliga beskrivningar av programmets delar och hur de används, sa
 - Butik: går till Robomations butikssida.
 - Om: här ser du programmets version och uppdateringshistorik, användarvillkor, integritetspolicy med mera.
 - Kontakta oss: här kan du ställa frågor om programmet eller rapportera fel.
-
-<br>

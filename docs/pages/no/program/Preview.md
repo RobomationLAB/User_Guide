@@ -5,6 +5,7 @@ title: Forhåndsvisning
 # Forhåndsvisning
 
 **Forhåndsvisning** er området som hjelper deg med robotkodingen: her ser du **robotenes tilkobling** samt kode, kamera, konsoll med mer.  
+Forhåndsvisningen består av fanene **Tilkoblinger · 3D-simulering · Forhåndsvisning av Python · Kamera · Konsoll**.  
 Nedenfor beskrives de funksjonene du kan bruke under hver fane.
 
 ## Tilkoblinger {#robot-status}
@@ -30,6 +31,38 @@ Du kan registrere hvordan sensorverdiene endrer seg, og lagre både datafilen og
 
 <br>
 
+## 3D-simulering {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+I fanen 3D-simulering kan du se robotene du har lagt til i programmet i en 3D-visning og kjøre koden du har skrevet på en virtuell robot.  
+
+Funksjonen kan bare brukes **når du har lagt til en robot som støtter 3D-simulering i programmet**.  
+
+Har du ikke lagt til en robot som støttes, viser fanen meldingen nedenfor.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Der ser du hvilke roboter som støtter 3D-simulering, og kan legge til en fra menyen [**Robot**](Menu#robot).  
+Produkter som støtter 3D-simulering kommer til litt etter litt.  
+
+3D-simuleringen fungerer slik.  
+
+- Trykker du på knappen **Kjør**, beveger roboten i 3D-visningen seg etter koden din.  
+Du kan se bevegelsene i 3D-visningen på forhånd også uten at en ekte robot er tilkoblet, og er en ekte robot tilkoblet, beveger den ekte roboten og roboten i 3D-visningen seg sammen.
+- Har du lagt til flere eksemplarer av den samme roboten, velger du i listen **Robot** hvilken som vises på skjermen. (for eksempel RaccoonBot [0], RaccoonBot [1])
+- Trykker du på ikonet **åpne i nytt vindu** til høyre for robotlisten, kan du se simulatoren stort i et eget vindu.  
+Tilstanden til simuleringen og synsvinkelen følger med til det nye vinduet, og trykker du på det samme ikonet igjen eller lukker vinduet, går visningen tilbake til fanen.  
+Mens koden kjører, kan ikke vinduet flyttes.
+- Drar du i venstre kant av forhåndsvisningen for å gjøre den bredere, vokser 3D-visningen med.
+
+※ 3D-simuleringen støtter bare koreansk og engelsk.  
+Åpner du den med **åpne i nytt vindu**, vises den på **koreansk** hvis [**språket**](Menu#settings-language) i programmet er koreansk, og på **engelsk** for alle andre språk.
+
+※ Fanen 3D-simulering finnes både i **blokkeditoren** og i **Python-editoren**.
+
+<br>
+
 ## Forhåndsvisning av Python {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ I Python-editoren skriver du koden selv, og derfor er det ingen forhåndsvisning
 Under fanen Kamera ser du i sanntid bildet fra det kameraet som er koblet til PC-en.  
 
 Denne funksjonen virker bare **hvis du har lagt til et utvidelsesmodul som bruker kameraet, i programmet**, og det opprettes da et kameramodul under fanen Kamera.  
-
 I hvert kameramodul kan du bruke disse funksjonene.
+
 - Du kan velge ett av de kameraene som er tilgjengelige på PC-en akkurat nå, og få bildet vist.
 - Med knappen **På / Av** kan du vise eller stoppe kamerabildet.
 - Du kan endre **kameraets oppløsning**.
@@ -74,5 +107,3 @@ Med blokken **Vis i grafen** kan du vise tallverdier for hver etikett som en **g
 Du kan angi minsteverdi, størsteverdi og grafens farge og på den måten følge med på hvordan de verdiene du vil se, endrer seg. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

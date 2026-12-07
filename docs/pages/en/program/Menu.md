@@ -4,6 +4,8 @@ title: Top Menu
 
 # Top Menu
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 The **top menu** gathers the features used most often in the program, such as connecting a dongle and a robot, or saving and opening files.  
 Below we explain the features of each menu in order. 
 
@@ -23,6 +25,7 @@ When the **Python editor** is active, the logo text reads **Script Composer**.
 <br>
 
 ## Dongle {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 You can **search for the dongle that communicates with the robot and connect it to the program**.
@@ -56,6 +59,7 @@ In that case, find the program the dongle is connected to and disconnect it, the
 <br>
 
 ## Robot {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 You can **select the robot to use** in the program and **register that robot's information and its dedicated blocks / script code**. 
@@ -64,9 +68,24 @@ To control a robot from the program, you must first add the information and the 
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-When you press the **Robot** button, a popup shows the list of robots available in the program.  
+When you press the **Robot** button, the list of robots available in the program is shown full screen.  
 
-Select the robot you want and click the **Add** button, and that robot's information and its dedicated blocks / script code are registered in the program.  
+Click the robot you want, and that robot's information and its dedicated blocks / script code are registered in the program right away, one unit at a time.  
+- **Search**: type a robot's name to find the robot you want.
+- **Back**: go back to the previous screen without adding a robot.
+
+### Adding several robots at once {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+If you want to add several kinds of robot, or several units of the same robot, in one go, press the **Select Multiple Robots** button at the top right.  
+
+1. Click the robots you want to add so that they are checked.
+2. Use the **− / +** buttons to the right of a checked robot's name to set how many to add. You can also type the number directly, and you can add up to 10 units of each kind of robot.
+3. Press the **Add** button, and the checked robots are registered in the program in the numbers you set.
+
+Robots you uncheck are not added.  
+Pressing the **Cancel** button clears every check and count and takes you back to the first screen, where you click a robot to add one unit at a time.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ This lets you freely move and control the actual robot hardware — sensors, mot
 In RobomationLAB you can connect and use as many robots as you like, regardless of their kind or number.  
 
 However, if you want to connect and use several robots at the same time, you must have as many dongles connected to the program as the number of robots you want to use, and you must add as many robots to the program as the number of robots you want to use.  
+Several units of the same robot can be added in one go with [**Adding several robots at once**](#robot-multiselect).  
 
 <br>
 
 ## Extension {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 An extension module is a module that provides **AI-based extended features such as speech recognition, image recognition, and image analysis**.  
@@ -97,7 +118,7 @@ You can **select the extension module to use** in the program and **register tha
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-When you press the **Extension** button, a popup appears showing the list of extension modules available in the program.  
+When you press the **Extension** button, the list of extension modules available in the program is shown full screen.  
 - Speech to Text
 - Face Detection
 - Detailed Face Detection
@@ -125,6 +146,7 @@ If you no longer need the extension module you selected, you can remove it from 
 You can select a sound to use in your coding, or add a sound from your own offline files to the program.
 
 ### Selecting a sound {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 When you press the **Sound** button, a screen appears where you can select from the various sounds the program provides.  
@@ -134,6 +156,7 @@ The following features are available.
 - Adding a sound to the sound list (the left panel)
 
 ### Extra features {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 If you click or hover over the **extension** button (the red box) at the bottom left, three extra feature options appear.  
@@ -143,6 +166,7 @@ The following features are available.
 - Add a random sound: adds a sound picked at random from the whole sound list
 
 ### Using sounds in your coding {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Sounds added to the sound list (the left panel) can be used in your coding.
@@ -156,11 +180,13 @@ When the code runs, the selected sound is played through your computer's speaker
 <br>
 
 ## Example {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 If a robot has been added to the program, you can load and try out simple examples for each robot.
 
 ### Selecting an example {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 When you press the Example button, the **Select Example** screen shown above appears.   
@@ -219,6 +245,7 @@ Please note that when you open a '.py' file, the file may not open properly if i
 ## Run / stop the code {#run-stop}
 
 ### Run (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Interprets and runs the block code or the script code written in the currently active editor.  
@@ -227,6 +254,7 @@ Depending on the code you wrote, you can control the robots connected to the pro
 While the code is running, you cannot modify the code you have written.
 
 ### Stop (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Stops the code from running.
@@ -235,6 +263,7 @@ Stops the code from running.
 <br>
 
 ## AI Coding {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 When you press the **AI Coding** button in the top menu, an AI chatbot panel opens on the right side of the screen.  
@@ -250,6 +279,7 @@ The following features are available.
 <br>
 
 ## Code Copy {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 You can copy the code written in the currently active editor to the clipboard.  
@@ -266,6 +296,7 @@ You can paste the copied code wherever you want with Ctrl+V.
 <br>
 
 ## Editor settings {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 You can choose the editor you want — **block coding** or **Python** — and code in it.  
@@ -288,6 +319,7 @@ The code you write in the Python editor is converted into blocks when you switch
 <br>
 
 ## Settings {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ You can choose the language you want from a total of 21 languages.
 <br>
 
 ## Support {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ It provides detailed explanations of the program's components and how to use the
 - Shopping Mall: goes to Robomation's shopping mall page.
 - About: lets you check the program version and update history, the terms of use, the privacy policy, and so on.
 - Contact Us: lets you ask about anything you are curious about while using the program, report bugs, and so on.
-
-<br>

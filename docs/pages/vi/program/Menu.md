@@ -4,6 +4,8 @@ title: Menu trên cùng
 
 # Menu trên cùng
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **Menu trên cùng** gom những chức năng hay dùng trong chương trình như nối đầu thu với robot, lưu và mở tệp.  
 Dưới đây là chức năng của từng menu theo thứ tự. 
 
@@ -23,6 +25,7 @@ Khi **trình soạn thảo Python** đang bật, logo hiện chữ **Script Comp
 <br>
 
 ## Đầu thu USB {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Bạn **tìm đầu thu để giao tiếp với robot và nối nó vào chương trình**.
@@ -56,6 +59,7 @@ Trong trường hợp đó, hãy tìm chương trình đang giữ đầu thu và
 <br>
 
 ## Robot {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Bạn **chọn robot sẽ dùng trong chương trình** và **đăng ký thông tin cùng khối/mã lệnh riêng của robot đó**. 
@@ -64,9 +68,24 @@ Bạn **chọn robot sẽ dùng trong chương trình** và **đăng ký thông 
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Khi bạn bấm nút **Robot**, cửa sổ bật lên hiện danh sách các robot dùng được trong chương trình.  
+Khi bạn bấm nút **Robot**, danh sách các robot dùng được trong chương trình hiện ra toàn màn hình.  
 
-Bạn chọn robot mong muốn rồi bấm nút **Thêm**, thông tin và khối/mã lệnh riêng của robot đó sẽ được đăng ký vào chương trình.  
+Bấm vào robot bạn muốn thì thông tin của robot đó cùng khối / mã lệnh riêng của nó được đăng ký ngay vào chương trình, mỗi lần 1 con.  
+- **Tìm kiếm**: nhập tên robot để tìm robot bạn muốn.
+- **Quay lại**: quay về màn hình trước mà không thêm robot nào.
+
+### Thêm nhiều robot cùng lúc {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Nếu muốn thêm nhiều loại robot, hoặc nhiều con cùng một loại, trong một lần, hãy bấm nút **Chọn nhiều robot** ở góc trên bên phải.  
+
+1. Bấm vào các robot cần thêm để đánh dấu chọn.
+2. Dùng nút **− / +** bên phải tên robot đã chọn để định số lượng cần thêm. Bạn cũng có thể nhập số trực tiếp, và mỗi loại robot thêm được tối đa 10 con.
+3. Bấm nút **Thêm** thì các robot đã chọn được đăng ký vào chương trình đúng số lượng bạn đã định.
+
+Những robot bạn bỏ đánh dấu sẽ không được thêm.  
+Bấm nút **Hủy** sẽ xóa toàn bộ đánh dấu và số lượng, rồi quay về màn hình đầu tiên, nơi bạn bấm từng robot để thêm từng con một.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Nhờ vậy bạn cho phần cứng robot thật như cảm biến, động cơ,
 Trong RobomationLAB, bạn nối và dùng bao nhiêu robot cũng được, không phụ thuộc loại và số lượng robot.  
 
 Tuy nhiên, nếu muốn nối và dùng nhiều robot cùng lúc, bạn phải nối vào chương trình đủ số đầu thu bằng số robot muốn dùng, và phải thêm vào chương trình đủ số robot đó.  
+Nhiều con cùng một loại robot có thể thêm một lần bằng [**Thêm nhiều robot cùng lúc**](#robot-multiselect).  
 
 <br>
 
 ## Tiện ích mở rộng {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Tiện ích mở rộng là những mô-đun cung cấp **các chức năng mở rộng dựa trên AI như nhận dạng giọng nói, nhận dạng hình ảnh, phân tích ảnh**.  
@@ -97,7 +118,7 @@ Bạn **chọn tiện ích mở rộng sẽ dùng trong chương trình** và **
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Khi bạn bấm nút **Tiện ích mở rộng**, màn hình hiện cửa sổ bật lên với danh sách các tiện ích mở rộng dùng được trong chương trình.  
+Khi bạn bấm nút **Tiện ích mở rộng**, danh sách các tiện ích mở rộng dùng được trong chương trình hiện ra toàn màn hình.  
 - Chuyển giọng nói thành văn bản
 - Nhận diện khuôn mặt
 - Nhận diện khuôn mặt chi tiết
@@ -125,6 +146,7 @@ Nếu không cần tiện ích mở rộng đã chọn nữa, bạn bỏ nó kh�
 Bạn chọn âm thanh để dùng khi lập trình hoặc tự thêm âm thanh có sẵn trên máy vào chương trình.
 
 ### Chọn âm thanh {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Khi bạn bấm nút **Âm thanh**, màn hình chọn nhiều âm thanh mà chương trình cung cấp hiện ra.  
@@ -134,6 +156,7 @@ Bạn dùng được những chức năng sau:
 - Thêm âm thanh vào danh sách âm thanh (bảng bên trái)
 
 ### Chức năng mở rộng {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Khi bạn bấm hoặc đưa chuột lên nút **mở rộng** (khung đỏ) ở góc dưới bên trái, ba tùy chọn mở rộng hiện ra.  
@@ -143,6 +166,7 @@ Bạn dùng được những chức năng sau:
 - Thêm âm thanh ngẫu nhiên: thêm một âm thanh được chọn ngẫu nhiên trong toàn bộ danh sách âm thanh
 
 ### Dùng âm thanh khi lập trình {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Bạn dùng được khi lập trình những âm thanh đã thêm vào danh sách âm thanh (bảng bên trái).
@@ -156,11 +180,13 @@ Khi mã chạy, âm thanh bạn chọn được phát qua loa của máy tính.
 <br>
 
 ## Ví dụ {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Nếu chương trình đã có robot, bạn mở được những ví dụ đơn giản của từng robot để trải nghiệm.
 
 ### Chọn ví dụ {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Khi bạn bấm nút Ví dụ, màn hình **Chọn ví dụ** như trên hiện ra.   
@@ -219,6 +245,7 @@ Khi mở tệp '.py', nếu mã không hợp với định dạng mã của Bloc
 ## Chạy / dừng mã {#run-stop}
 
 ### Chạy (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Diễn giải và chạy mã khối hoặc mã lệnh đã viết trong trình soạn thảo đang bật.  
@@ -227,6 +254,7 @@ Tùy theo mã bạn viết, bạn điều khiển được robot đang nối v�
 Trong khi mã đang chạy, bạn không sửa được mã đã viết.
 
 ### Dừng (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Dừng việc chạy mã.
@@ -235,6 +263,7 @@ Dừng việc chạy mã.
 <br>
 
 ## Lập trình AI {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Khi bạn bấm nút **Lập trình AI** trên menu trên cùng, bảng trò chuyện AI mở ra ở bên phải màn hình.  
@@ -250,6 +279,7 @@ Bạn dùng được những chức năng sau:
 <br>
 
 ## Sao chép mã {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Bạn sao chép được vào bộ nhớ tạm phần mã đã viết trong trình soạn thảo đang bật.  
@@ -266,6 +296,7 @@ Bạn dán mã đã sao chép vào nơi mình muốn bằng Ctrl+V.
 <br>
 
 ## Chọn trình soạn thảo {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Bạn chọn trình soạn thảo mình muốn giữa **Khối** và **Python** để lập trình.  
@@ -288,6 +319,7 @@ Mã bạn viết trong trình soạn thảo Python sẽ được chuyển thành
 <br>
 
 ## Cài đặt {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Bạn chọn được ngôn ngữ mình muốn trong tổng cộng 21 ngôn ng�
 <br>
 
 ## Hỗ trợ {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Trang này giải thích chi tiết về các thành phần và cách dùng chư
 - Trung tâm mua sắm: chuyển đến trang mua sắm của Robomation.
 - Giới thiệu: bạn xem được phiên bản và lịch sử cập nhật của chương trình, điều khoản sử dụng, chính sách bảo mật.
 - Liên hệ với chúng tôi: bạn hỏi được những thắc mắc hay lỗi gặp phải khi dùng chương trình.
-
-<br>

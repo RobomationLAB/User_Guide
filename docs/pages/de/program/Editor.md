@@ -295,5 +295,3 @@ Bei den Codes der Roboter und Erweiterungen wird mit **Code einfügen** ein Meth
 
 Codekategorien der hinzugefügten Roboter bzw. Erweiterungen, die du nicht mehr brauchst,  
 kannst du über **Rechtsklick → Entfernen** aus der Code-Palette entfernen.
-
-<br>

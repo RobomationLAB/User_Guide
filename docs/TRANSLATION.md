@@ -20,11 +20,11 @@ docs/
 한 언어는 문서 45개다 — 
 `index.md` + `guide` 2 + `program` 3 + `common` 11 + `roboids` 7 + `AI` 10 + `CheeseStick` 11.
 
-이미지는 언어당 블록 465장(+ `_manifest.json` 39개) + 앱 UI 스크린샷 63장이다.
-문서가 `<BlockImage>` 로 참조하는 고유 조합은 **523개**(블록 461 + 앱 UI 62)다.
+이미지는 언어당 블록 465장(+ `_manifest.json` 39개) + 앱 UI 스크린샷 65장이다.
+문서가 `<BlockImage>` 로 참조하는 고유 조합은 **526개**(블록 461 + 앱 UI 65)다.
 
-참조되지 않는 실물이 5장 있는데 의도된 것이다 —
-`common/control/wait_input`, `common/functions/procedures_callreturn`, `common/logic/logic_null`, `common/loops/controls_repeat_ext` `program/Menu/toolbar.png`.
+참조되지 않는 실물이 4장 있는데 의도된 것이다 —
+`common/control/wait_input`, `common/functions/procedures_callreturn`, `common/logic/logic_null`, `common/loops/controls_repeat_ext`.
 `check:i18n` ④ 는 *참조 → 실물* 방향만 보므로 반대 방향(안 쓰이는 실물)은 걸리지 않는다.
 
 > **어디까지 됐는지는 이 파일에 적지 않는다.** 
@@ -176,12 +176,12 @@ API 가 해석하는 값은 유지.**
 언어별 실물 파일이 미리 준비되며, 번역자가 만들거나 고칠 것은 없다.  
 빠진 것이 있으면 `check:i18n` ④ 가 잡는다.
 
-앱 UI 스크린샷 63장의 구성:
+앱 UI 스크린샷 65장의 구성:
 
 ```
-images/<언어>/program/Menu/      31개
+images/<언어>/program/Menu/      32개
 images/<언어>/program/Editor/    26개 (png 22 + svg 4)
-images/<언어>/program/Preview/    6개
+images/<언어>/program/Preview/    7개
 ```
 
 `guide/` 아래에는 이미지가 없다. `guide/CodingGuide.md` 가 쓰는 setup/loop 블록 구조

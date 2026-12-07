@@ -5,6 +5,7 @@ title: Önizleme
 # Önizleme
 
 **Önizleme**, **robot bağlantı durumunu** görebileceğiniz; kod, kamera ve konsol gibi robot kodlamasına yardımcı olan bölümdür.  
+Önizleme **Robot bağlantı durumu · 3D Simülasyon · Python önizlemesi · Kamera · Konsol** sekmelerinden oluşur.  
 Aşağıda her sekmede kullanabileceğiniz işlevler anlatılır.
 
 ## Robot bağlantı durumu {#robot-status}
@@ -30,6 +31,38 @@ Sensör değerlerinin değişimini kaydedebilir, kaydedilen veri dosyasını ve 
 
 <br>
 
+## 3D Simülasyon {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+3D Simülasyon sekmesinde, programa eklediğiniz robotları 3B ekranda görerek yazdığınız kodu sanal robot üzerinde çalıştırabilirsiniz.  
+
+Bu özellik yalnızca **3D simülasyonu destekleyen bir robotu programa eklediğinizde** kullanılabilir.  
+
+Desteklenen bir robot eklemediyseniz sekmede aşağıdaki bilgi ekranı görünür.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Burada 3D simülasyonu destekleyen robotları görebilir ve [**Robot**](Menu#robot) menüsünden robot ekleyebilirsiniz.  
+3D simülasyonu destekleyen ürünler zamanla giderek artacaktır.  
+
+3D simülasyon şöyle çalışır.  
+
+- **Çalıştır** düğmesine bastığınızda 3B ekrandaki robot kodunuza göre hareket eder.  
+Gerçek robot bağlı olmasa bile hareketleri 3B ekranda önceden görebilirsiniz; gerçek robot bağlıysa gerçek robot ile 3B ekrandaki robot birlikte hareket eder.
+- Aynı robottan birden fazla adet eklediyseniz **Robot** listesinden ekranda gösterilecek robotu seçebilirsiniz. (örneğin RaccoonBot [0], RaccoonBot [1])
+- Robot listesinin sağındaki **yeni pencerede aç** simgesine basarsanız simülatörü ayrı bir pencerede büyük olarak görebilirsiniz.  
+Yeni pencereye geçtiğinizde simülasyon durumu ve bakış açısı olduğu gibi devam eder; aynı yerdeki simgeye tekrar basmanız ya da yeni pencereyi kapatmanız durumunda sekme ekranına dönülür.  
+Kod çalışırken pencere taşınamaz.
+- Önizleme alanının sol kenarını sürükleyerek genişlettiğinizde 3B ekran da birlikte büyür.
+
+※ 3D simülasyon yalnızca Korece ve İngilizceyi destekler.  
+**Yeni pencerede aç** ile açtığınızda, programın [**dili**](Menu#settings-language) Korece ise **Korece**, diğer tüm dillerde ise **İngilizce** görünür.
+
+※ 3D Simülasyon sekmesi hem **blok kodlama düzenleyicisinde** hem de **Python düzenleyicisinde** sunulur.
+
+<br>
+
 ## Python önizlemesi {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ Python düzenleyicisinde kodu kullanıcı kendisi yazdığı için önizleme sun
 Kamera sekmesinde bilgisayara bağlı kameranın görüntüsünü anlık olarak izleyebilirsiniz.  
 
 Bu işlev yalnızca **kamera kullanan bir uzantı modülü programa eklendiğinde** etkinleşir ve kamera sekmesinde bir kamera modülü oluşur.  
-
 Her kamera modülünde şunları yapabilirsiniz:
+
 - Bilgisayarda kullanılabilen kameralardan birini seçip görüntüsünü gösterebilirsiniz.
 - **Açık / Kapalı** düğmesiyle kamera görüntüsünü açabilir ya da durdurabilirsiniz.
 - **Kamera çözünürlüğünü** değiştirebilirsiniz.
@@ -74,5 +107,3 @@ Bu sekme hata ayıklama, sensör değerlerini izleme ve grafiğe dayalı çözü
 En küçük değeri, en büyük değeri ve grafik rengini ayarlayarak istediğiniz değerin değişimini görsel olarak izleyebilirsiniz. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

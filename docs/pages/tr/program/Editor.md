@@ -295,5 +295,3 @@ Robot / uzantı modülüne özgü kodlarda **Kod Ekle** seçeneği, o robot örn
 
 Programa eklediğiniz robot / uzantı modülüne özgü kodlardan artık kullanmadığınız kod kategorilerini  
 **sağ tıklama → Kaldır** ile kod paletinden çıkarabilirsiniz.
-
-<br>

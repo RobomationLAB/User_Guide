@@ -5,6 +5,7 @@ title: Xem trước
 # Xem trước
 
 **Xem trước** là khu vực để bạn xem **trạng thái kết nối robot** và hỗ trợ việc lập trình robot bằng mã, camera, bảng điều khiển.  
+Xem trước gồm các thẻ **Trạng thái kết nối robot · Mô phỏng 3D · Xem trước Python · Camera · Bảng điều khiển**.  
 Dưới đây là những chức năng bạn dùng được ở từng thẻ.
 
 ## Trạng thái kết nối robot {#robot-status}
@@ -30,6 +31,38 @@ Bạn ghi lại được sự thay đổi của giá trị cảm biến và lưu
 
 <br>
 
+## Mô phỏng 3D {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+Ở thẻ Mô phỏng 3D, bạn có thể xem các robot đã thêm vào chương trình trên màn hình 3D và chạy thử mã đã viết bằng robot ảo.  
+
+Chức năng này chỉ dùng được **khi bạn đã thêm vào chương trình một robot hỗ trợ mô phỏng 3D**.  
+
+Nếu chưa thêm robot được hỗ trợ, thẻ sẽ hiện màn hình thông báo bên dưới.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Ở đó bạn xem được robot nào hỗ trợ mô phỏng 3D và thêm robot từ menu [**Robot**](Menu#robot).  
+Các sản phẩm hỗ trợ mô phỏng 3D sẽ dần được bổ sung thêm.  
+
+Mô phỏng 3D hoạt động như sau.  
+
+- Bấm nút **Chạy** thì robot trên màn hình 3D chuyển động theo mã của bạn.  
+Dù chưa kết nối robot thật, bạn vẫn xem trước được chuyển động trên màn hình 3D; nếu đã kết nối robot thật thì robot thật và robot trên màn hình 3D chuyển động cùng nhau.
+- Nếu đã thêm nhiều con cùng một loại robot, bạn có thể chọn robot hiển thị trên màn hình trong danh sách **Robot**. (ví dụ RaccoonBot [0], RaccoonBot [1])
+- Bấm biểu tượng **mở trong cửa sổ mới** ở bên phải danh sách robot để xem trình mô phỏng lớn hơn trong một cửa sổ riêng.  
+Khi chuyển sang cửa sổ mới, trạng thái mô phỏng và góc nhìn vẫn được giữ nguyên; bấm lại biểu tượng ở cùng vị trí hoặc đóng cửa sổ mới thì màn hình quay về thẻ.  
+Trong lúc đang chạy mã thì không thể di chuyển cửa sổ.
+- Nếu kéo mép trái của vùng xem trước để nới rộng, màn hình 3D cũng to lên theo.
+
+※ Mô phỏng 3D chỉ hỗ trợ tiếng Hàn và tiếng Anh.  
+Khi mở bằng **mở trong cửa sổ mới**, nếu [**ngôn ngữ**](Menu#settings-language) của chương trình là tiếng Hàn thì hiển thị **tiếng Hàn**, còn các ngôn ngữ khác thì hiển thị **tiếng Anh**.
+
+※ Thẻ Mô phỏng 3D có ở cả **trình soạn thảo khối** và **trình soạn thảo Python**.
+
+<br>
+
 ## Xem trước Python {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ Vừa xem khối được chuyển thành mã ra sao, bạn vừa học cú phá
 Ở thẻ Camera, bạn xem được hình ảnh của camera nối với máy tính theo thời gian thực.  
 
 Chức năng này chỉ bật khi **bạn đã thêm vào chương trình một mô-đun mở rộng có dùng camera**, và một mô-đun camera được tạo ra trong thẻ Camera.  
-
 Ở mỗi mô-đun camera, bạn làm được những việc sau:
+
 - Chọn một trong các camera dùng được trên máy tính hiện tại để hiện hình ảnh.
 - Dùng nút **Bật / Tắt** để hiện hoặc dừng hình ảnh camera.
 - Đổi **độ phân giải camera**.
@@ -74,5 +107,3 @@ Với khối **vẽ biểu đồ**, bạn biểu diễn được giá trị số
 Bạn đặt giá trị nhỏ nhất, giá trị lớn nhất và màu biểu đồ để theo dõi trực quan sự thay đổi của giá trị mình muốn. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

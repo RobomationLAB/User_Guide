@@ -5,6 +5,7 @@ title: Vorschau
 # Vorschau
 
 Die **Vorschau** ist der Bereich, in dem du den **Verbindungszustand der Roboter** prüfst und der dich beim Programmieren unterstützt — mit Code, Kamera, Konsole und mehr.  
+Die Vorschau besteht aus den Registerkarten **Verbindungen · 3D-Simulation · Python-Vorschau · Kamera · Konsole**.  
 Im Folgenden werden die Funktionen der einzelnen Tabs beschrieben.
 
 ## Verbindungen {#robot-status}
@@ -30,6 +31,38 @@ So kannst du die Änderungen der Sensorwerte aufzeichnen und die aufgezeichnete 
 
 <br>
 
+## 3D-Simulation {#3d-simulator}
+
+<BlockImage module="program/Preview" id="simulator" /><br>
+
+Auf der Registerkarte 3D-Simulation siehst du die zum Programm hinzugefügten Roboter in einer 3D-Ansicht und kannst den geschriebenen Code mit einem virtuellen Roboter ausführen.  
+
+Diese Funktion ist nur verfügbar, **wenn du einen Roboter zum Programm hinzugefügt hast, der die 3D-Simulation unterstützt**.  
+
+Hast du keinen unterstützten Roboter hinzugefügt, zeigt die Registerkarte den Hinweis unten.  
+
+<BlockImage module="program/Preview" id="simulator-empty" /><br>
+
+Dort siehst du, welche Roboter die 3D-Simulation unterstützen, und kannst über das Menü [**Roboter**](Menu#robot) einen hinzufügen.  
+Nach und nach kommen weitere Produkte hinzu, die die 3D-Simulation unterstützen.  
+
+Die 3D-Simulation funktioniert so.  
+
+- Drückst du die Schaltfläche **Ausführen**, bewegt sich der Roboter in der 3D-Ansicht nach deinem Code.  
+Du kannst die Bewegungen in der 3D-Ansicht auch ohne angeschlossenen echten Roboter vorab prüfen, und ist ein echter Roboter verbunden, bewegen sich der echte Roboter und der in der 3D-Ansicht gemeinsam.
+- Hast du mehrere Geräte desselben Roboters hinzugefügt, kannst du in der Liste **Roboter** auswählen, welches angezeigt wird. (zum Beispiel RaccoonBot [0], RaccoonBot [1])
+- Drückst du rechts neben der Roboterliste das Symbol **in neuem Fenster öffnen**, siehst du den Simulator groß in einem eigenen Fenster.  
+Der Stand der Simulation und der Blickwinkel bleiben beim Wechsel in das neue Fenster erhalten, und wenn du dasselbe Symbol noch einmal drückst oder das Fenster schließt, kehrt die Ansicht in die Registerkarte zurück.  
+Während der Code läuft, lässt sich das Fenster nicht verschieben.
+- Ziehst du den linken Rand des Vorschaubereichs, um ihn zu verbreitern, wird auch die 3D-Ansicht größer.
+
+※ Die 3D-Simulation unterstützt nur Koreanisch und Englisch.  
+Öffnest du sie mit **in neuem Fenster öffnen**, wird sie auf **Koreanisch** angezeigt, wenn die [**Sprache**](Menu#settings-language) des Programms Koreanisch ist, und bei allen anderen Sprachen auf **Englisch**.
+
+※ Die Registerkarte 3D-Simulation gibt es sowohl im **Block-Editor** als auch im **Python-Editor**.
+
+<br>
+
 ## Python-Vorschau {#python-preview}
 
 <BlockImage module="program/Preview" id="python-preview" /><br>
@@ -49,8 +82,8 @@ Im Python-Editor schreibt der Anwender den Code selbst, deshalb gibt es dort kei
 Im Tab Kamera siehst du das Bild der am PC angeschlossenen Kamera in Echtzeit.  
 
 Diese Funktion ist nur aktiv, **wenn du eine Erweiterung zum Programm hinzugefügt hast, die die Kamera verwendet**; im Tab Kamera entsteht dann ein Kameramodul.  
-
 In jedem Kameramodul kannst du:
+
 - eine der am PC verfügbaren Kameras auswählen und ihr Bild anzeigen.
 - über die Schaltfläche **Ein / Aus** das Kamerabild anzeigen oder anhalten.
 - die **Auflösung der Kamera** ändern.
@@ -74,5 +107,3 @@ Mit dem Block **Oszilloskop ausgeben** kannst du Zahlenwerte je Tag als **Echtze
 Über Minimum, Maximum und Farbe des Graphen kannst du die Änderungen der gewünschten Werte anschaulich verfolgen. 
 
 <BlockImage module="program/Preview" id="console-scope" /><br>
-
-<br>

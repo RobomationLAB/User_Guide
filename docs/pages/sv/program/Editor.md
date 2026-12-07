@@ -295,5 +295,3 @@ För koder som hör till en robot eller ett tillägg infogas ett anrop av roboti
 
 En kodkategori som hör till en robot eller ett tillägg du har lagt till men inte använder längre  
 kan du ta bort från kodpaletten med **högerklick → Ta bort**.
-
-<br>

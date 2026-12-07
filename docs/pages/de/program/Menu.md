@@ -4,6 +4,8 @@ title: Obere Menüleiste
 
 # Obere Menüleiste
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 In der **oberen Menüleiste** sind die häufig genutzten Funktionen des Programms versammelt — den Dongle und den Roboter verbinden, Dateien speichern und öffnen und mehr.  
 Im Folgenden werden die Funktionen der einzelnen Menüs der Reihe nach beschrieben. 
 
@@ -23,6 +25,7 @@ Ist der **Python-Editor** aktiv, zeigt das Logo den Text **Script Composer**.
 <br>
 
 ## Dongle suchen {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Hier kannst du den **Dongle für die Kommunikation mit dem Roboter suchen und mit dem Programm verbinden**.
@@ -56,6 +59,7 @@ Suche in diesem Fall das Programm, mit dem der Dongle verbunden ist, trenne die 
 <br>
 
 ## Roboter auswählen {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Hier kannst du **den im Programm zu verwendenden Roboter auswählen** und **die Informationen dieses Roboters samt seiner eigenen Blöcke bzw. Skriptcodes registrieren**. 
@@ -64,9 +68,24 @@ Um im Programm einen Roboter zu steuern, müssen zuerst die Informationen und di
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Drückst du die Schaltfläche **Roboter**, zeigt ein Dialogfenster die Liste der im Programm verfügbaren Roboter.  
+Drückst du die Schaltfläche **Roboter**, wird die Liste der im Programm verfügbaren Roboter im Vollbild angezeigt.  
 
-Wähle den gewünschten Roboter aus und klicke auf **Hinzufügen** — die Informationen dieses Roboters und seine eigenen Blöcke bzw. Skriptcodes werden im Programm registriert.  
+Klickst du auf den gewünschten Roboter, werden die Informationen dieses Roboters und seine eigenen Blöcke / sein Skriptcode sofort im Programm registriert, immer ein Gerät auf einmal.  
+- **Suchen**: Gib den Namen eines Roboters ein, um den gewünschten Roboter zu finden.
+- **Zurück**: Zurück zum vorherigen Bildschirm, ohne einen Roboter hinzuzufügen.
+
+### Mehrere Roboter auf einmal hinzufügen {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Möchtest du mehrere Arten von Robotern oder mehrere Geräte desselben Roboters auf einmal hinzufügen, drücke oben rechts die Schaltfläche **Mehrere Roboter auswählen**.  
+
+1. Klicke die hinzuzufügenden Roboter an, sodass sie markiert sind.
+2. Lege mit den Schaltflächen **− / +** rechts neben dem Namen eines markierten Roboters fest, wie viele Geräte hinzugefügt werden. Du kannst die Zahl auch direkt eingeben, und du kannst bis zu 10 Geräte je Roboterart hinzufügen.
+3. Drückst du die Schaltfläche **Hinzufügen**, werden die markierten Roboter in der festgelegten Anzahl im Programm registriert.
+
+Roboter, deren Markierung du entfernst, werden nicht hinzugefügt.  
+Die Schaltfläche **Abbrechen** setzt alle Markierungen und Anzahlen zurück und führt zurück zum ersten Bildschirm, auf dem du einen Roboter anklickst, um jeweils ein Gerät hinzuzufügen.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ So lässt sich echte Roboter-Hardware — Sensoren, Motoren, LEDs und mehr — f
 In RobomationLAB kannst du unabhängig von Art und Anzahl beliebig viele Roboter verbinden und verwenden.  
 
 Willst du allerdings mehrere Roboter gleichzeitig verbinden und verwenden, müssen so viele Dongles mit dem Programm verbunden sein, wie du Roboter verwenden willst, und du musst ebenso viele Roboter zum Programm hinzufügen.  
+Mehrere Geräte desselben Roboters lassen sich mit [**Mehrere Roboter auf einmal hinzufügen**](#robot-multiselect) in einem Schritt hinzufügen.  
 
 <br>
 
 ## Erweiterung auswählen {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Erweiterungen sind Module, die **KI-basierte Zusatzfunktionen wie Spracherkennung, Bilderkennung und Bildanalyse** bereitstellen.  
@@ -97,7 +118,7 @@ Hier kannst du **die im Programm zu verwendende Erweiterung auswählen** und **d
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Drückst du die Schaltfläche **Erweiterung**, erscheint ein Dialogfenster mit der Liste der im Programm verfügbaren Erweiterungen.  
+Drückst du die Schaltfläche **Erweiterung**, wird die Liste der im Programm verfügbaren Erweiterungen im Vollbild angezeigt.  
 - Spracherkennung
 - Gesichtserkennung
 - Detaillierte Gesichtserkennung
@@ -125,6 +146,7 @@ Brauchst du eine ausgewählte Erweiterung nicht mehr, kannst du sie über **Rech
 Hier kannst du Töne für das Programmieren auswählen oder eigene Töne von deinem Rechner zum Programm hinzufügen.
 
 ### Einen Ton auswählen {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Drückst du die Schaltfläche **Ton**, erscheint ein Fenster, in dem du aus den vielen vom Programm bereitgestellten Tönen auswählen kannst.  
@@ -134,6 +156,7 @@ Folgende Funktionen stehen zur Verfügung.
 - Ton zur Tonliste (linkes Panel) hinzufügen
 
 ### Zusatzfunktionen {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Klickst du unten links auf die Schaltfläche **Erweiterung** (rotes Kästchen) oder fährst mit der Maus darüber, erscheinen drei Optionen mit Zusatzfunktionen.  
@@ -143,6 +166,7 @@ Folgende Funktionen stehen zur Verfügung.
 - Zufälligen Ton hinzufügen: fügt einen zufällig aus der gesamten Tonliste gewählten Ton hinzu
 
 ### Töne beim Programmieren verwenden {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Töne, die zur Tonliste (linkes Panel) hinzugefügt wurden, kannst du beim Programmieren verwenden.
@@ -156,11 +180,13 @@ Beim Ausführen des Codes wird der gewählte Ton über die Lautsprecher des Rech
 <br>
 
 ## Beispiel {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Ist im Programm ein Roboter hinzugefügt, kannst du je Roboter einfache Beispiele laden und ausprobieren.
 
 ### Ein Beispiel auswählen {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Drückst du die Schaltfläche Beispiel, erscheint das oben gezeigte Fenster **Beispiel auswählen**.   
@@ -219,6 +245,7 @@ Beachte beim Öffnen einer „.py"-Datei: Passt sie nicht zum Codeformat des Blo
 ## Code ausführen / stoppen {#run-stop}
 
 ### Ausführen (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Wertet den im aktiven Editor geschriebenen Blockcode oder Skriptcode aus und führt ihn aus.  
@@ -227,6 +254,7 @@ Je nach geschriebenem Code kannst du damit die mit dem Programm verbundenen Robo
 Während der Code läuft, kann der geschriebene Code nicht bearbeitet werden.
 
 ### Stoppen (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Stoppt die Ausführung des Codes.
@@ -235,6 +263,7 @@ Stoppt die Ausführung des Codes.
 <br>
 
 ## KI-Programmierung {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Drückst du in der oberen Menüleiste die Schaltfläche **KI-Programmierung**, öffnet sich rechts das Panel des KI-Chatbots.  
@@ -250,6 +279,7 @@ Folgende Funktionen stehen zur Verfügung.
 <br>
 
 ## Code kopieren {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Hier kannst du den im aktiven Editor geschriebenen Code in die Zwischenablage kopieren.  
@@ -266,6 +296,7 @@ Den kopierten Code kannst du mit Ctrl+V an der gewünschten Stelle einfügen.
 <br>
 
 ## Editor-Einstellung {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Du kannst zwischen **Block** und **Python** den gewünschten Editor wählen und darin programmieren.  
@@ -288,6 +319,7 @@ Der im Python-Editor geschriebene Code wird beim Wechsel zurück zum **Block-Edi
 <br>
 
 ## Einstellungen {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Du kannst aus insgesamt 21 Sprachen die gewünschte auswählen.
 <br>
 
 ## Support {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Sie beschreibt die Bestandteile und die Verwendung des Programms sowie die Funkt
 - Onlineshop: öffnet den Onlineshop von Robomation.
 - Info: hier siehst du Programmversion und Änderungsverlauf, Nutzungsbedingungen, Datenschutzerklärung und mehr.
 - Kontakt: hier kannst du Fragen zur Nutzung des Programms oder Fehler melden.
-
-<br>

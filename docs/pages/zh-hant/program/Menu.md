@@ -4,6 +4,8 @@ title: 頂部選單
 
 # 頂部選單
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **頂部選單** 集中了程式中經常使用的功能，例如連線接收器和機器人，或者儲存和開啟檔案。  
 下面按順序說明各個選單的功能。 
 
@@ -23,6 +25,7 @@ title: 頂部選單
 <br>
 
 ## 查找接收器 {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 可以 **搜尋與機器人通信的接收器並連線到程式**。
@@ -56,6 +59,7 @@ title: 頂部選單
 <br>
 
 ## 選擇機器人 {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 可以 **選擇程式中要使用的機器人**，並 **注冊該機器人的資訊和專用的積木 / 脚本程式碼**。 
@@ -64,9 +68,24 @@ title: 頂部選單
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-按下 **機器人** 按鈕，彈出視窗會顯示程式中可用的機器人清單。  
+按下 **機器人** 按鈕，程式中可用的機器人清單會以全螢幕顯示。  
 
-選擇想要的機器人後點擊 **新增** 按鈕，該機器人的資訊和專用的積木 / 脚本程式碼就會注冊到程式中。  
+點擊想用的機器人，該機器人 1 台的資訊和專用積木／指令碼會立即註冊到程式中。  
+- **搜尋**：輸入機器人名稱即可找到想要的機器人。
+- **返回**：不新增機器人，回到上一個畫面。
+
+### 一次新增多台機器人 {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+如果想一次新增多種機器人，或同一機器人的多台，請按右上角的 **選取多個機器人** 按鈕。  
+
+1. 點擊要新增的機器人將其勾選。
+2. 用已勾選機器人名稱右側的 **− / +** 按鈕決定要新增的台數。也可以直接輸入數字，每種機器人最多可新增 10 台。
+3. 按下 **新增** 按鈕，勾選的機器人就會按所定台數註冊到程式中。
+
+取消勾選的機器人不會被新增。  
+按下 **取消** 按鈕會把勾選和台數全部重設，回到點擊機器人逐台新增的最初畫面。  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ title: 頂部選單
 在 RobomationLAB 中，不論機器人的種類和數量，都可以連線並使用任意多的機器人。  
 
 不過，如果想同時連線並使用多台機器人，程式中必須連線與想使用的機器人台數相同數量的接收器，並且要把相同台數的機器人新增到程式中。  
+同一機器人的多台可以用[**一次新增多台機器人**](#robot-multiselect)一併新增。  
 
 <br>
 
 ## 選擇擴展 {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 擴展模組是提供 **語音識別、圖像識別、圖像分析等基于 AI 的擴展功能** 的模組。  
@@ -97,7 +118,7 @@ title: 頂部選單
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-按下 **擴展** 按鈕，會出現顯示程式中可用擴展模組清單的彈出視窗。  
+按下 **擴展** 按鈕，程式中可用的擴展模組清單會以全螢幕顯示。  
 - 語音轉文字
 - 臉部偵測
 - 詳細臉部偵測
@@ -114,7 +135,7 @@ title: 頂部選單
 把 **臉部偵測、手部偵測** 等使用相機的擴展模組新增到程式時，  
 [**預覽 - 相機**](Preview#camera) 分頁中會產生相機模組，可以把相機連線到程式使用。  
 
-如果不再需要所選的擴展模組，可以透過 **右鍵 → 移除** 把機器人從清單中去掉。
+如果不再需要所選的擴展模組，可以透過 **右鍵 → 移除** 把擴展模組從清單中去掉。
 
 <br>
 
@@ -125,6 +146,7 @@ title: 頂部選單
 可以選擇程式設計中要使用的聲音，也可以把離線的聲音自己新增到程式中。
 
 ### 選擇聲音 {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 按下 **聲音** 按鈕，會出現可以選擇程式提供的各種聲音的畫面。  
@@ -134,6 +156,7 @@ title: 頂部選單
 - 把聲音新增到聲音清單（左側面板）
 
 ### 擴展功能 {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 點擊或把滑鼠放到左下角的 **擴展** 按鈕（紅框）上，會出現 3 個擴展功能選項。  
@@ -143,6 +166,7 @@ title: 頂部選單
 - 新增隨機聲音: 從整個聲音清單中隨機選擇一個聲音新增
 
 ### 在程式設計中使用聲音 {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 新增到聲音清單（左側面板）的聲音可以用在程式設計中。
@@ -156,11 +180,13 @@ title: 頂部選單
 <br>
 
 ## 範例 {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 如果程式中已經新增了機器人，就可以按機器人載入簡單的範例來體驗。
 
 ### 選擇範例 {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 按下範例按鈕，會出現上面那樣的 **選擇範例** 畫面。   
@@ -219,6 +245,7 @@ title: 頂部選單
 ## 運行 / 停止程式碼 {#run-stop}
 
 ### 運行 (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 解釋並運行目前啟用的編輯器中所寫的積木程式碼或脚本程式碼。  
@@ -227,6 +254,7 @@ title: 頂部選單
 程式碼運行期間，無法修改已寫好的程式碼。
 
 ### 停止 (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 停止程式碼的運行。
@@ -235,6 +263,7 @@ title: 頂部選單
 <br>
 
 ## AI 程式設計 {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 按下頂部選單的 **AI 程式設計** 按鈕，畫面右側會開啟 AI 聊天機器人面板。  
@@ -250,6 +279,7 @@ title: 頂部選單
 <br>
 
 ## 複製程式碼 {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 可以把目前啟用的編輯器中所寫的程式碼複製到剪貼板。  
@@ -266,6 +296,7 @@ title: 頂部選單
 <br>
 
 ## 編輯器設定 {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 可以在 **積木程式設計** 和 **Python** 中選擇想要的編輯器來程式設計。  
@@ -288,6 +319,7 @@ title: 頂部選單
 <br>
 
 ## 設定 {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ title: 頂部選單
 <br>
 
 ## 支援 {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ title: 頂部選單
 - 網路商城: 跳轉到 Robomation 的網路商城頁面。
 - 關於: 可以查看程式的版本和更新記錄、使用條款、隱私政策等。
 - 聯絡我們: 可以咨詢使用程式時的疑問或 bug 等。
-
-<br>

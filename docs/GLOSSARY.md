@@ -365,16 +365,19 @@ en  # When there are multiple instances
 | 연결 끊기 · 연결 하기 · 프로그램 초기화 | Disconnect · Connect · Program Reset |
 | 튜토리얼 · 도움말 · 사용 가이드 · 로보메이션 랩 · 홈페이지 · 유튜브 · 쇼핑몰 · 정보 · 문의하기 | Tutorial · **Help** · User Guide · Robomation Lab · Home · Youtube · Shopping Mall · About · Contact Us |
 | 코드 삽입 · 도움말 · 취소 | Insert Code · **Help** · Cancel |
-| 추가하기 · 닫기 (로봇 선택 팝업) | Add · Close |
+| 추가하기 · 선택 취소 (로봇 선택 화면) | Add · Cancel |
+| 뒤로 · 검색 · 여러 로봇 선택하기 (로봇 선택 화면) | Back · Search · Select Multiple Robots |
 
 **미리보기 탭**
 
 | ko | en |
 |---|---|
 | 로봇 연결상태 | **Connections** |
+| 3D 시뮬레이션 | **3D Simulation** |
 | 파이썬 미리보기 · 카메라 · 콘솔 | Python Preview · Camera · Console |
 | 로그 · 스코프 | Log · Scope |
 | 실시간 센서 값 확인하기 | **Show Real-time Sensor Value** |
+| 로봇 (3D 시뮬레이션 화면) | **Robot** |
 
 **에디터 패널** (문서가 쓰는 표현)
 
@@ -397,7 +400,7 @@ en  # When there are multiple instances
 | 로고 이미지 | `BLOCK COMPOSER` / `SCRIPT COMPOSER` (전부 대문자) | Block Composer / Script Composer |
 | 좌측 패널 탭 | `Code Palette` | the code palette |
 | 에디터 탭 | `Python Editor` | the code editor |
-| 로봇 선택 팝업 버튼 | `Add` / `Close` | Add (닫기 버튼은 `ko` 도 언급 없음) |
+| 로봇 선택 화면 제목 | `Select Robot` (ko `로봇 선택하기`) | (`ko` 도 언급 없음) |
 | 색상 카테고리 블록 | `basic color` | a Color category block |
 
 ---
@@ -1711,3 +1714,71 @@ zh-hant 제목 패턴은 `偵測一次〜` 로 **어순부터 다르므로** 제
 | `lidar_power` | 켜기(on=True) | 끄기(off=False) |
 | `audio_lang` | 기본값(default) | 한국어(ko) · 영어(en) |
 | `audio_sheet` / `audio_voice` | (빈 드롭다운) | `'mute'` 뿐 — ko 와 동일 |
+
+---
+
+## 16. `program/` 업데이트 — 3D 시뮬레이션 · 로봇 선택 개편 (2026-12)
+
+`BlockComposer` 에 **3D 시뮬레이션** 탭이 생기고 **로봇 선택**이 팝업에서 전체 화면으로
+바뀌면서 `program/` 3개 문서가 갱신되었다. 새로 인용하게 된 화면 라벨은 아래와 같다.
+**전부 각 언어 스크린샷에서 옮긴 것이고, 번역한 것이 아니다.**
+
+| 언어 | 3D 탭 | 로봇(목록 라벨) | 뒤로 | 검색 | 여러 로봇 선택하기 | 추가하기 | 선택 취소 |
+|---|---|---|---|---|---|---|---|
+| `ko` | 3D 시뮬레이션 | 로봇 | 뒤로 | 검색 | 여러 로봇 선택하기 | 추가하기 | 선택 취소 |
+| `en` | 3D Simulation | Robot | Back | Search | Select Multiple Robots | Add | Cancel |
+| `es` | Simulación 3D | Robot | Atrás | Buscar | Seleccionar varios robots | Añadir | Cancelar |
+| `fr` | Simulation 3D | Robot | Retour | Rechercher | Sélectionner plusieurs robots | Ajouter | Annuler |
+| `de` | 3D-Simulation | Roboter | Zurück | Suchen | Mehrere Roboter auswählen | Hinzufügen | Abbrechen |
+| `it` | Simulazione 3D | Robot | Indietro | Cerca | Seleziona più robot | Aggiungi | Annulla |
+| `pt` | Simulação 3D | Robô | Voltar | Pesquisar | Selecionar vários robôs | Adicionar | Cancelar |
+| `ja` | 3Dシミュレーション | ロボット | 戻る | 検索 | 複数のロボットを選択 | 追加 | キャンセル |
+| `zh-hans` | 3D模拟 | 机器人 | 返回 | 搜索 | 选择多个机器人 | 添加 | 取消 |
+| `zh-hant` | 3D模擬 | 機器人 | 返回 | 搜尋 | 選取多個機器人 | 新增 | 取消 |
+| `nl` | 3D-simulatie | Robot | Terug | Zoeken | Meerdere robots selecteren | Toevoegen | Annuleren |
+| `sv` | 3D-simulering | Robot | Tillbaka | Sök | Välj flera robotar | Lägg till | Avbryt |
+| `da` | 3D-simulering | Robot | Tilbage | Søg | Vælg flere robotter | Tilføj | Annuller |
+| `no` | 3D-simulering | Robot | Tilbake | Søk | Velg flere roboter | Legg til | Avbryt |
+| `fi` | 3D-simulaatio | Robotti | Takaisin | Hae | Valitse useita robotteja | Lisää | Peruuta |
+| `pl` | Symulacja 3D | Robot | Wstecz | Szukaj | Wybierz wiele robotów | Dodaj | Anuluj |
+| `ru` | 3D-симуляция | Робот | Назад | Поиск | Выбрать несколько роботов | Добавить | Отмена |
+| `tr` | 3D Simülasyon | Robot | Geri | Ara | Birden Fazla Robot Seç | Ekle | İptal |
+| `vi` | Mô phỏng 3D | Robot | Quay lại | Tìm kiếm | Chọn nhiều robot | Thêm | Hủy |
+| `id` | Simulasi 3D | Robot | Kembali | Cari | Pilih Beberapa Robot | Tambahkan | Batal |
+| `th` | การจำลอง 3D | หุ่นยนต์ | ย้อนกลับ | ค้นหา | เลือกหุ่นยนต์หลายตัว | เพิ่ม | ยกเลิก |
+
+### 16.1 지원 로봇 목록은 문서에 적지 않는다 — 화면이 들고 있다
+
+3D 시뮬레이션은 지원 로봇을 추가하지 않으면 **안내 화면**(`program/Preview/simulator-empty`)을
+띄우고, 그 화면이 **지금 지원하는 로봇 목록과 추가 방법을 직접 보여준다.**
+
+그래서 문서는 목록을 옮겨 적지 않는다. 처음에는 `현재 지원되는 로봇은 다음과 같습니다: 라쿤봇`
+처럼 제품명을 박아 두었는데, 지원 로봇이 늘 때마다 21개 문서를 모두 고쳐야 해서
+**안내 화면을 보여주고 거기서 확인하라고 안내하는 방식으로 바꿨다.**
+뒤에 "앞으로 계속 추가될 예정" 한 줄을 붙인다.
+
+화면이 `'로봇 선택' 메뉴에서 추가하세요` 라고 안내하므로 문서도 같은 곳
+([`Menu#robot`](#))으로 링크를 건다.
+
+**`라쿤봇` 은 다른 20개 언어에서 `RaccoonBot` 이다.** 21개 언어 이미지를 전부 확인했다.
+문서에 남은 제품명은 번호 매김 예시 `(예: 라쿤봇 [0], 라쿤봇 [1])` 한 곳뿐이고,
+각 언어에서는 `RaccoonBot [0]` 로 쓴다.
+
+### 16.2 화면에 글자가 없는 아이콘은 설명으로 쓴다
+
+3D 시뮬레이션의 **새 창으로 열기** 아이콘에는 글자가 없다. 라벨 인용이 아니라
+각 언어에서 뜻을 풀어 쓴다 (`open in a new window` · `新しいウィンドウで開く` · …).
+
+### 16.3 `로그` · `스코프` 제목은 바꾸지 않았다
+
+`ko` 는 `### 로그` → `### 로그(Log)`, `### 스코프` → `### 스코프(Scope)` 로 영어 원어를
+괄호에 덧붙였다. 하지만 **20개 언어의 기존 제목은 이미 각 언어 콘솔 탭 라벨과 정확히
+일치**한다 (`Protokoll` · `Oszilloskop` · `ログ` · `グラフ` · `Журнал` · `График` · `Loki` ·
+`Kuvaaja` · `Dziennik` · `Wykres` …). `en` · `it` · `nl` · `da` · `id` 는 탭 자체가 `Log` 라
+`Log(Log)` 가 되어 버린다. 그래서 번역본은 그대로 두었다 — 앵커(`console-log` ·
+`console-scope`)는 21개 언어 동일하다.
+
+### 16.4 `program/Menu/toolbar.png` 가 참조되기 시작했다
+
+`TRANSLATION.md:26` 이 "참조되지 않는 실물 5장"으로 적어둔 것 중 하나였는데,
+이번에 `Menu.md` 최상단에서 참조한다. 이제 4장이다.

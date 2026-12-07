@@ -4,6 +4,8 @@ title: Øverste menu
 
 # Øverste menu
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 I den **øverste menu** er de funktioner samlet, du bruger oftest i programmet: at forbinde donglen og robotten, at gemme og åbne filer og meget mere.  
 Herunder beskrives hver menus funktion i rækkefølge. 
 
@@ -23,6 +25,7 @@ Er **Python-editoren** slået til, står der **Script Composer** i logoet.
 <br>
 
 ## Find dongle {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Her kan du **søge efter den dongle, der kommunikerer med robotten, og forbinde den med programmet**.
@@ -56,6 +59,7 @@ Find i så fald det program, donglen er forbundet med, afbryd forbindelsen, kom 
 <br>
 
 ## Vælg robot {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Her kan du **vælge den robot, du vil bruge** i programmet, og **registrere robottens oplysninger og dens egne blokke og skriptkoder**. 
@@ -64,9 +68,24 @@ For at kunne styre robotten fra programmet skal du først tilføje robottens opl
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Trykker du på knappen **Robot**, viser et pop op-vindue listen over de robotter, du kan bruge i programmet.  
+Trykker du på knappen **Robot**, vises listen over de robotter, du kan bruge i programmet, i fuld skærm.  
 
-Vælger du den ønskede robot og klikker på knappen **Tilføj**, registreres robottens oplysninger og dens egne blokke og skriptkoder i programmet.  
+Klikker du på den robot, du vil have, bliver den robots oplysninger og dens egne blokke / scriptkode registreret i programmet med det samme, én robot ad gangen.  
+- **Søg**: skriv en robots navn for at finde den robot, du vil have.
+- **Tilbage**: gå tilbage til forrige skærm uden at tilføje en robot.
+
+### Tilføj flere robotter på én gang {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Vil du tilføje flere slags robotter, eller flere eksemplarer af den samme robot, på én gang, trykker du på knappen **Vælg flere robotter** øverst til højre.  
+
+1. Klik på de robotter, du vil tilføje, så de er markeret.
+2. Med knapperne **− / +** til højre for en markeret robots navn bestemmer du, hvor mange der skal tilføjes. Du kan også skrive tallet direkte, og du kan tilføje op til 10 eksemplarer af hver slags robot.
+3. Trykker du på knappen **Tilføj**, bliver de markerede robotter registreret i programmet i det antal, du har bestemt.
+
+Robotter, du fjerner markeringen fra, bliver ikke tilføjet.  
+Knappen **Annuller** nulstiller alle markeringer og antal og fører dig tilbage til den første skærm, hvor du klikker på en robot for at tilføje én ad gangen.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Dermed kan du frit bevæge og styre robottens hardware: sensorer, motorer, lysdi
 I RobomationLAB kan du forbinde og bruge lige så mange robotter, du vil, uanset robotternes type og antal.  
 
 Vil du dog bruge flere robotter samtidig, skal der være forbundet lige så mange dongler til programmet, som du vil bruge robotter, og du skal tilføje lige så mange robotter til programmet, som du vil bruge.  
+Flere eksemplarer af den samme robot tilføjer du på én gang med [**Tilføj flere robotter på én gang**](#robot-multiselect).  
 
 <br>
 
 ## Vælg udvidelsesmodul {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Et udvidelsesmodul er et modul med **AI-baserede udvidede funktioner som talegenkendelse, billedgenkendelse og billedanalyse**.  
@@ -97,7 +118,7 @@ Her kan du **vælge det udvidelsesmodul, du vil bruge** i programmet, og **regis
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Trykker du på knappen **Udvidelse**, kommer der et pop op-vindue frem med listen over de udvidelsesmoduler, du kan bruge i programmet.  
+Trykker du på knappen **Udvidelse**, vises listen over de udvidelsesmoduler, du kan bruge i programmet, i fuld skærm.  
 - Tale til tekst
 - Ansigtsregistrering
 - Detaljeret ansigtsregistrering
@@ -114,7 +135,7 @@ Klikker du på det ønskede modul, registreres modulets oplysninger og dets egne
 Tilføjer du et udvidelsesmodul, der bruger kameraet — som **Ansigtsregistrering** eller **Håndregistrering** — til programmet,  
 oprettes et kameramodul under fanen [**Forhåndsvisning - Kamera**](Preview#camera), og du kan forbinde et kamera med programmet og bruge det.  
 
-Har du ikke længere brug for det valgte udvidelsesmodul, kan du fjerne robotten fra listen med **højreklik → Fjern**.
+Har du ikke længere brug for det valgte udvidelsesmodul, kan du fjerne det fra listen med **højreklik → Fjern**.
 
 <br>
 
@@ -125,6 +146,7 @@ Har du ikke længere brug for det valgte udvidelsesmodul, kan du fjerne robotten
 Her kan du vælge en lyd til din kode eller selv tilføje en lyd fra din computer til programmet.
 
 ### Vælg lyd {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Trykker du på knappen **Lyd**, kommer der en skærm frem, hvor du kan vælge blandt programmets mange lyde.  
@@ -134,6 +156,7 @@ Du kan bruge følgende funktioner.
 - Tilføj lyden til lydlisten (panelet til venstre)
 
 ### Udvidede funktioner {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Klikker du på knappen **udvid** (den røde ramme) nederst til venstre eller holder musen over den, kommer der tre udvidede funktioner frem.  
@@ -143,6 +166,7 @@ Du kan bruge følgende funktioner.
 - Tilføj en tilfældig lyd: tilføjer en lyd, der er valgt tilfældigt fra hele lydlisten
 
 ### Brug lyd i din kode {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 De lyde, der er føjet til lydlisten (panelet til venstre), kan du bruge i din kode.
@@ -156,11 +180,13 @@ Når koden køres, afspilles den valgte lyd gennem højttaleren på din computer
 <br>
 
 ## Eksempel {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Er der tilføjet en robot til programmet, kan du hente enkle eksempler frem for hver robot og prøve dem.
 
 ### Vælg et eksempel {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Trykker du på knappen Eksempel, kommer skærmen **Vælg eksempel** frem, som du ser ovenfor.   
@@ -219,6 +245,7 @@ Vær opmærksom på, at en '.py'-fil måske ikke kan åbnes korrekt, hvis den ik
 ## Kør / stop koden {#run-stop}
 
 ### Kør (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Fortolker og kører den blokkode eller skriptkode, der er skrevet i den editor, der er slået til lige nu.  
@@ -227,6 +254,7 @@ Alt efter den kode, du har skrevet, kan du styre de robotter, der er forbundet m
 Mens koden kører, kan du ikke ændre den kode, der er skrevet.
 
 ### Stop (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Stopper kørslen af koden.
@@ -235,6 +263,7 @@ Stopper kørslen af koden.
 <br>
 
 ## AI-kodning {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Trykker du på knappen **AI-kodning** i den øverste menu, åbnes panelet med AI-chatbotten i højre side af skærmen.  
@@ -250,6 +279,7 @@ Du kan bruge følgende funktioner.
 <br>
 
 ## Kopiér kode {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Her kan du kopiere den kode, der er skrevet i den editor, der er slået til lige nu, til udklipsholderen.  
@@ -266,6 +296,7 @@ Den kopierede kode kan du indsætte, hvor du vil, med Ctrl+V.
 <br>
 
 ## Editorindstillinger {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Her kan du vælge den editor, du vil kode i: **blokkodning** eller **Python**.  
@@ -288,6 +319,7 @@ Den kode, du skriver i Python-editoren, konverteres til blokke, når du skifter 
 <br>
 
 ## Indstillinger {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Du kan vælge det sprog, du vil bruge, blandt i alt 21 sprog.
 <br>
 
 ## Support {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Her finder du en detaljeret beskrivelse af programmets dele og af, hvordan du br
 - Webshop: går til Robomations webshop.
 - Om: her kan du se programmets version og opdateringshistorik, brugsbetingelserne, privatlivspolitikken med mere.
 - Kontakt os: her kan du stille spørgsmål om det, du er i tvivl om, eller om fejl, du støder på, mens du bruger programmet.
-
-<br>

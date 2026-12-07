@@ -295,5 +295,3 @@ Bij de codes van de robots en uitbreidingen wordt met **Code invoegen** een meth
 
 Codecategorieën van de toegevoegde robots of uitbreidingen die je niet meer nodig hebt,  
 kun je met **rechtsklik → Verwijderen** uit het codepalet verwijderen.
-
-<br>

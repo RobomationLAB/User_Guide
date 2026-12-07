@@ -4,6 +4,8 @@ title: 상단 메뉴
 
 # 상단 메뉴
 
+<BlockImage module="program/Menu" id="toolbar" /><br>    
+
 **상단 메뉴**에는 동글과 로봇을 연결하거나, 파일을 저장하고 불러오는 등 프로그램에서 자주 사용되는 기능들이 모여 있습니다.  
 아래에서는 각 메뉴의 기능을 순서대로 설명합니다. 
 
@@ -14,7 +16,7 @@ title: 상단 메뉴
 프로그램의 로고입니다.  
 로고를 클릭하면, 페이지가 새로고침됩니다. 
 
-**블록코딩 에디터**가 활성화되면, 로고의 문구가 **Block Composer** 로 표시됩니다.  
+**블록코딩 에디터**가 활성화되어 있는 경우에는, 로고의 문구가 **Block Composer** 로 표시됩니다.  
 
 <BlockImage module="program/Menu" id="logo-python" /><br>
 
@@ -23,12 +25,13 @@ title: 상단 메뉴
 <br>
 
 ## 동글 찾기 {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 로봇과 통신할 **동글을 검색하고 프로그램에 연결**할 수 있습니다.
 
 프로그램에서 로봇을 제어하기 위해서는, 로봇과 통신할 동글을 먼저 프로그램에 연결해야 합니다.  
-이 과정을 **페어링** 이라고 합니다. 
+이러한 과정을 **페어링** 이라고 합니다. 
 
 **동글 찾기** 버튼을 누르면 현재 PC에서 사용 가능한 동글 목록이 표시됩니다.  
 목록에서 원하는 동글을 선택한 뒤 **연결** 버튼을 클릭하면, 동글이 프로그램에 연결됩니다.  
@@ -56,6 +59,7 @@ title: 상단 메뉴
 <br>
 
 ## 로봇 선택 {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 프로그램에서 **사용할 로봇을 선택**하고, 해당 **로봇의 정보와 전용 블록/스크립트 코드를 등록**할 수 있습니다. 
@@ -64,9 +68,24 @@ title: 상단 메뉴
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-**로봇 선택** 버튼을 누르면, 팝업창에 프로그램에서 사용 가능한 로봇 목록이 표시됩니다.  
+**로봇 선택** 버튼을 누르면, 프로그램에서 사용 가능한 로봇 목록이 전체 화면으로 표시됩니다.  
 
-원하는 로봇을 선택한 뒤 **추가하기** 버튼을 클릭하면, 해당 로봇의 정보와 전용 블록/스크립트 코드가 프로그램에 등록됩니다.  
+원하는 로봇을 클릭하면, 해당 로봇 1대의 정보와 전용 블록/스크립트 코드가 바로 프로그램에 등록됩니다.  
+- **검색**: 로봇 이름을 입력해 원하는 로봇을 찾을 수 있습니다.
+- **뒤로**: 로봇을 추가하지 않고 이전 화면으로 돌아갑니다.
+
+### 여러 로봇 한꺼번에 추가하기 {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+여러 종류의 로봇이나 같은 로봇 여러 대를 한 번에 추가하고 싶다면, 오른쪽 위의 **여러 로봇 선택하기** 버튼을 누릅니다.  
+
+1. 추가할 로봇을 클릭해 체크합니다.
+2. 체크한 로봇 이름 오른쪽의 **− / +** 버튼으로 추가할 대수를 정합니다. 숫자를 직접 입력할 수도 있으며, 로봇 종류마다 최대 10대까지 추가할 수 있습니다.
+3. **추가하기** 버튼을 누르면, 체크한 로봇들이 정한 대수만큼 프로그램에 등록됩니다.
+
+체크를 해제한 로봇은 추가되지 않습니다.  
+**선택 취소** 버튼을 누르면 체크와 대수가 모두 초기화되고, 로봇을 클릭해 1대씩 추가하는 처음 화면으로 돌아갑니다.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ title: 상단 메뉴
 RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 로봇을 연결해 사용할 수 있습니다.  
 
 단, 여러 대의 로봇을 동시에 연결해 사용하고 싶은 경우, 사용하고 싶은 로봇 수만큼의 동글이 프로그램에 연결되어 있어야 하며, 사용하고 싶은 로봇 수만큼 로봇을 프로그램에 추가해야 합니다.  
+같은 로봇 여러 대는 [**여러 로봇 한꺼번에 추가하기**](#robot-multiselect)로 한 번에 추가할 수 있습니다.  
 
 <br>
 
 ## 확장 모듈 선택 {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 확장 모듈은 **음성 인식, 영상 인식, 이미지 분석 등 AI 기반의 확장 기능**을 제공하는 모듈입니다.  
@@ -97,7 +118,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-**확장 모듈 선택** 버튼을 누르면 팝업창에 프로그램에서 사용 가능한 확장 모듈 목록이 표시되어 있는 화면이 나타납니다.  
+**확장 모듈 선택** 버튼을 누르면, 프로그램에서 사용 가능한 확장 모듈 목록이 전체 화면으로 표시됩니다.  
 - 음성 인식
 - 얼굴 찾기
 - 상세하게 얼굴 찾기
@@ -114,7 +135,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 **얼굴 찾기, 손 찾기** 등 카메라를 사용하는 확장 모듈을 프로그램에 추가하면,  
 [**미리보기 - 카메라**](Preview#camera) 탭에 카메라 모듈이 생성되며, 프로그램에 카메라를 연결해 사용할 수 있습니다.  
 
-더이상 선택한 확장 모듈이 필요하지 않을 경우, **우클릭 → 제거하기**를 통해 로봇을 목록에서 제외할 수 있습니다.
+더이상 선택한 확장 모듈이 필요하지 않을 경우, **우클릭 → 제거하기**를 통해 확장 모듈을 목록에서 제외할 수 있습니다.
 
 <br>
 
@@ -125,6 +146,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 코딩에 활용할 소리를 선택하거나 직접 오프라인에 있는 소리를 프로그램에 추가할 수 있습니다.
 
 ### 소리 선택하기 {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 **소리** 버튼을 누르면, 프로그램에서 제공하는 다양한 소리를 선택할 수 있는 화면이 나타납니다.  
@@ -134,6 +156,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 - 소리 목록(왼쪽 패널)에 소리 추가
 
 ### 확장 기능 {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 왼쪽 하단의 **확장** 버튼(빨간 박스) 을 클릭하거나 마우스를 올려놓으면, 3개의 확장 기능 옵션이 나타납니다.  
@@ -143,6 +166,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 - 무작위 소리 추가하기: 전체 소리 리스트 중 랜덤으로 선택된 소리 추가
 
 ### 코딩에서 소리 사용하기 {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 소리 목록(왼쪽 패널)에 추가된 소리는 코딩에 활용할 수 있습니다.
@@ -156,11 +180,13 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 <br>
 
 ## 예제 {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 프로그램에 로봇이 추가되어 있는 경우, 로봇 별로 간단한 예제들을 불러와 체험해볼 수 있습니다.
 
 ### 예제 선택하기 {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 예제 버튼을 누르면 위와 같은 **예제 선택하기** 화면이 나타납니다.   
@@ -219,6 +245,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 ## 코드 실행 / 중지 {#run-stop}
 
 ### 실행 (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 현재 활성화된 에디터에 작성된 블록 코드 또는 스크립트 코드를 해석해 실행합니다.  
@@ -227,6 +254,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 코드 실행 중에는, 작성되어 있는 코드를 수정할 수 없습니다.
 
 ### 중지 (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 코드 실행을 중지합니다.
@@ -235,6 +263,7 @@ RobomationLAB에서는 로봇의 종류, 수에 관계없이 원하는 만큼 �
 <br>
 
 ## AI 코딩 {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 상단 메뉴의 **AI 코딩** 버튼을 누르면, 화면 오른쪽에 AI 챗봇 패널이 열립니다.  
@@ -250,6 +279,7 @@ RobomationLAB에 내장된 **AI 챗봇**과 대화하며, AI와 함께 코딩을
 <br>
 
 ## 코드 복사 {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 현재 활성화된 에디터에 작성된 코드를 클립보드에 복사할 수 있습니다.  
@@ -266,6 +296,7 @@ RobomationLAB에 내장된 **AI 챗봇**과 대화하며, AI와 함께 코딩을
 <br>
 
 ## 에디터 설정 {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 **블록코딩**과 **파이썬** 중 원하는 에디터를 선택해서 코딩할 수 있습니다.  
@@ -288,6 +319,7 @@ RobomationLAB에 내장된 **AI 챗봇**과 대화하며, AI와 함께 코딩을
 <br>
 
 ## 설정 {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ RobomationLAB에 내장된 **AI 챗봇**과 대화하며, AI와 함께 코딩을
 <br>
 
 ## 지원 {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ RobomationLAB에 내장된 **AI 챗봇**과 대화하며, AI와 함께 코딩을
 - 쇼핑몰: 로보메이션 쇼핑몰 페이지로 이동합니다.
 - 정보: 프로그램 버전 및 업데이트 내역, 이용약관, 개인정보처리방침 등을 확인할 수 있습니다.
 - 문의하기: 프로그램 사용 중 궁금한 점이나 버그 등을 문의할 수 있습니다.
-
-<br>

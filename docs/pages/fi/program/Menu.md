@@ -4,6 +4,8 @@ title: Ylävalikko
 
 # Ylävalikko
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **Ylävalikkoon** on koottu ne toiminnot, joita ohjelmassa käytetään useimmin: sovittimen ja robotin yhdistäminen, tiedostojen tallentaminen ja avaaminen ja moni muu.  
 Alla kerrotaan järjestyksessä, mitä kukin valikko tekee. 
 
@@ -23,6 +25,7 @@ Kun **Python-editori** on käytössä, logossa lukee **Script Composer**.
 <br>
 
 ## Etsi sovitin {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Täällä voit **etsiä robotin kanssa keskustelevan sovittimen ja yhdistää sen ohjelmaan**.
@@ -56,6 +59,7 @@ Etsi silloin se ohjelma, johon sovitin on yhdistetty, katkaise yhteys, tule taka
 <br>
 
 ## Valitse robotti {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Täällä voit **valita ohjelmaan robotin, jota haluat käyttää**, ja **rekisteröidä robotin tiedot sekä sen omat lohkot ja skriptikoodit**. 
@@ -64,9 +68,24 @@ Jotta voit ohjata robottia ohjelmasta, sinun on ensin lisättävä ohjelmaan rob
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Kun painat painiketta **Robotti**, ponnahdusikkunassa näkyy luettelo niistä roboteista, joita voit käyttää ohjelmassa.  
+Kun painat painiketta **Robotti**, luettelo ohjelmassa käytettävissä olevista roboteista näkyy koko näytöllä.  
 
-Kun valitset haluamasi robotin ja napsautat painiketta **Lisää**, robotin tiedot sekä sen omat lohkot ja skriptikoodit rekisteröidään ohjelmaan.  
+Kun napsautat haluamaasi robottia, kyseisen robotin tiedot ja sen omat lohkot / skriptikoodi rekisteröityvät ohjelmaan heti, yksi robotti kerrallaan.  
+- **Hae**: kirjoita robotin nimi löytääksesi haluamasi robotin.
+- **Takaisin**: palaa edelliseen näkymään lisäämättä robottia.
+
+### Useiden robottien lisääminen kerralla {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Jos haluat lisätä useita robottilajeja tai useita saman robotin yksilöitä kerralla, paina oikeassa yläkulmassa olevaa painiketta **Valitse useita robotteja**.  
+
+1. Napsauta lisättävät robotit valituiksi.
+2. Valitun robotin nimen oikealla puolella olevilla **− / +** -painikkeilla määrität, montako lisätään. Voit myös kirjoittaa luvun suoraan, ja voit lisätä kutakin robottilajia enintään 10 kappaletta.
+3. Kun painat painiketta **Lisää**, valitut robotit rekisteröityvät ohjelmaan määrittämänäsi määränä.
+
+Robotteja, joiden valinnan poistat, ei lisätä.  
+Painike **Peruuta** nollaa kaikki valinnat ja määrät ja vie takaisin ensimmäiseen näkymään, jossa lisäät robotteja yksi kerrallaan napsauttamalla.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Näin voit vapaasti liikuttaa ja ohjata robotin laitteistoa: antureita, moottore
 RobomationLABissa voit yhdistää ja käyttää niin monta robottia kuin haluat, robottien tyypistä ja määrästä riippumatta.  
 
 Jos haluat kuitenkin käyttää useita robotteja samaan aikaan, ohjelmaan on oltava yhdistetty yhtä monta sovitinta kuin haluat käyttää robotteja, ja sinun on lisättävä ohjelmaan yhtä monta robottia kuin haluat käyttää.  
+Useita saman robotin yksilöitä lisäät kerralla toiminnolla [**Useiden robottien lisääminen kerralla**](#robot-multiselect).  
 
 <br>
 
 ## Valitse laajennusmoduuli {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Laajennusmoduuli on moduuli, joka tuo **tekoälypohjaisia lisätoimintoja, kuten puheentunnistuksen, kuvantunnistuksen ja kuva-analyysin**.  
@@ -97,7 +118,7 @@ Täällä voit **valita ohjelmaan laajennusmoduulin, jota haluat käyttää**, j
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Kun painat painiketta **Laajennus**, esiin tulee ponnahdusikkuna, jossa on luettelo niistä laajennusmoduuleista, joita voit käyttää ohjelmassa.  
+Kun painat painiketta **Laajennus**, luettelo ohjelmassa käytettävissä olevista laajennusmoduuleista näkyy koko näytöllä.  
 - Puhe tekstiksi
 - Kasvojentunnistus
 - Yksityiskohtainen kasvojentunnistus
@@ -114,7 +135,7 @@ Kun napsautat haluamaasi moduulia, moduulin tiedot sekä sen omat lohkot ja skri
 Kun lisäät ohjelmaan laajennusmoduulin, joka käyttää kameraa — kuten **Kasvojentunnistus** tai **Käden tunnistus** —  
 välilehdelle [**Esikatselu - Kamera**](Preview#camera) luodaan kameramoduuli, ja voit yhdistää kameran ohjelmaan ja käyttää sitä.  
 
-Jos et enää tarvitse valitsemaasi laajennusmoduulia, voit poistaa robotin luettelosta valitsemalla **oikea painike → Poista**.
+Jos et enää tarvitse valitsemaasi laajennusmoduulia, voit poistaa sen luettelosta valitsemalla **oikea painike → Poista**.
 
 <br>
 
@@ -125,6 +146,7 @@ Jos et enää tarvitse valitsemaasi laajennusmoduulia, voit poistaa robotin luet
 Täällä voit valita koodiisi äänen tai lisätä ohjelmaan itse äänen omalta koneeltasi.
 
 ### Valitse ääni {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Kun painat painiketta **Ääni**, esiin tulee näkymä, jossa voit valita ohjelman monista äänistä.  
@@ -134,6 +156,7 @@ Voit käyttää näitä toimintoja.
 - Äänen lisääminen äänilistaan (vasen paneeli)
 
 ### Lisätoiminnot {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Kun napsautat vasemmassa alakulmassa olevaa **laajennus**-painiketta (punainen kehys) tai siirrät hiiren sen päälle, esiin tulee kolme lisätoimintoa.  
@@ -143,6 +166,7 @@ Voit käyttää näitä toimintoja.
 - Lisää satunnainen ääni: lisää äänen, joka on valittu satunnaisesti koko äänilistasta
 
 ### Äänen käyttäminen koodissa {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Ääniä, jotka on lisätty äänilistaan (vasen paneeli), voit käyttää koodissasi.
@@ -156,11 +180,13 @@ Kun koodi suoritetaan, valittu ääni soitetaan koneesi kaiuttimesta.
 <br>
 
 ## Esimerkki {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Jos ohjelmaan on lisätty robotti, voit hakea jokaiselle robotille yksinkertaisia esimerkkejä ja kokeilla niitä.
 
 ### Valitse esimerkki {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Kun painat Esimerkki-painiketta, esiin tulee yllä näkyvä näkymä **Valitse esimerkki**.   
@@ -219,6 +245,7 @@ Ota huomioon, että '.py'-tiedosto ei ehkä avaudu oikein, jos se ei vastaa Bloc
 ## Koodin suorittaminen / pysäyttäminen {#run-stop}
 
 ### Suorita (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Tulkitsee ja suorittaa sen lohkokoodin tai skriptikoodin, joka on kirjoitettu juuri nyt käytössä olevaan editoriin.  
@@ -227,6 +254,7 @@ Kirjoittamasi koodin mukaan voit ohjata ohjelmaan yhdistettyjä robotteja.
 Kun koodi on käynnissä, et voi muuttaa kirjoitettua koodia.
 
 ### Pysäytä (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Pysäyttää koodin suorituksen.
@@ -235,6 +263,7 @@ Pysäyttää koodin suorituksen.
 <br>
 
 ## Tekoälykoodaus {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Kun painat ylävalikossa painiketta **Tekoälykoodaus**, näytön oikeaan reunaan avautuu tekoälychatbotin paneeli.  
@@ -250,6 +279,7 @@ Voit käyttää näitä toimintoja.
 <br>
 
 ## Kopioi koodi {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Täällä voit kopioida leikepöydälle sen koodin, joka on kirjoitettu juuri nyt käytössä olevaan editoriin.  
@@ -266,6 +296,7 @@ Kopioidun koodin voit liittää haluamaasi paikkaan näppäinyhdistelmällä Ctr
 <br>
 
 ## Editorin asetukset {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Täällä voit valita editorin, jolla haluat koodata: **lohkokoodaus** tai **Python**.  
@@ -288,6 +319,7 @@ Koodi, jonka kirjoitat Python-editorissa, muunnetaan lohkoiksi, kun vaihdat taka
 <br>
 
 ## Asetukset {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Voit valita haluamasi kielen kaikkiaan 21 kielen joukosta.
 <br>
 
 ## Tuki {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Täältä löydät yksityiskohtaisen kuvauksen ohjelman osista ja niiden käytö
 - Verkkokauppa: siirtyy Robomationin verkkokauppaan.
 - Tietoja: täällä näet ohjelman version ja päivityshistorian, käyttöehdot, tietosuojakäytännön ja muuta.
 - Ota yhteyttä: täällä voit kysyä sinua askarruttavista asioista tai ilmoittaa virheistä, joita kohtaat ohjelmaa käyttäessäsi.
-
-<br>

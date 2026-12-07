@@ -4,6 +4,8 @@ title: 顶部菜单
 
 # 顶部菜单
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 **顶部菜单** 集中了程序中经常使用的功能，例如连接适配器和机器人，或者保存和打开文件。  
 下面按顺序说明各个菜单的功能。 
 
@@ -23,6 +25,7 @@ title: 顶部菜单
 <br>
 
 ## 查找适配器 {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 可以 **搜索与机器人通信的适配器并连接到程序**。
@@ -56,6 +59,7 @@ title: 顶部菜单
 <br>
 
 ## 选择机器人 {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 可以 **选择程序中要使用的机器人**，并 **注册该机器人的信息和专用的积木 / 脚本代码**。 
@@ -64,9 +68,24 @@ title: 顶部菜单
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-按下 **机器人** 按钮，弹出窗口会显示程序中可用的机器人列表。  
+按下 **机器人** 按钮，程序中可用的机器人列表会以全屏显示。  
 
-选择想要的机器人后点击 **添加** 按钮，该机器人的信息和专用的积木 / 脚本代码就会注册到程序中。  
+点击想用的机器人，该机器人 1 台的信息和专用积木／脚本代码会立即注册到程序中。  
+- **搜索**：输入机器人名称即可找到想要的机器人。
+- **返回**：不添加机器人，返回上一个画面。
+
+### 一次添加多台机器人 {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+如果想一次添加多种机器人，或同一机器人的多台，请按右上角的 **选择多个机器人** 按钮。  
+
+1. 点击要添加的机器人将其勾选。
+2. 用已勾选机器人名称右侧的 **− / +** 按钮决定要添加的台数。也可以直接输入数字，每种机器人最多可添加 10 台。
+3. 按下 **添加** 按钮，勾选的机器人就会按所定台数注册到程序中。
+
+取消勾选的机器人不会被添加。  
+按下 **取消** 按钮会把勾选和台数全部重置，回到点击机器人逐台添加的最初画面。  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ title: 顶部菜单
 在 RobomationLAB 中，不论机器人的种类和数量，都可以连接并使用任意多的机器人。  
 
 不过，如果想同时连接并使用多台机器人，程序中必须连接与想使用的机器人台数相同数量的适配器，并且要把相同台数的机器人添加到程序中。  
+同一机器人的多台可以用[**一次添加多台机器人**](#robot-multiselect)一并添加。  
 
 <br>
 
 ## 选择扩展 {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 扩展模块是提供 **语音识别、图像识别、图像分析等基于 AI 的扩展功能** 的模块。  
@@ -97,7 +118,7 @@ title: 顶部菜单
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-按下 **扩展** 按钮，会出现显示程序中可用扩展模块列表的弹出窗口。  
+按下 **扩展** 按钮，程序中可用的扩展模块列表会以全屏显示。  
 - 语音转文字
 - 人脸检测
 - 详细人脸检测
@@ -114,7 +135,7 @@ title: 顶部菜单
 把 **人脸检测、手部检测** 等使用摄像头的扩展模块添加到程序时，  
 [**预览 - 摄像头**](Preview#camera) 标签中会生成摄像头模块，可以把摄像头连接到程序使用。  
 
-如果不再需要所选的扩展模块，可以通过 **右键 → 移除** 把机器人从列表中去掉。
+如果不再需要所选的扩展模块，可以通过 **右键 → 移除** 把扩展模块从列表中去掉。
 
 <br>
 
@@ -125,6 +146,7 @@ title: 顶部菜单
 可以选择编程中要使用的声音，也可以把离线的声音自己添加到程序中。
 
 ### 选择声音 {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 按下 **声音** 按钮，会出现可以选择程序提供的各种声音的画面。  
@@ -134,6 +156,7 @@ title: 顶部菜单
 - 把声音添加到声音列表（左侧面板）
 
 ### 扩展功能 {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 点击或把鼠标放到左下角的 **扩展** 按钮（红框）上，会出现 3 个扩展功能选项。  
@@ -143,6 +166,7 @@ title: 顶部菜单
 - 添加随机声音: 从整个声音列表中随机选择一个声音添加
 
 ### 在编程中使用声音 {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 添加到声音列表（左侧面板）的声音可以用在编程中。
@@ -156,11 +180,13 @@ title: 顶部菜单
 <br>
 
 ## 示例 {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 如果程序中已经添加了机器人，就可以按机器人加载简单的示例来体验。
 
 ### 选择示例 {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 按下示例按钮，会出现上面那样的 **选择示例** 画面。   
@@ -219,6 +245,7 @@ title: 顶部菜单
 ## 运行 / 停止代码 {#run-stop}
 
 ### 运行 (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 解释并运行当前启用的编辑器中所写的积木代码或脚本代码。  
@@ -227,6 +254,7 @@ title: 顶部菜单
 代码运行期间，无法修改已写好的代码。
 
 ### 停止 (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 停止代码的运行。
@@ -235,6 +263,7 @@ title: 顶部菜单
 <br>
 
 ## AI 编程 {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 按下顶部菜单的 **AI 编程** 按钮，画面右侧会打开 AI 聊天机器人面板。  
@@ -250,6 +279,7 @@ title: 顶部菜单
 <br>
 
 ## 复制代码 {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 可以把当前启用的编辑器中所写的代码复制到剪贴板。  
@@ -266,6 +296,7 @@ title: 顶部菜单
 <br>
 
 ## 编辑器设置 {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 可以在 **积木编程** 和 **Python** 中选择想要的编辑器来编程。  
@@ -288,6 +319,7 @@ title: 顶部菜单
 <br>
 
 ## 设置 {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ title: 顶部菜单
 <br>
 
 ## 支持 {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ title: 顶部菜单
 - 网上商城: 跳转到 Robomation 的网上商城页面。
 - 关于: 可以查看程序的版本和更新记录、使用条款、隐私政策等。
 - 联系我们: 可以咨询使用程序时的疑问或 bug 等。
-
-<br>

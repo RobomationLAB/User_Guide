@@ -295,5 +295,3 @@ For koder, der hører til en robot eller et udvidelsesmodul, indsættes koden so
 
 Kodekategorier for robotter og udvidelsesmoduler, du har tilføjet til programmet, men ikke bruger længere,  
 kan du fjerne fra kodesamlingen med **højreklik med musen → Fjern**.
-
-<br>

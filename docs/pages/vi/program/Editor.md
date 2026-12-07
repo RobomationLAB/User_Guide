@@ -295,5 +295,3 @@ Với mã riêng của robot/tiện ích mở rộng, khi bạn chọn **Chèn m
 
 Những nhóm mã riêng của robot / tiện ích mở rộng bạn đã thêm vào chương trình mà không dùng nữa  
 thì bạn bỏ khỏi bảng mã lệnh bằng **bấm chuột phải → Xóa**.
-
-<br>

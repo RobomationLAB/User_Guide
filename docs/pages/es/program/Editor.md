@@ -295,5 +295,3 @@ En los códigos de los robots y las extensiones, con **Insertar código** se ins
 
 Las categorías de código de los robots o las extensiones añadidos que ya no necesitas  
 las puedes quitar de la paleta de código con **clic derecho → Eliminar**.
-
-<br>

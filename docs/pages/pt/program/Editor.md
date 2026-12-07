@@ -294,5 +294,3 @@ Nos códigos próprios dos robôs e dos módulos de extensão, se escolheres **I
 
 As categorias de código próprias dos robôs / módulos de extensão que acrescentaste ao programa e já não usas  
 podem ser retiradas da paleta de código com **clique com o botão direito do rato → Remover**.
-
-<br>

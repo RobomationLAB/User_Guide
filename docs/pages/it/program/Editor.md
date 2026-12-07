@@ -294,5 +294,3 @@ Nei codici propri dei robot e dei moduli di estensione, se scegli **Inserisci co
 
 Le categorie di codice proprie dei robot / dei moduli di estensione che hai aggiunto al programma e che non usi più  
 si possono togliere dalla tavolozza del codice con **clic destro del mouse → Rimuovi**.
-
-<br>

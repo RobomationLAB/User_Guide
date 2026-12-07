@@ -4,6 +4,8 @@ title: Bovenste menubalk
 
 # Bovenste menubalk
 
+<BlockImage module="program/Menu" id="toolbar" /><br>  
+
 In de **bovenste menubalk** zijn de functies verzameld die je in het programma vaak gebruikt — de dongle en de robot verbinden, bestanden opslaan en openen en meer.  
 Hieronder worden de functies van de afzonderlijke menu's op volgorde beschreven. 
 
@@ -23,6 +25,7 @@ Is de **Python-editor** actief, dan toont het logo de tekst **Script Composer**.
 <br>
 
 ## Dongle zoeken {#dongle}
+
 <BlockImage module="program/Menu" id="dongle-button" /><br>
 
 Hier kun je de **dongle voor de communicatie met de robot zoeken en met het programma verbinden**.
@@ -56,6 +59,7 @@ Zoek in dat geval het programma waarmee de dongle verbonden is, verbreek de verb
 <br>
 
 ## Robot selecteren {#robot}
+
 <BlockImage module="program/Menu" id="robot-button" /><br>  
 
 Hier kun je **de robot kiezen die je in het programma wilt gebruiken** en **de informatie van die robot samen met de eigen blokken of scriptcodes registreren**. 
@@ -64,9 +68,24 @@ Om in het programma een robot te besturen, moeten eerst de informatie en de blok
 
 <BlockImage module="program/Menu" id="robot-select" /><br>
 
-Druk je op de knop **Robot**, dan toont een dialoogvenster de lijst met robots die in het programma beschikbaar zijn.  
+Druk je op de knop **Robot**, dan wordt de lijst met robots die in het programma beschikbaar zijn schermvullend getoond.  
 
-Kies de gewenste robot en klik op **Toevoegen** — de informatie van die robot en de eigen blokken of scriptcodes worden in het programma geregistreerd.  
+Klik je op de robot die je wilt, dan worden de gegevens van die robot en zijn eigen blokken / scriptcode meteen in het programma geregistreerd, telkens één stuk.  
+- **Zoeken**: typ de naam van een robot om de robot te vinden die je zoekt.
+- **Terug**: terug naar het vorige scherm zonder een robot toe te voegen.
+
+### Meerdere robots in één keer toevoegen {#robot-multiselect}
+
+<BlockImage module="program/Menu" id="robot-multiselect" /><br>
+
+Wil je meerdere soorten robots, of meerdere exemplaren van dezelfde robot, in één keer toevoegen, druk dan rechtsboven op de knop **Meerdere robots selecteren**.  
+
+1. Klik de robots aan die je wilt toevoegen, zodat ze aangevinkt zijn.
+2. Stel met de knoppen **− / +** rechts van de naam van een aangevinkte robot in hoeveel exemplaren je toevoegt. Je kunt het getal ook rechtstreeks typen, en je kunt per robotsoort tot 10 exemplaren toevoegen.
+3. Druk je op de knop **Toevoegen**, dan worden de aangevinkte robots in het ingestelde aantal in het programma geregistreerd.
+
+Robots waarvan je het vinkje weghaalt, worden niet toegevoegd.  
+De knop **Annuleren** wist alle vinkjes en aantallen en brengt je terug naar het eerste scherm, waar je een robot aanklikt om er telkens één toe te voegen.  
 
 <BlockImage module="program/Menu" id="robot-blocks" />  
 <BlockImage module="program/Menu" id="robot-codes" /><br>   
@@ -86,10 +105,12 @@ Zo kun je echte roboterhardware — sensoren, motoren, leds en meer — vrij bew
 In RobomationLAB kun je onafhankelijk van soort en aantal zoveel robots verbinden en gebruiken als je wilt.  
 
 Wil je echter meerdere robots tegelijk verbinden en gebruiken, dan moeten er evenveel dongles met het programma verbonden zijn als je robots wilt gebruiken, en moet je evenveel robots aan het programma toevoegen.  
+Meerdere exemplaren van dezelfde robot voeg je in één keer toe met [**Meerdere robots in één keer toevoegen**](#robot-multiselect).  
 
 <br>
 
 ## Uitbreiding selecteren {#extension}
+
 <BlockImage module="program/Menu" id="extension-button" /><br>   
 
 Uitbreidingen zijn modules die **AI-gebaseerde extra functies bieden, zoals spraakherkenning, beeldherkenning en beeldanalyse**.  
@@ -97,7 +118,7 @@ Hier kun je **de uitbreiding kiezen die je in het programma wilt gebruiken** en 
 
 <BlockImage module="program/Menu" id="extension-select" /><br>
 
-Druk je op de knop **Uitbreiding**, dan verschijnt een dialoogvenster met de lijst met uitbreidingen die in het programma beschikbaar zijn.  
+Druk je op de knop **Uitbreiding**, dan wordt de lijst met uitbreidingen die in het programma beschikbaar zijn schermvullend getoond.  
 - Spraak naar tekst
 - Gezichtsdetectie
 - Gedetailleerde gezichtsdetectie
@@ -125,6 +146,7 @@ Heb je een gekozen uitbreiding niet meer nodig, dan kun je die met **rechtsklik 
 Hier kun je geluiden kiezen om bij het programmeren te gebruiken of zelf geluiden van je computer aan het programma toevoegen.
 
 ### Een geluid selecteren {#sound-select}
+
 <BlockImage module="program/Menu" id="sound-select" /><br>
 
 Druk je op de knop **Geluid**, dan verschijnt een venster waarin je uit de vele geluiden van het programma kunt kiezen.  
@@ -134,6 +156,7 @@ De volgende functies zijn beschikbaar.
 - Geluid aan de geluidenlijst (linkerpaneel) toevoegen
 
 ### Extra functies {#sound-tools}
+
 <BlockImage module="program/Menu" id="sound-tools" /><br>
 
 Klik je linksonder op de knop **Uitbreiding** (rood kader) of ga je er met de muis over, dan verschijnen drie opties met extra functies.  
@@ -143,6 +166,7 @@ De volgende functies zijn beschikbaar.
 - Willekeurig geluid toevoegen: voegt een willekeurig uit de hele geluidenlijst gekozen geluid toe
 
 ### Geluiden bij het programmeren gebruiken {#sound-usage}
+
 <BlockImage module="program/Menu" id="sound-selected" /><br>
 
 Geluiden die aan de geluidenlijst (linkerpaneel) zijn toegevoegd, kun je bij het programmeren gebruiken.
@@ -156,11 +180,13 @@ Bij het uitvoeren van de code wordt het gekozen geluid via de luidsprekers van d
 <br>
 
 ## Voorbeeld {#example}
+
 <BlockImage module="program/Menu" id="example-button" /><br>    
 
 Is er in het programma een robot toegevoegd, dan kun je per robot eenvoudige voorbeelden laden en uitproberen.
 
 ### Een voorbeeld selecteren {#example-select}
+
 <BlockImage module="program/Menu" id="example-select" /><br>
 
 Druk je op de knop Voorbeeld, dan verschijnt het hierboven getoonde venster **Voorbeeld selecteren**.   
@@ -219,6 +245,7 @@ Let op bij het openen van een „.py"-bestand: past dat niet bij de codevorm van
 ## Code uitvoeren / stoppen {#run-stop}
 
 ### Uitvoeren (▶) {#run}
+
 <BlockImage module="program/Menu" id="run-button" /><br>
 
 Interpreteert de blokcode of scriptcode in de actieve editor en voert die uit.  
@@ -227,6 +254,7 @@ Afhankelijk van de geschreven code kun je daarmee de robots besturen die met het
 Terwijl de code loopt, kun je de geschreven code niet bewerken.
 
 ### Stoppen (■) {#stop}
+
 <BlockImage module="program/Menu" id="stop-button" /><br>
 
 Stopt het uitvoeren van de code.
@@ -235,6 +263,7 @@ Stopt het uitvoeren van de code.
 <br>
 
 ## Programmeren met AI {#ai-coding}
+
 <BlockImage module="program/Menu" id="ai-button" /><br>
 
 Druk je in de bovenste menubalk op de knop **Programmeren met AI**, dan opent rechts het paneel van de AI-chatbot.  
@@ -250,6 +279,7 @@ De volgende functies zijn beschikbaar.
 <br>
 
 ## Code kopiëren {#copy}
+
 <BlockImage module="program/Menu" id="copy-button" /><br>
 
 Hier kun je de code in de actieve editor naar het klembord kopiëren.  
@@ -266,6 +296,7 @@ De gekopieerde code kun je met Ctrl+V op de gewenste plaats plakken.
 <br>
 
 ## Editorinstelling {#editor-settings}
+
 <BlockImage module="program/Menu" id="editor-button" /><br>
 
 Je kunt tussen **Blok** en **Python** de gewenste editor kiezen en daarin programmeren.  
@@ -288,6 +319,7 @@ De code die je in de Python-editor schrijft, wordt bij het terugwisselen naar de
 <br>
 
 ## Instellingen {#settings}
+
 <BlockImage module="program/Menu" id="settings-button" />
 
 <BlockImage module="program/Menu" id="settings-menu" /><br>
@@ -308,6 +340,7 @@ Je kunt uit in totaal 21 talen de gewenste kiezen.
 <br>
 
 ## Ondersteuning {#support}
+
 <BlockImage module="program/Menu" id="support-button" />  
 
 <BlockImage module="program/Menu" id="support-menu" /><br>
@@ -324,5 +357,3 @@ Die beschrijft de onderdelen en het gebruik van het programma en de functies en 
 - Webwinkel: opent de webwinkel van Robomation.
 - Over: hier zie je de programmaversie en het wijzigingsoverzicht, de gebruiksvoorwaarden, de privacyverklaring en meer.
 - Contact opnemen: hier kun je vragen over het gebruik van het programma of fouten melden.
-
-<br>
