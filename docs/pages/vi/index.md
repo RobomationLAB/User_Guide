@@ -1,5 +1,5 @@
 ---
-title: RobomationLAB
+title: Hướng dẫn sử dụng
 prev: false
 next: false
 ---

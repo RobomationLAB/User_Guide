@@ -148,6 +148,71 @@ function htmlToText(html) {
     .trim()
 }
 
+// ─────────────────────────────────────────────────────────────────────────────
+// 검색 엔진 최적화 (SEO)
+// canonical · hreflang · og 태그와 사이트맵이 같은 URL 형식을 쓰도록 여기서 한 번에 정한다.
+// cleanUrls 를 켜지 않았으므로 문서 URL 은 '.html' 로 끝나고, index.md 는 '/' 로 끝난다.
+// ─────────────────────────────────────────────────────────────────────────────
+const SITE_URL = 'https://docs.robomationlab.com'
+const SITE_TITLE = 'ROBOMATION LAB'
+
+// og:locale 은 '언어_지역' 형식이어야 해서 lang 값을 그대로 쓸 수 없다.
+const OG_LOCALE = {
+  ko: 'ko_KR', en: 'en_US', es: 'es_ES', fr: 'fr_FR', de: 'de_DE', it: 'it_IT',
+  pt: 'pt_PT', ja: 'ja_JP', 'zh-hans': 'zh_CN', 'zh-hant': 'zh_TW', nl: 'nl_NL',
+  ru: 'ru_RU', sv: 'sv_SE', pl: 'pl_PL', tr: 'tr_TR', id: 'id_ID', vi: 'vi_VN',
+  th: 'th_TH', da: 'da_DK', fi: 'fi_FI', no: 'nb_NO',
+}
+
+// srcDir 기준 상대경로(ko/guide/CodingGuide.md) → 절대 URL
+function pageUrl(relativePath) {
+  const route = relativePath
+    .replace(/(^|\/)index\.md$/, '$1')
+    .replace(/\.md$/, '.html')
+  return `${SITE_URL}/${route}`
+}
+
+// 언어별 meta description: 각 언어 메인(index.md) h1 바로 아래 첫 문단을 그대로 쓴다.
+// 메인 문장을 고치면 설명도 따라 바뀌므로 따로 관리할 문장이 없다.
+// 마크다운 강조(**)와 줄 끝 공백을 걷어내고 줄을 이어 한 문장으로 만든다.
+// '**RobomationLAB** 은' 처럼 강조 뒤에 띄운 한국어 조사는 붙인다 (RobomationLAB은).
+function readLead(locale) {
+  let src
+  try {
+    src = fs.readFileSync(path.join(DOCS_ROOT, locale, 'index.md'), 'utf-8')
+  } catch {
+    return undefined
+  }
+  const body = src.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '')
+  const m = /^#[ \t]+.*\r?\n+((?:[^\n#].*\r?\n?)+)/m.exec(body)
+  if (!m) return undefined
+  return m[1]
+    .replace(/\*\*\s+(?=[가-힣])/g, '')
+    .replace(/\*\*/g, '')
+    // 중국어·일본어는 띄어쓰기가 없으므로 한자·가나·전각 문장부호 뒤의 줄바꿈은 공백 없이 잇는다.
+    .replace(/([\p{sc=Han}\p{sc=Hiragana}\p{sc=Katakana}　-〿＀-￯])[ \t]*\r?\n[ \t]*/gu, '$1')
+    .replace(/[ \t]*\r?\n[ \t]*/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+// 같은 문서의 다른 언어판(hreflang).
+// 파일이 실제로 있는 언어만 넣는다. 메인(index.md)은 루트(/) 언어 선택 페이지를 x-default 로 둔다.
+function alternates(relativePath) {
+  const rest = relativePath.includes('/')
+    ? relativePath.slice(relativePath.indexOf('/') + 1)
+    : relativePath
+  const links = []
+  for (const [key, { lang }] of Object.entries(LOCALES)) {
+    const rel = `${key}/${rest}`
+    if (entriesOf(path.join(DOCS_ROOT, path.dirname(rel))).has(path.basename(rel))) {
+      links.push({ lang, url: pageUrl(rel) })
+    }
+  }
+  if (rest === 'index.md') links.push({ lang: 'x-default', url: `${SITE_URL}/` })
+  return links
+}
+
 // 해당 언어에 실제로 존재하는 문서만으로 사이드바를 만든다.
 // 번역이 아직 없는 언어는 빈 사이드바가 되고, md 파일을 추가하면 자동으로 나타난다.
 // 문서의 ## 제목을 사이드바 하위 항목으로 쓰기 위해 읽는다.
@@ -257,7 +322,8 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }],
   ],
-  title: "ROBOMATION LAB",
+  title: SITE_TITLE,
+  // 언어 폴더 밖의 페이지(루트 / 언어 선택 페이지)에만 쓰인다. 언어별 설명은 locales 에서 readLead 로 넣는다.
   description: "RobomationLAB은 AI 로보틱스 SW 교육에 최적화된 플랫폼으로, 초등/중학생 대상 로봇 코딩 교육을 위한 Chrome 웹 브라우저 기반의 통합 저작환경을 제공합니다.",
   locales: Object.fromEntries(
     Object.entries(LOCALES).map(([key, { label, lang, theme }]) => [
@@ -265,6 +331,7 @@ export default defineConfig({
       {
         label,
         lang,
+        description: readLead(key),
         themeConfig: {
           ...theme,
           sidebar: { [`/${key}/`]: buildSidebar(key) },
@@ -272,6 +339,47 @@ export default defineConfig({
       },
     ])
   ),
+
+  // sitemap.xml 생성. 언어별 대응 페이지(hreflang)는 locales 의 lang 으로 VitePress 가 자동으로 묶는다.
+  // 다만 루트(/) 는 어느 언어에도 속하지 않아 기본값 'en-US' 로 묶이므로 x-default 로 고친다.
+  // <head> 의 hreflang(transformHead)과 같은 내용이 되도록 맞춘 것이다.
+  sitemap: {
+    hostname: SITE_URL,
+    transformItems: (items) =>
+      items.map((item) => ({
+        ...item,
+        links: item.links?.map((l) =>
+          l.url === '' ? { ...l, lang: 'x-default' } : l
+        ),
+      })),
+  },
+
+  // 페이지마다 canonical · hreflang · og 태그를 넣는다.
+  // title · description 은 VitePress 가 언어별로 계산한 값을 그대로 쓴다.
+  transformHead({ pageData, title, description }) {
+    if (pageData.isNotFound || pageData.relativePath === '404.md') return
+    const rel = pageData.relativePath
+    const url = pageUrl(rel)
+    const locale = rel.includes('/') ? rel.split('/')[0] : null
+    const tags = [
+      ['link', { rel: 'canonical', href: url }],
+      ...alternates(rel).map(({ lang, url: href }) => [
+        'link', { rel: 'alternate', hreflang: lang, href },
+      ]),
+      ['meta', { property: 'og:type', content: 'website' }],
+      ['meta', { property: 'og:site_name', content: SITE_TITLE }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'og:image', content: `${SITE_URL}/logo.png` }],
+      ['meta', { name: 'twitter:card', content: 'summary' }],
+    ]
+    if (OG_LOCALE[locale]) {
+      tags.push(['meta', { property: 'og:locale', content: OG_LOCALE[locale] }])
+    }
+    return tags
+  },
+
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     // 헤더 좌측: 아이콘 + 사이트 제목 표시

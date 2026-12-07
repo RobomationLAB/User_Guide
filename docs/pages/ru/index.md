@@ -1,5 +1,5 @@
 ---
-title: RobomationLAB
+title: Руководство пользователя
 prev: false
 next: false
 ---

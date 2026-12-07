@@ -1,5 +1,5 @@
 ---
-title: RobomationLAB
+title: Brugervejledning
 prev: false
 next: false
 ---
