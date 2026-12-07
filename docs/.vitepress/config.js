@@ -321,6 +321,10 @@ export default defineConfig({
   // favicon. base 설정이 없고 루트(docs.robomationlab.com)로 배포되므로 절대경로.
   head: [
     ['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }],
+    // 검색 엔진 사이트 소유 확인 (네이버 서치어드바이저 · 구글 서치 콘솔).
+    // 지우면 소유 확인이 풀리므로 그대로 둔다.
+    ['meta', { name: 'naver-site-verification', content: 'fa7e65dce170ead4f108bb59892d9c8d687d46d0' }],
+    ['meta', { name: 'google-site-verification', content: 'B-pOmB2ksnQyD6H_jwDT5TeVO1KipcfnSk-r6b-RF2I' }],
   ],
   title: SITE_TITLE,
   // 언어 폴더 밖의 페이지(루트 / 언어 선택 페이지)에만 쓰인다. 언어별 설명은 locales 에서 readLead 로 넣는다.
