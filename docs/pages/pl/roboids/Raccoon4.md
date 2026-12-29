@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Przesuwa ramię robota, ustawiając wybraną współrzędną.  
 Zakresy poszczególnych współrzędnych są następujące.  
-Względem nadgarstka => x: od -20,0 cm do 20,0 cm, y: od -10,0 cm do 20,0 cm, z: od -2,0 mm do 28,0 cm  
+Względem nadgarstka => x: od -20,0 cm do 20,0 cm, y: od -10,0 cm do 20,0 cm, z: od -2,0 cm do 28,0 cm  
 Względem chwytaka => zakres może się różnić w zależności od podłączonego urządzenia.  
 Chwytak jest ustawiany na stałe poziomo albo pionowo względem podłoża.  
 Po wpisaniu współrzędnych, do których nie da się dojechać, polecenie zostaje pominięte.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Przesuwa ramię robota, zmieniając wybraną współrzędną względem obecnego położenia.  
 Zakresy poszczególnych współrzędnych są następujące.  
-Względem nadgarstka => x: od -20,0 cm do 20,0 cm, y: od -10,0 cm do 20,0 cm, z: od -2,0 mm do 28,0 cm  
+Względem nadgarstka => x: od -20,0 cm do 20,0 cm, y: od -10,0 cm do 20,0 cm, z: od -2,0 cm do 28,0 cm  
 Względem chwytaka => zakres może się różnić w zależności od podłączonego urządzenia.  
 Chwytak jest ustawiany na stałe poziomo albo pionowo względem podłoża.  
 Po wpisaniu współrzędnych, do których nie da się dojechać, polecenie zostaje pominięte.

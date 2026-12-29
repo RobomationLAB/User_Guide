@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Move o braço robótico definindo uma determinada coordenada.  
 Os intervalos das coordenadas são:  
-relativamente ao pulso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+relativamente ao pulso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 relativamente à garra => o intervalo pode variar conforme o dispositivo ligado.  
 A orientação da garra fica fixa: horizontal ou vertical em relação ao chão.  
 Se introduzires uma coordenada inalcançável, a instrução é ignorada.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Move o braço robótico alterando uma determinada coordenada em relação à posição atual.  
 Os intervalos das coordenadas são:  
-relativamente ao pulso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+relativamente ao pulso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 relativamente à garra => o intervalo pode variar conforme o dispositivo ligado.  
 A orientação da garra fica fixa: horizontal ou vertical em relação ao chão.  
 Se introduzires uma coordenada inalcançável, a instrução é ignorada.

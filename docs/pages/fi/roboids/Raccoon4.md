@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Siirtää robottivartta määrittämällä tietyn koordinaatin.  
 Koordinaattien alueet ovat nämä.  
-Ranteeseen nähden => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0mm ~ 28.0cm  
+Ranteeseen nähden => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0cm ~ 28.0cm  
 Tarttujaan nähden => alue voi vaihdella sen mukaan, mikä laite on liitetty.  
 Tarttujan suunta on kiinteästi joko vaakasuora tai pystysuora alustaan nähden.  
 Jos kirjoitat koordinaatin, johon robotti ei voi siirtyä, komento ohitetaan.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Siirtää robottivartta muuttamalla tiettyä koordinaattia nykyiseen asemaan nähden.  
 Koordinaattien alueet ovat nämä.  
-Ranteeseen nähden => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0mm ~ 28.0cm  
+Ranteeseen nähden => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0cm ~ 28.0cm  
 Tarttujaan nähden => alue voi vaihdella sen mukaan, mikä laite on liitetty.  
 Tarttujan suunta on kiinteästi joko vaakasuora tai pystysuora alustaan nähden.  
 Jos kirjoitat koordinaatin, johon robotti ei voi siirtyä, komento ohitetaan.

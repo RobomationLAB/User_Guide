@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Boyun hızını ayarla {#set_neck_speed}
 
-Boynun dönme hızını ayarlar. Boyun hızı aralığı 1 ile 6 arasındadır.
+Boynun dönme hızını ayarlar. Boyun hızı aralığı -6 ile 6 arasındadır.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Boynun dönme hızını ayarlar. Boyun hızı aralığı 1 ile 6 arasındadır.
 
 | Ad | Tür | Açıklama | Aralık / Tip | Varsayılan |
 | --- | --- | --- | --- | --- |
-| data | Giriş (blok) | Boynun dönme hızı | 1 ile 6 arasında tam sayı | 4 |
+| data | Giriş (blok) | Boynun dönme hızı | -6 ile 6 arasında tam sayı | 4 |
 
 ### Python
 ```python

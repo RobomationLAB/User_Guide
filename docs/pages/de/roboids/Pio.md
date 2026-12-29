@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Halsgeschwindigkeit setzen {#set_neck_speed}
 
-Legt die Drehgeschwindigkeit des Halses fest. Der Bereich ist 1 ~ 6.
+Legt die Drehgeschwindigkeit des Halses fest. Der Bereich ist -6 ~ 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Legt die Drehgeschwindigkeit des Halses fest. Der Bereich ist 1 ~ 6.
 
 | Name | Art | Beschreibung | Bereich / Typ | Standardwert |
 | --- | --- | --- | --- | --- |
-| data | Eingabe (Block) | Drehgeschwindigkeit des Halses | ganze Zahl 1 ~ 6 | 4 |
+| data | Eingabe (Block) | Drehgeschwindigkeit des Halses | ganze Zahl -6 ~ 6 | 4 |
 
 ### Python
 ```python

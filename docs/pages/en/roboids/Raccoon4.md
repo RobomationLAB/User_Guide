@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Moves the robot arm by setting a particular coordinate value.  
 The range of each coordinate is as follows.  
-Relative to the wrist => x: -20.0 cm to 20.0 cm, y: -10.0 cm to 20.0 cm, z: -2.0 mm to 28.0 cm  
+Relative to the wrist => x: -20.0 cm to 20.0 cm, y: -10.0 cm to 20.0 cm, z: -2.0 cm to 28.0 cm  
 Relative to the gripper => the range can differ depending on the device you connect.  
 The direction of the gripper is fixed either horizontal or vertical to the ground.  
 If you enter a coordinate that cannot be reached, the command is skipped.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Moves the robot arm by changing a particular coordinate value relative to the current position.  
 The range of each coordinate is as follows.  
-Relative to the wrist => x: -20.0 cm to 20.0 cm, y: -10.0 cm to 20.0 cm, z: -2.0 mm to 28.0 cm  
+Relative to the wrist => x: -20.0 cm to 20.0 cm, y: -10.0 cm to 20.0 cm, z: -2.0 cm to 28.0 cm  
 Relative to the gripper => the range can differ depending on the device you connect.  
 The direction of the gripper is fixed either horizontal or vertical to the ground.  
 If you enter a coordinate that cannot be reached, the command is skipped.

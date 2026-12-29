@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Impostare la velocità del collo {#set_neck_speed}
 
-Imposta la velocità di rotazione del collo. L'intervallo della velocità del collo è 1 ~ 6.
+Imposta la velocità di rotazione del collo. L'intervallo della velocità del collo è -6 ~ 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Imposta la velocità di rotazione del collo. L'intervallo della velocità del co
 
 | Nome | Tipo | Descrizione | Intervallo / Tipo | Valore predefinito |
 | --- | --- | --- | --- | --- |
-| data | Ingresso (blocco) | Velocità di rotazione del collo | intero 1 ~ 6 | 4 |
+| data | Ingresso (blocco) | Velocità di rotazione del collo | intero -6 ~ 6 | 4 |
 
 ### Python
 ```python

@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Aseta kaulan nopeus {#set_neck_speed}
 
-Määrittää, kuinka nopeasti kaula kääntyy. Kaulan nopeus on välillä 1 ja 6.
+Määrittää, kuinka nopeasti kaula kääntyy. Kaulan nopeus on välillä -6 ja 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Määrittää, kuinka nopeasti kaula kääntyy. Kaulan nopeus on välillä 1 ja 
 
 | Nimi | Laji | Kuvaus | Alue / Tyyppi | Oletus |
 | --- | --- | --- | --- | --- |
-| data | Syöte (lohko) | Kaulan kääntymisnopeus | Kokonaisluku välillä 1 ja 6 | 4 |
+| data | Syöte (lohko) | Kaulan kääntymisnopeus | Kokonaisluku välillä -6 ja 6 | 4 |
 
 ### Python
 ```python

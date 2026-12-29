@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Menggerakkan lengan robot dengan menetapkan satu nilai koordinat.  
 Rentang tiap koordinatnya sebagai berikut.  
-Relatif terhadap pergelangan => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+Relatif terhadap pergelangan => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 Relatif terhadap pencengkeram => rentangnya dapat berbeda tergantung perangkat yang dipasang.  
 Arah pencengkeram dikunci mendatar atau tegak lurus terhadap permukaan.  
 Bila Anda memasukkan koordinat yang tidak dapat dicapai, perintahnya dilewati.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Menggerakkan lengan robot dengan mengubah satu nilai koordinat relatif terhadap posisi saat ini.  
 Rentang tiap koordinatnya sebagai berikut.  
-Relatif terhadap pergelangan => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+Relatif terhadap pergelangan => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 Relatif terhadap pencengkeram => rentangnya dapat berbeda tergantung perangkat yang dipasang.  
 Arah pencengkeram dikunci mendatar atau tegak lurus terhadap permukaan.  
 Bila Anda memasukkan koordinat yang tidak dapat dicapai, perintahnya dilewati.

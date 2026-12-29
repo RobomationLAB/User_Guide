@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Muove il braccio robotico impostando il valore di una coordinata determinata.  
 Gli intervalli delle coordinate sono i seguenti.  
-Rispetto al polso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+Rispetto al polso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 Rispetto alla pinza => l'intervallo può cambiare a seconda del dispositivo collegato.  
 L'orientamento della pinza è fisso in orizzontale o in verticale rispetto al suolo.  
 Se inserisci una coordinata a cui non si può arrivare, il comando viene saltato.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Muove il braccio robotico cambiando il valore di una coordinata determinata rispetto alla posizione attuale.  
 Gli intervalli delle coordinate sono i seguenti.  
-Rispetto al polso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+Rispetto al polso => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 Rispetto alla pinza => l'intervallo può cambiare a seconda del dispositivo collegato.  
 L'orientamento della pinza è fisso in orizzontale o in verticale rispetto al suolo.  
 Se inserisci una coordinata a cui non si può arrivare, il comando viene saltato.

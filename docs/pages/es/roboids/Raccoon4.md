@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Mueve el brazo robótico estableciendo una coordenada concreta.  
 Los rangos de las coordenadas son:  
-con respecto a la muñeca => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+con respecto a la muñeca => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 con respecto a la pinza => el rango puede variar según el dispositivo conectado.  
 La orientación de la pinza queda fija: horizontal o vertical respecto al suelo.  
 Si introduces una coordenada a la que no se puede llegar, se omite la instrucción.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Mueve el brazo robótico cambiando una coordenada concreta respecto a la posición actual.  
 Los rangos de las coordenadas son:  
-con respecto a la muñeca => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+con respecto a la muñeca => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 con respecto a la pinza => el rango puede variar según el dispositivo conectado.  
 La orientación de la pinza queda fija: horizontal o vertical respecto al suelo.  
 Si introduces una coordenada a la que no se puede llegar, se omite la instrucción.

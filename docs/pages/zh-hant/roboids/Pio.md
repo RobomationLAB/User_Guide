@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## 設定頸部速度 {#set_neck_speed}
 
-設定頸部的旋轉速度。頸部速度的範圍是 1 ~ 6。
+設定頸部的旋轉速度。頸部速度的範圍是 -6 ~ 6。
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ pio.grid_turn('right')
 
 | 名稱 | 類別 | 說明 | 範圍 / 種類 | 預設值 |
 | --- | --- | --- | --- | --- |
-| data | 輸入值（積木） | 頸部旋轉速度 | 1 ~ 6 的整數 | 4 |
+| data | 輸入值（積木） | 頸部旋轉速度 | -6 ~ 6 的整數 | 4 |
 
 ### Python
 ```python

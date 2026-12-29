@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## 首の速度を設定 {#set_neck_speed}
 
-首の回転速度を設定します。首の速度の範囲は 1 ~ 6 です。
+首の回転速度を設定します。首の速度の範囲は -6 ~ 6 です。
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ pio.grid_turn('right')
 
 | 名前 | 区分 | 説明 | 範囲・種類 | デフォルト値 |
 | --- | --- | --- | --- | --- |
-| data | 入力値（ブロック） | 首の回転速度 | 1 ~ 6 の整数 | 4 |
+| data | 入力値（ブロック） | 首の回転速度 | -6 ~ 6 の整数 | 4 |
 
 ### Python
 ```python

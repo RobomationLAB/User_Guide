@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Establecer la velocidad del cuello {#set_neck_speed}
 
-Establece la velocidad de giro del cuello. El rango de la velocidad del cuello es 1 ~ 6.
+Establece la velocidad de giro del cuello. El rango de la velocidad del cuello es -6 ~ 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Establece la velocidad de giro del cuello. El rango de la velocidad del cuello e
 
 | Nombre | Tipo | Descripción | Rango / Tipo | Valor predeterminado |
 | --- | --- | --- | --- | --- |
-| data | Entrada (bloque) | Velocidad de giro del cuello | entero 1 ~ 6 | 4 |
+| data | Entrada (bloque) | Velocidad de giro del cuello | entero -6 ~ 6 | 4 |
 
 ### Python
 ```python

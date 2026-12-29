@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Neksnelheid instellen {#set_neck_speed}
 
-Stelt de draaisnelheid van de nek in. Het bereik van de neksnelheid is 1 ~ 6.
+Stelt de draaisnelheid van de nek in. Het bereik van de neksnelheid is -6 ~ 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Stelt de draaisnelheid van de nek in. Het bereik van de neksnelheid is 1 ~ 6.
 
 | Naam | Soort | Beschrijving | Bereik / Type | Standaardwaarde |
 | --- | --- | --- | --- | --- |
-| data | Invoer (blok) | Draaisnelheid van de nek | geheel getal 1 ~ 6 | 4 |
+| data | Invoer (blok) | Draaisnelheid van de nek | geheel getal -6 ~ 6 | 4 |
 
 ### Python
 ```python

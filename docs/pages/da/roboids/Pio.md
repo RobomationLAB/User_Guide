@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Indstil halsens hastighed {#set_neck_speed}
 
-Indstiller, hvor hurtigt halsen drejer. Halsens hastighed går fra 1 til 6.
+Indstiller, hvor hurtigt halsen drejer. Halsens hastighed går fra -6 til 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Indstiller, hvor hurtigt halsen drejer. Halsens hastighed går fra 1 til 6.
 
 | Navn | Slags | Beskrivelse | Interval / Type | Standard |
 | --- | --- | --- | --- | --- |
-| data | Input (blok) | Halsens drejehastighed | Heltal 1 til 6 | 4 |
+| data | Input (blok) | Halsens drejehastighed | Heltal -6 til 6 | 4 |
 
 ### Python
 ```python

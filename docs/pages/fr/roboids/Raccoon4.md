@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Déplace le bras robotique en réglant la valeur d'une coordonnée donnée.  
 Les plages des coordonnées sont les suivantes.  
-Par rapport au poignet => x : -20,0 cm ~ 20,0 cm, y : -10,0 cm ~ 20,0 cm, z : -2,0 mm ~ 28,0 cm  
+Par rapport au poignet => x : -20,0 cm ~ 20,0 cm, y : -10,0 cm ~ 20,0 cm, z : -2,0 cm ~ 28,0 cm  
 Par rapport à la pince => la plage peut changer selon l'appareil branché.  
 L'orientation de la pince est fixée à l'horizontale ou à la verticale par rapport au sol.  
 Si tu saisis une coordonnée inatteignable, la commande est ignorée.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Déplace le bras robotique en changeant la valeur d'une coordonnée donnée par rapport à la position actuelle.  
 Les plages des coordonnées sont les suivantes.  
-Par rapport au poignet => x : -20,0 cm ~ 20,0 cm, y : -10,0 cm ~ 20,0 cm, z : -2,0 mm ~ 28,0 cm  
+Par rapport au poignet => x : -20,0 cm ~ 20,0 cm, y : -10,0 cm ~ 20,0 cm, z : -2,0 cm ~ 28,0 cm  
 Par rapport à la pince => la plage peut changer selon l'appareil branché.  
 L'orientation de la pince est fixée à l'horizontale ou à la verticale par rapport au sol.  
 Si tu saisis une coordonnée inatteignable, la commande est ignorée.

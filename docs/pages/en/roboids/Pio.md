@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Set neck rotation speed {#set_neck_speed}
 
-Sets the rotation speed of the neck. The neck speed ranges from 1 to 6.
+Sets the rotation speed of the neck. The neck speed ranges from -6 to 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Sets the rotation speed of the neck. The neck speed ranges from 1 to 6.
 
 | Name | Kind | Description | Range / Type | Default |
 | --- | --- | --- | --- | --- |
-| data | Input (block) | Neck rotation speed | Integer 1 to 6 | 4 |
+| data | Input (block) | Neck rotation speed | Integer -6 to 6 | 4 |
 
 ### Python
 ```python

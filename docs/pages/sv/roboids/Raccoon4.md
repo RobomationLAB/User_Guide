@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Flyttar robotarmen genom att du ställer in en viss koordinat.  
 Koordinaterna har följande intervall.  
-Relativt handleden => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+Relativt handleden => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 Relativt gripdonet => intervallet kan variera beroende på vilken enhet som är ansluten.  
 Gripdonets riktning är låst antingen vågrätt eller lodrätt mot underlaget.  
 Om du anger en koordinat som roboten inte kan nå hoppas kommandot över.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Flyttar robotarmen genom att du ändrar en viss koordinat utifrån det nuvarande läget.  
 Koordinaterna har följande intervall.  
-Relativt handleden => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+Relativt handleden => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 Relativt gripdonet => intervallet kan variera beroende på vilken enhet som är ansluten.  
 Gripdonets riktning är låst antingen vågrätt eller lodrätt mot underlaget.  
 Om du anger en koordinat som roboten inte kan nå hoppas kommandot över.

@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Ställa in nackens hastighet {#set_neck_speed}
 
-Ställer in hur snabbt nacken vrids. Nackens hastighet går från 1 till 6.
+Ställer in hur snabbt nacken vrids. Nackens hastighet går från -6 till 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Ställer in hur snabbt nacken vrids. Nackens hastighet går från 1 till 6.
 
 | Namn | Sort | Beskrivning | Intervall / Typ | Standard |
 | --- | --- | --- | --- | --- |
-| data | Inmatning (block) | Nackens rotationshastighet | Heltal 1 till 6 | 4 |
+| data | Inmatning (block) | Nackens rotationshastighet | Heltal -6 till 6 | 4 |
 
 ### Python
 ```python

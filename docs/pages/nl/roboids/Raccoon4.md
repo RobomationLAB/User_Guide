@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Beweegt de robotarm door een bepaalde coördinaat in te stellen.  
 De bereiken van de coördinaten zijn:  
-ten opzichte van de pols => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+ten opzichte van de pols => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 ten opzichte van de grijper => het bereik kan verschillen per aangesloten apparaat.  
 De richting van de grijper staat vast: horizontaal of verticaal ten opzichte van de grond.  
 Voer je een coördinaat in die niet bereikbaar is, dan wordt de opdracht overgeslagen.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Beweegt de robotarm door een bepaalde coördinaat ten opzichte van de huidige positie te veranderen.  
 De bereiken van de coördinaten zijn:  
-ten opzichte van de pols => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+ten opzichte van de pols => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 ten opzichte van de grijper => het bereik kan verschillen per aangesloten apparaat.  
 De richting van de grijper staat vast: horizontaal of verticaal ten opzichte van de grond.  
 Voer je een coördinaat in die niet bereikbaar is, dan wordt de opdracht overgeslagen.

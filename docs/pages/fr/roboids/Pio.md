@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Régler la vitesse du cou {#set_neck_speed}
 
-Règle la vitesse de rotation du cou. La plage de la vitesse du cou est 1 ~ 6.
+Règle la vitesse de rotation du cou. La plage de la vitesse du cou est -6 ~ 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Règle la vitesse de rotation du cou. La plage de la vitesse du cou est 1 ~ 6.
 
 | Nom | Type | Description | Plage / Type | Valeur par défaut |
 | --- | --- | --- | --- | --- |
-| data | Entrée (bloc) | Vitesse de rotation du cou | entier 1 ~ 6 | 4 |
+| data | Entrée (bloc) | Vitesse de rotation du cou | entier -6 ~ 6 | 4 |
 
 ### Python
 ```python

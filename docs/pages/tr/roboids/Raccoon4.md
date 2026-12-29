@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Seçilen koordinatı ayarlayarak robot kolunu hareket ettirir.  
 Koordinatların aralıkları şöyledir.  
-Bileğe göre => x: -20,0 cm ile 20,0 cm, y: -10,0 cm ile 20,0 cm, z: -2,0 mm ile 28,0 cm  
+Bileğe göre => x: -20,0 cm ile 20,0 cm, y: -10,0 cm ile 20,0 cm, z: -2,0 cm ile 28,0 cm  
 Tutucuya göre => aralık, bağlı olan cihaza göre değişebilir.  
 Tutucu, zemine göre yatay ya da dikey olarak sabitlenir.  
 Ulaşılamayan koordinatlar yazıldığında komut atlanır.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Geçerli konuma göre seçilen koordinatı değiştirerek robot kolunu hareket ettirir.  
 Koordinatların aralıkları şöyledir.  
-Bileğe göre => x: -20,0 cm ile 20,0 cm, y: -10,0 cm ile 20,0 cm, z: -2,0 mm ile 28,0 cm  
+Bileğe göre => x: -20,0 cm ile 20,0 cm, y: -10,0 cm ile 20,0 cm, z: -2,0 cm ile 28,0 cm  
 Tutucuya göre => aralık, bağlı olan cihaza göre değişebilir.  
 Tutucu, zemine göre yatay ya da dikey olarak sabitlenir.  
 Ulaşılamayan koordinatlar yazıldığında komut atlanır.

@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Sett nakkehastigheten {#set_neck_speed}
 
-Angir hvor fort nakken skal rotere. Nakkehastigheten går fra 1 til 6.
+Angir hvor fort nakken skal rotere. Nakkehastigheten går fra -6 til 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Angir hvor fort nakken skal rotere. Nakkehastigheten går fra 1 til 6.
 
 | Navn | Slag | Beskrivelse | Område / Type | Standard |
 | --- | --- | --- | --- | --- |
-| data | Inndata (blokk) | Nakkens rotasjonshastighet | Heltall 1 til 6 | 4 |
+| data | Inndata (blokk) | Nakkens rotasjonshastighet | Heltall -6 til 6 | 4 |
 
 ### Python
 ```python

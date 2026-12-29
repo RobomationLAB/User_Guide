@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Mengatur kecepatan leher {#set_neck_speed}
 
-Mengatur kecepatan putaran leher. Rentang kecepatan lehernya dari 1 sampai 6.
+Mengatur kecepatan putaran leher. Rentang kecepatan lehernya dari -6 sampai 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Mengatur kecepatan putaran leher. Rentang kecepatan lehernya dari 1 sampai 6.
 
 | Nama | Jenis | Keterangan | Rentang / Tipe | Bawaan |
 | --- | --- | --- | --- | --- |
-| data | Nilai masukan (blok) | Kecepatan putaran leher | bilangan bulat 1 sampai 6 | 4 |
+| data | Nilai masukan (blok) | Kecepatan putaran leher | bilangan bulat -6 sampai 6 | 4 |
 
 ### Python
 ```python

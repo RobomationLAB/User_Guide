@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## 목 회전속도 설정하기 {#set_neck_speed}
 
-목의 회전 속도를 설정합니다. 목 속도의 범위는 1 ~ 6 입니다.
+목의 회전 속도를 설정합니다. 목 속도의 범위는 -6 ~ 6 입니다.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ pio.grid_turn('right')
 
 | 이름 | 구분 | 설명 | 범위 / 종류 | 기본값 |
 | --- | --- | --- | --- | --- |
-| data | 입력값 (블록) | 목 회전 속도 | 1 ~ 6 정수 | 4 |
+| data | 입력값 (블록) | 목 회전 속도 | -6 ~ 6 정수 | 4 |
 
 ### Python
 ```python

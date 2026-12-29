@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Đặt tốc độ cổ {#set_neck_speed}
 
-Đặt tốc độ quay của cổ. Phạm vi của tốc độ cổ là từ 1 đến 6.
+Đặt tốc độ quay của cổ. Phạm vi của tốc độ cổ là từ -6 đến 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ pio.grid_turn('right')
 
 | Tên | Loại | Mô tả | Phạm vi / Kiểu | Mặc định |
 | --- | --- | --- | --- | --- |
-| data | Giá trị nhập (khối) | Tốc độ quay của cổ | số nguyên từ 1 đến 6 | 4 |
+| data | Giá trị nhập (khối) | Tốc độ quay của cổ | số nguyên từ -6 đến 6 | 4 |
 
 ### Python
 ```python

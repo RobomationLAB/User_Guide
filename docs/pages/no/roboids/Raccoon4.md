@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Flytter robotarmen ved å angi en bestemt koordinat.  
 Koordinatene har disse områdene.  
-Relativt til håndleddet => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0mm ~ 28.0cm  
+Relativt til håndleddet => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0cm ~ 28.0cm  
 Relativt til gripekloen => området kan variere med hvilken enhet som er koblet til.  
 Gripekloen står fast enten vannrett eller loddrett i forhold til underlaget.  
 Skriver du inn en koordinat roboten ikke kan flytte til, hoppes kommandoen over.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Flytter robotarmen ved å endre en bestemt koordinat i forhold til den posisjonen den har nå.  
 Koordinatene har disse områdene.  
-Relativt til håndleddet => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0mm ~ 28.0cm  
+Relativt til håndleddet => x: -20.0cm ~ 20.0cm, y: -10.0cm ~ 20.0cm, z: -2.0cm ~ 28.0cm  
 Relativt til gripekloen => området kan variere med hvilken enhet som er koblet til.  
 Gripekloen står fast enten vannrett eller loddrett i forhold til underlaget.  
 Skriver du inn en koordinat roboten ikke kan flytte til, hoppes kommandoen over.

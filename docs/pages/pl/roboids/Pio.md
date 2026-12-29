@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## Ustaw prędkość szyi {#set_neck_speed}
 
-Ustawia prędkość obrotu szyi. Zakres prędkości szyi to od 1 do 6.
+Ustawia prędkość obrotu szyi. Zakres prędkości szyi to od -6 do 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ Ustawia prędkość obrotu szyi. Zakres prędkości szyi to od 1 do 6.
 
 | Nazwa | Rodzaj | Opis | Zakres / Typ | Domyślnie |
 | --- | --- | --- | --- | --- |
-| data | Wejście (blok) | Prędkość obrotu szyi | Liczba całkowita od 1 do 6 | 4 |
+| data | Wejście (blok) | Prędkość obrotu szyi | Liczba całkowita od -6 do 6 | 4 |
 
 ### Python
 ```python

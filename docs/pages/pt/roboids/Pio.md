@@ -233,7 +233,7 @@ pio.grid_turn('right')
 
 ## Definir velocidade do pescoço {#set_neck_speed}
 
-Define a velocidade de rotação do pescoço. O intervalo da velocidade do pescoço é 1 ~ 6.
+Define a velocidade de rotação do pescoço. O intervalo da velocidade do pescoço é -6 ~ 6.
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -241,7 +241,7 @@ Define a velocidade de rotação do pescoço. O intervalo da velocidade do pesco
 
 | Nome | Tipo | Descrição | Intervalo / Tipo | Valor predefinido |
 | --- | --- | --- | --- | --- |
-| data | Entrada (bloco) | Velocidade de rotação do pescoço | inteiro 1 ~ 6 | 4 |
+| data | Entrada (bloco) | Velocidade de rotação do pescoço | inteiro -6 ~ 6 | 4 |
 
 ### Python
 ```python

@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Bewegt den Roboterarm, indem ein bestimmter Koordinatenwert gesetzt wird.  
 Die Bereiche der Koordinaten sind:  
-relativ zum Handgelenk => x: -20,0cm ~ 20,0cm, y: -10,0cm ~ 20,0cm, z: -2,0mm ~ 28,0cm  
+relativ zum Handgelenk => x: -20,0cm ~ 20,0cm, y: -10,0cm ~ 20,0cm, z: -2,0cm ~ 28,0cm  
 relativ zum Greifer => der Bereich kann je nach angeschlossenem Gerät abweichen.  
 Die Ausrichtung des Greifers ist waagerecht oder senkrecht zum Boden fixiert.  
 Wird eine nicht erreichbare Koordinate eingegeben, wird der Befehl übersprungen.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Bewegt den Roboterarm, indem ein bestimmter Koordinatenwert relativ zur aktuellen Position geändert wird.  
 Die Bereiche der Koordinaten sind:  
-relativ zum Handgelenk => x: -20,0cm ~ 20,0cm, y: -10,0cm ~ 20,0cm, z: -2,0mm ~ 28,0cm  
+relativ zum Handgelenk => x: -20,0cm ~ 20,0cm, y: -10,0cm ~ 20,0cm, z: -2,0cm ~ 28,0cm  
 relativ zum Greifer => der Bereich kann je nach angeschlossenem Gerät abweichen.  
 Die Ausrichtung des Greifers ist waagerecht oder senkrecht zum Boden fixiert.  
 Wird eine nicht erreichbare Koordinate eingegeben, wird der Befehl übersprungen.

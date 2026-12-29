@@ -234,7 +234,7 @@ pio.grid_turn('right')
 
 ## 设置颈部速度 {#set_neck_speed}
 
-设置颈部的旋转速度。颈部速度的范围是 1 ~ 6。
+设置颈部的旋转速度。颈部速度的范围是 -6 ~ 6。
 
 <BlockImage module="roboids/Pio" id="set_neck_speed" />
 
@@ -242,7 +242,7 @@ pio.grid_turn('right')
 
 | 名称 | 类别 | 说明 | 范围 / 种类 | 默认值 |
 | --- | --- | --- | --- | --- |
-| data | 输入值（积木） | 颈部旋转速度 | 1 ~ 6 的整数 | 4 |
+| data | 输入值（积木） | 颈部旋转速度 | -6 ~ 6 的整数 | 4 |
 
 ### Python
 ```python

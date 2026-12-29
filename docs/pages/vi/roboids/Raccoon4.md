@@ -249,7 +249,7 @@ encoder = raccoon.save_encoder([3, -6, -73, 60])
 
 Di chuyển cánh tay robot bằng cách đặt một giá trị tọa độ.  
 Phạm vi của từng tọa độ như sau.  
-So với cổ tay => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+So với cổ tay => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 So với bộ gắp => phạm vi có thể khác nhau tùy thiết bị bạn lắp vào.  
 Hướng của bộ gắp được cố định nằm ngang hoặc thẳng đứng so với mặt đất.  
 Nếu bạn nhập tọa độ mà robot không tới được, lệnh sẽ bị bỏ qua.
@@ -281,7 +281,7 @@ raccoon.set_coordinate('end_effector', 'z', 15, 'cm', wait=True)
 
 Di chuyển cánh tay robot bằng cách thay đổi một giá trị tọa độ so với vị trí hiện tại.  
 Phạm vi của từng tọa độ như sau.  
-So với cổ tay => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 mm ~ 28,0 cm  
+So với cổ tay => x: -20,0 cm ~ 20,0 cm, y: -10,0 cm ~ 20,0 cm, z: -2,0 cm ~ 28,0 cm  
 So với bộ gắp => phạm vi có thể khác nhau tùy thiết bị bạn lắp vào.  
 Hướng của bộ gắp được cố định nằm ngang hoặc thẳng đứng so với mặt đất.  
 Nếu bạn nhập tọa độ mà robot không tới được, lệnh sẽ bị bỏ qua.
