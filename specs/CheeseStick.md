@@ -41,7 +41,7 @@
 | `CHEESESTICK.CAP.DC` | DC 모터 | **2** | M 포트 |
 | `CHEESESTICK.CAP.STEP` | 스텝 모터 | **1** | M 포트 전체를 사용 |
 | `CHEESESTICK.CAP.ANALOG_IN` | 아날로그 · 디지털 입력 | **6** | S 포트 3 + L 포트 3 |
-| `CHEESESTICK.CAP.PWM` | PWM 출력 | **8** | 255 단계 |
+| `CHEESESTICK.CAP.PWM` | PWM 출력 | **8** | 0 ~ 100 (백분율) |
 | `CHEESESTICK.CAP.NEOPIXEL` | NeoPixel LED | **288** | Sa 핀 144 + HAT 144 |
 
 <br>
@@ -139,7 +139,7 @@ VCC 와 GND 핀이 함께 나와 있어 **센서에 전원을 공급**할 수 �
 
 | ID | 센서 | 범위 | 단위 | 비고 |
 |---|---|---|---|---|
-| `CHEESESTICK.SENSOR.ACC` | 가속도 (3축) | ±2 / ±4 / ±8 / ±16 | G | 12비트, 범위 선택 가능 |
+| `CHEESESTICK.SENSOR.ACC` | 가속도 (3축) | ±2 / ±4 / ±8 / ±16 | G | 12비트, 범위 선택 가능. **파이썬 함수 값은 G 가 아니라 -2048 ~ 2047** |
 | `CHEESESTICK.SENSOR.TEMP` | 온도 | -40 ~ +87.5 | °C | 0.5°C 단위. **기판 내부 온도이며 실내 온도가 아닙니다** |
 | `CHEESESTICK.SENSOR.RSSI` | 신호 세기 | -93 까지 | dBm | 신뢰 구간 -50 ~ -80 |
 
